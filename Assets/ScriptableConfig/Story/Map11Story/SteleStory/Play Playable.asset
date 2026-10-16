@@ -1,0 +1,193 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6726b7e8826871c3301b8fca77faacf0, type: 3}
+  m_Name: Play Playable
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 8371549380b82ff4babbe2db3f3bb374, type: 2}
+  position: {x: 3288, y: -1688}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    - TargetEntitys
+    - SourceEntitys
+    - TargetEntitys 0
+    - SourceEntitys 0
+    - SourceEntitys 1
+    - SourceEntitys 2
+    - SourceEntitys 3
+    - SourceEntitys 4
+    - TargetEntitys 1
+    - TargetEntitys 2
+    - TargetEntitys 3
+    - TargetEntitys 4
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: e2aa7935d0b4d3440a177a5b0f532c9a, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: cc91083d42207244bb01933ab8739638, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: TargetEntitys
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Collections.Generic.List`1[[MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 0
+    - _fieldName: SourceEntitys
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Collections.Generic.List`1[[MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 0
+    - _fieldName: TargetEntitys 0
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: SourceEntitys 0
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: 508a1e9f1bd35634e9e96d38234199e4, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: SourceEntitys 1
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: 185f8fdb342f7434b8a3956a415858e5, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: SourceEntitys 2
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: e6af25990990052458dd1a829f162e35, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: SourceEntitys 3
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: a53903c6668893642a760e341cb08aa7, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: SourceEntitys 4
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: e2aa7935d0b4d3440a177a5b0f532c9a, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: TargetEntitys 1
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: TargetEntitys 2
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: TargetEntitys 3
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: TargetEntitys 4
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+  NodeId: 33
+  Entry: {}
+  Exit: {}
+  SourceEntitys:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  TargetEntitys:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  PlayablesProxy:
+  - mAssetGuid: a30ca55d866d1c748ba9217732991de9
+  - mAssetGuid: f4d2e846f96581348aa326c7686926cc
+  - mAssetGuid: f4d2e846f96581348aa326c7686926cc
+  - mAssetGuid: f4d2e846f96581348aa326c7686926cc
+  - mAssetGuid: 5fd5bec6c4f91f54799a4b823888f49a
+  PlayableDura: -1
+  IsWaitPlayableStop: 0
+  IsRunWhenSkip: 0
+  IsStopAllPlayableWhenStoryFinish: 0
+  IsStopEntitesPlayableSupportBeforeNodeRun: 0
+  IsStartEntitiesPlayableSupportAfterNodeRun: 0

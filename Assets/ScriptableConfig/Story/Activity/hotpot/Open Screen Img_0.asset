@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4738a5f755e296195edb4cc8deaa9ea8, type: 3}
+  m_Name: Open Screen Img
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 2ae2ea00944336f40848276cbef3b798, type: 2}
+  position: {x: -424, y: 8}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: e74e0d26a7e42b245a7870ebb6e9d8e8, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 96069b071c159b641acf746226d3253e, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 54
+  Entry: {}
+  Exit: {}
+  ImageAppearType: 1
+  ImageAppearLerpTime: 0.5
+  ImageCloseType: 2
+  ImageCloseWaitTime: 2
+  EnableBlackBack: 1
+  ImageAsset:
+    mAssetGuid: ec4950706b183704aa431560a0fad876
+  LifeType: 0

@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c68cf67d9fb78fd8bf87dbb62317f938, type: 3}
+  m_Name: HomeViewControlConfig
+  m_EditorClassIdentifier:
+  SkinViewControlData:
+    ViewSizeMin: 4
+    ViewSizeMax: 12
+    ViewBoundExtendOffset: {x: 35, y: 10, z: 0}
+    Horizontal: 1
+    Vertical: 1
+    ZoomFactor: 1
+  FurnitureFocusDuration: 0.5
+  FurnitureViewFocusDataList:
+  - FurnitureType: 6
+    Pos: {x: 5.1956844, y: -1.0530674, z: 0}
+    ViewSize: 4
+  - FurnitureType: 7
+    Pos: {x: 8.035885, y: -4.311255, z: 0}
+    ViewSize: 5.3307323
+  - FurnitureType: 12
+    Pos: {x: 7.6132917, y: 1.7514956, z: 0}
+    ViewSize: 4.5885253
+  - FurnitureType: 0
+    Pos: {x: 8.303846, y: -1.7763374, z: 0}
+    ViewSize: 4.5885253
+  - FurnitureType: 2
+    Pos: {x: 11.076174, y: -4.7889996, z: 0}
+    ViewSize: 4.5885253
+  - FurnitureType: 3
+    Pos: {x: 13.0277405, y: -4.7889996, z: 0}
+    ViewSize: 4.5885253
+  - FurnitureType: 1
+    Pos: {x: 12.066969, y: -1.8766606, z: 0}
+    ViewSize: 4.5885253
+  - FurnitureType: 4
+    Pos: {x: -6.397658, y: -2.9775453, z: 0}
+    ViewSize: 6.155557
+  - FurnitureType: 11
+    Pos: {x: -6.397658, y: -2.9775453, z: 0}
+    ViewSize: 6.155557
+  - FurnitureType: 10
+    Pos: {x: -9.413227, y: -4.3286285, z: 0}
+    ViewSize: 4.701036
+  - FurnitureType: 5
+    Pos: {x: -3.4795427, y: -4.073423, z: 0}
+    ViewSize: 4.701036
+  - FurnitureType: 9
+    Pos: {x: -1.3628423, y: -4.358651, z: 0}
+    ViewSize: 4.701036
+  - FurnitureType: 8
+    Pos: {x: 0.9189899, y: -4.0133734, z: 0}
+    ViewSize: 4.701036
+  ThemeFocusDuration: 0.5
+  ThemeViewFocusDataList:
+  - ThemeType: 1
+    Pos: {x: 10.486692, y: -2.4755428, z: 0}
+    ViewSize: 8.043337

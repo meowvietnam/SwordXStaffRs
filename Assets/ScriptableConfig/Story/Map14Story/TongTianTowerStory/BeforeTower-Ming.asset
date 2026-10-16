@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: BeforeTower-Ming
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 832ea45ee350f5244ae1944b5e289826, type: 2}
+  - {fileID: 11400000, guid: 3a922f28f8fc6f84da5aafb3fbf85b27, type: 2}
+  - {fileID: 11400000, guid: d2a3a6b3a32efd142b52c7a8c9da267c, type: 2}
+  - {fileID: 11400000, guid: 0c229b79db5ca2344b9213324c22b1fe, type: 2}
+  - {fileID: 11400000, guid: babb78881da814e4f877ddfdb3f79c16, type: 2}
+  NodeIdRecoder: 5

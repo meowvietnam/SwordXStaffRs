@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74eb7b00d6500883f79c4aaab91b19cd, type: 3}
+  m_Name: ExitHome
+  m_EditorClassIdentifier:
+  mConditions:
+  - {fileID: 11400000, guid: cbf3f54e3e3ea9c478292a956c183358, type: 2}
+  mCanAborting: 0
+  Behaviours:
+  - {fileID: 11400000, guid: d73f84a2bab242b40b64ecc60835a64b, type: 2}
+  - {fileID: 11400000, guid: 3b3932fb8b17bca48a876badfe0a4448, type: 2}
+  - {fileID: 11400000, guid: 938768da4a46d4f47b89a5916f17ede3, type: 2}
+  - {fileID: 11400000, guid: 2ae9c0a3d44fc48438ab22cca301004e, type: 2}
+  - {fileID: 11400000, guid: ae7fd708a18d08b468609160a643725b, type: 2}
+  - {fileID: 11400000, guid: bc5e383a4800b7e40bb62f13a5c64a6f, type: 2}
+  - {fileID: 11400000, guid: 7658578b045578d41a13140519a59cbc, type: 2}
+  - {fileID: 11400000, guid: ff1ecde04818b504a8e0066717cc3961, type: 2}

@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TabGroupItemController_22
+  m_Controller: {fileID: 9100000, guid: 040f154cd59da0d4bad9f309180e959d, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c8cadb7715792af4e9084273da76d938, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6e7b1d67dd58fbc4ebcc194fafba720f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 69abe7709edf82c4ab718dfa42d25a02, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8f427e81d79e5d744a4a7447533d7982, type: 2}

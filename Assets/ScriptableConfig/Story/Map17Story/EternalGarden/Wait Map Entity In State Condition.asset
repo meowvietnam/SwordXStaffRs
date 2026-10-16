@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32e40afed48565c93c51bedc71441815, type: 3}
+  m_Name: Wait Map Entity In State Condition
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: ed61db607260a6141a902356773956dc, type: 2}
+  position: {x: 824, y: -168}
+  ports:
+    keys:
+    - Input
+    - Output
+    values:
+    - _fieldName: Input
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Output
+        node: {fileID: 11400000, guid: bf6c0a0a3dae78341ba0a8af399cf02a, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Output
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 3f0f9c9d171fef94889a412935974296, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 56
+  Input: {}
+  Output: {}
+  LoEntityId: 0
+  Tag: 永恒花庭
+  State: 0

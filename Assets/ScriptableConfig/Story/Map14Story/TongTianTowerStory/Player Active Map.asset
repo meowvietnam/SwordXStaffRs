@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 415421ca2ef8b65a4461ee15ffe89ef8, type: 3}
+  m_Name: Player Active Map
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 1be6bede7c469d64a8af1fee5b4a9d9d, type: 2}
+  position: {x: 3144, y: 1416}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 3725dd18b0baf834b9497c448df75626, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: bb6911bbdf594934f8c6fa8213addbef, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 28b57999fd6123f4eb1f3636ee660ddd, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 45
+  Entry: {}
+  Exit: {}
+  MapClassId: 15

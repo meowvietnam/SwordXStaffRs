@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: SuoYaoTowerForbid
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 7a8c39265f2ba3b49b8d29d036fe81f1, type: 2}
+  - {fileID: 11400000, guid: 00566aa2f6b1d8648ba43e9df58e5a61, type: 2}
+  - {fileID: 11400000, guid: a656f71b71303d94aafa41b9a0d30ba1, type: 2}
+  - {fileID: 11400000, guid: f43ba60f74539e24ebeee134a9950e96, type: 2}
+  - {fileID: 11400000, guid: ab59b64e266457b4c8ec7745fb212aba, type: 2}
+  NodeIdRecoder: 5

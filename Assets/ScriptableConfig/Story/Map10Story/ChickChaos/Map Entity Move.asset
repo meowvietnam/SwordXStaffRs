@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f977955149cc7dce168e5d577767b3fe, type: 3}
+  m_Name: Map Entity Move
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 66d7959214660dc459dc58be571b7c83, type: 2}
+  position: {x: 921.6001, y: -282.09998}
+  ports:
+    keys:
+    - OperateEntity
+    - Destination
+    - Entry
+    - Exit
+    - Direction
+    values:
+    - _fieldName: OperateEntity
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: dadc1a33994e5994eb7c21ea3777c49e, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Destination
+      _node: {fileID: 11400000}
+      _typeQualifiedName: Common.Pos2d, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: dadc1a33994e5994eb7c21ea3777c49e, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 8fcb818cb39996b4e86939bd025a7f82, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Direction
+      _node: {fileID: 11400000}
+      _typeQualifiedName: AddMapEntityAroundPlayerNode+EntityDirection, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 64
+  Entry: {}
+  Exit: {}
+  OperateEntity: {fileID: 0}
+  UseCoordinateType: 0
+  EntityMoveOption: 1
+  Destination:
+    X: 29
+    Y: 33
+  Path:
+  - X: 20
+    Y: 39
+  - X: 20
+    Y: 38
+  - X: 20
+    Y: 37
+  - X: 20
+    Y: 36
+  - X: 20
+    Y: 35
+  - X: 21
+    Y: 35
+  - X: 22
+    Y: 35
+  - X: 23
+    Y: 35
+  - X: 23
+    Y: 34
+  - X: 23
+    Y: 33
+  - X: 24
+    Y: 33
+  Direction: 0
+  MoveBehaviour:
+    Duration: -1
+    Speed: 4
+  StoryPlayable:
+    Type: 0
+    CustomAssetProxy:
+      mProxyRes:
+        mAssetGuid:
+      mTrans: {fileID: 0}
+    PreDefineKey:
+  PlayableDura: -1
+  InstantOnSkip: 0

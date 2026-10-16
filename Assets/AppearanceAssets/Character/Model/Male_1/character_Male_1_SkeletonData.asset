@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 106799970, guid: ebe353a9e51fc6708625f16edcb81e06, type: 3}
+  m_Name: character_Male_1_SkeletonData
+  m_EditorClassIdentifier:
+  atlasAssets:
+  - {fileID: 11400000, guid: 308d9ceb53cf560459ed5d0bbfcab39e, type: 2}
+  scale: 0.01
+  skeletonJSON: {fileID: 4900000, guid: 225d7eadd8dca4e4e9b2e7f5512c44b0, type: 3}
+  isUpgradingBlendModeMaterials: 0
+  blendModeMaterials:
+    requiresBlendModeMaterials: 0
+    applyAdditiveMaterial: 1
+    additiveMaterials: []
+    multiplyMaterials: []
+    screenMaterials: []
+  skeletonDataModifiers:
+  - {fileID: 11400000, guid: d4e5cdfa4b935eb4a87d0a57bcfadded, type: 2}
+  fromAnimation: []
+  toAnimation: []
+  duration: []
+  defaultMix: 0.2
+  controller: {fileID: 9100000, guid: 726d5820ba5563f4e8fb149c2f64a986, type: 2}
+  zSlots:
+  - W_jian_D/W_jian_D
+  - sWeapon_dunpai
+  - sWeapon_quantao
+  - faqiu/sWeapon_faqiu
+  - wings/backDecoration_A01
+  - hair_toufaD/hair_toufaD_B02
+  - body_shenti_S/body_shenti1_A01
+  - body_shenti_S/body_shenti2_A01
+  - body_pifengR_B/body_pifengR_B01
+  - body_pifengR/body_pifengR_A01
+  - body_tou_S/hair_toufaA_A02
+  - body_shenti_X/body_shenti1_B03
+  - body_pifeng01/body_pifeng01_B02
+  - body_pifeng01/body_pifeng01_B01
+  - body_tou_S/faceDecoration_1_S
+  - hair_toufachaoqian_A01

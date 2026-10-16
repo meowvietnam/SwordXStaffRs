@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: LegionMine
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 538f312ffd5f31f4da41c969eb2532b4, type: 2}
+  - {fileID: 11400000, guid: b463fa734df579241945f7e37f570bb5, type: 2}
+  - {fileID: 11400000, guid: 61c3dff0d7a8e2f489b1703e6b737a9e, type: 2}
+  - {fileID: 11400000, guid: b26fd3e2e19bff540b496a9bd6c5aac1, type: 2}
+  - {fileID: 11400000, guid: d183b4be4b543d042b9c7732f19432f0, type: 2}
+  Type: 0
+  Scope: 0

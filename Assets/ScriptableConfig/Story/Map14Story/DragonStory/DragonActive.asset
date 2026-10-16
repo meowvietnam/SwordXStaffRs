@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: DragonActive
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 0f60ae5316165a8438b274d88c30a1cf, type: 2}
+  - {fileID: 11400000, guid: 23f7cac97691cbd43842aa28e2999861, type: 2}
+  - {fileID: 11400000, guid: 2b3779824c7777848b62f3f69cd3a67e, type: 2}
+  - {fileID: 11400000, guid: 5432c9d27d487554c884af87d00bf173, type: 2}
+  - {fileID: 11400000, guid: 6753f94729828354291232f9c0b63bcc, type: 2}
+  - {fileID: 11400000, guid: 1db905a460418a349b52ed3c02661b69, type: 2}
+  - {fileID: 11400000, guid: 9dc96beace89e6941b8ae2d9732b1b36, type: 2}
+  NodeIdRecoder: 35

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74eb7b00d6500883f79c4aaab91b19cd, type: 3}
+  m_Name: GoToBed
+  m_EditorClassIdentifier:
+  mConditions:
+  - {fileID: 11400000, guid: a18108ad83fc8514a9fbf5cb15dec850, type: 2}
+  mCanAborting: 1
+  Behaviours:
+  - {fileID: 11400000, guid: 17ec5b0950ec2ed4984f9c9e2c6a7bc1, type: 2}
+  - {fileID: 11400000, guid: fb981e48b75a9b74595fe1e4e01ebb78, type: 2}
+  - {fileID: 11400000, guid: 3b3932fb8b17bca48a876badfe0a4448, type: 2}
+  - {fileID: 11400000, guid: 32970067cd414ec498fa654aba8a1ae9, type: 2}
+  - {fileID: 11400000, guid: 7658578b045578d41a13140519a59cbc, type: 2}

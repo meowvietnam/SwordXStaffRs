@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: CombatRatingDoor
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 62b5675d428b4a44d85b6a93bc248fca, type: 2}
+  - {fileID: 11400000, guid: 16ea8faff3c4e6a42b0745020bf20f47, type: 2}
+  - {fileID: 11400000, guid: 97684ccc1b1d683438bc0e838a833fbc, type: 2}
+  Type: 1
+  Scope: 2

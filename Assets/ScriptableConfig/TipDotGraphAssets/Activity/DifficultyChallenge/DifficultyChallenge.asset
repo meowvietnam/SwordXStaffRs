@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: DifficultyChallenge
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 3ddfa06ec1f17174182680558a205655, type: 2}
+  - {fileID: 11400000, guid: 867ebc69e82594c45830973679bc8456, type: 2}
+  - {fileID: 11400000, guid: 18ee8b55f96f19c4095f0094e49d12c1, type: 2}
+  - {fileID: 11400000, guid: f420cce4734f7e94893cc4ad1a4af915, type: 2}
+  - {fileID: 11400000, guid: 6e326ead4facd9f4e91c1ed87719ae04, type: 2}
+  - {fileID: 11400000, guid: 7702fceb69e95714baa133783ad10bf4, type: 2}
+  - {fileID: 11400000, guid: dab66e2ecafcd824bb8e796dccc88bc4, type: 2}
+  Type: 0
+  Scope: 0

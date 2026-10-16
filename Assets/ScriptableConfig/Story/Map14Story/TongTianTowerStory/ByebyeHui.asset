@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: ByebyeHui
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 5a038da72453c4a48856e319ab0f1252, type: 2}
+  - {fileID: 11400000, guid: fd6aebb7262b67443b122d8f9bee61ea, type: 2}
+  - {fileID: 11400000, guid: ce0f07f6e6385f148a36948f12706b4d, type: 2}
+  - {fileID: 11400000, guid: e36ff496ae9c6b94fbbfd3d87f65f171, type: 2}
+  - {fileID: 11400000, guid: f871a6ac4a9ebff4484fa04d75748ef8, type: 2}
+  - {fileID: 11400000, guid: 29ed6179b1e8d084896ea4f280bbb247, type: 2}
+  - {fileID: 11400000, guid: 645afec973305f041a3a354b69dac4f6, type: 2}
+  - {fileID: 11400000, guid: 41c5abbff25fd95498ce04405f0ae277, type: 2}
+  - {fileID: 11400000, guid: 05b3bd17793a15d4a857db93a033e190, type: 2}
+  - {fileID: 11400000, guid: df6819a332feda243a420d60b5d687fa, type: 2}
+  - {fileID: 11400000, guid: c874439389b861f4dbacd638f9aa2269, type: 2}
+  - {fileID: 11400000, guid: a1ea792cabd092648b75d8f84ed656fc, type: 2}
+  - {fileID: 11400000, guid: 23e157d33dd8a534281af2de91d4f2f7, type: 2}
+  NodeIdRecoder: 65

@@ -1,0 +1,444 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!200 &20000000
+ShaderVariantCollection:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MyShaderVariants
+  m_Shaders:
+  - first: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 10770, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 66, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 203, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9000, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9001, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9002, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9003, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9004, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9007, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9101, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9103, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 10720, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 10721, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 10723, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 10750, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 5eda1bb8524f65c45863ec7aded78809, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 22bcbf528bec26f459b32780d3aa8440, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 5080c7815ae53fa4db935c1a109ae657, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 6196d7f20f04a874faa3f49de78b3461, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: cbedfde410ce5b940ba21dd42904f03b, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: 8f4d467d7c03b9a44b0861c047896206, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: c3be2ce1d9080414e903c86850ed46e6, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: 0578f37e90953c54186d427f46f67261, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 8
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: 6037b931807183a43a62436611178bb1, type: 3}
+    second:
+      variants:
+      - keywords: _SURFACE_TYPE_TRANSPARENT
+        passType: 0
+  - first: {fileID: 4800000, guid: 434c00f2d7cddfa468161ed24e42871f, type: 3}
+    second:
+      variants:
+      - keywords: USE_DISSOLVE USE_DISTORT USE_MAINTEX
+        passType: 13
+      - keywords: USE_DISSOLVE USE_DISTORT USE_MAINTEX USE_MASK
+        passType: 13
+      - keywords: USE_DISSOLVE USE_DISTORT USE_MAINTEX USE_MASK USE_NOISE
+        passType: 13
+      - keywords: USE_DISSOLVE USE_DISTORT USE_MAINTEX USE_NOISE
+        passType: 13
+      - keywords: USE_DISSOLVE USE_DISTORT USE_MASK
+        passType: 13
+      - keywords: USE_DISSOLVE USE_GLOW USE_MAINTEX
+        passType: 13
+      - keywords: USE_DISSOLVE USE_MAINTEX
+        passType: 13
+      - keywords: USE_DISSOLVE USE_MAINTEX USE_MASK
+        passType: 13
+      - keywords: USE_DISSOLVE USE_MAINTEX USE_MASK USE_NOISE
+        passType: 13
+      - keywords: USE_DISSOLVE USE_MAINTEX USE_NOISE
+        passType: 13
+      - keywords: USE_DISTORT USE_GLOW USE_MAINTEX USE_NOISE
+        passType: 13
+      - keywords: USE_DISTORT USE_MAINTEX
+        passType: 13
+      - keywords: USE_DISTORT USE_MAINTEX USE_MASK
+        passType: 13
+      - keywords: USE_DISTORT USE_MAINTEX USE_MASK USE_NOISE
+        passType: 13
+      - keywords: USE_DISTORT USE_MAINTEX USE_NOISE
+        passType: 13
+      - keywords: USE_DISTORT USE_MASK
+        passType: 13
+      - keywords: USE_DISTORT USE_MASK USE_NOISE
+        passType: 13
+      - keywords: USE_GLOW USE_MAINTEX
+        passType: 13
+      - keywords: USE_MAINTEX
+        passType: 13
+      - keywords: USE_MAINTEX USE_MASK
+        passType: 13
+      - keywords: USE_MAINTEX USE_MASK USE_NOISE
+        passType: 13
+      - keywords: USE_MAINTEX USE_NOISE
+        passType: 13
+      - keywords: USE_MASK USE_NOISE
+        passType: 13
+      - keywords: USE_NOISE
+        passType: 13
+  - first: {fileID: 4800000, guid: 57bc85f06a1b2d6418b206d8823ac8df, type: 3}
+    second:
+      variants:
+      - keywords: _STRAIGHT_ALPHA_INPUT
+        passType: 13
+  - first: {fileID: 4800000, guid: 28a81be7b14269e44826e500bb56061f, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: b8276cc9c86ddd146a91cfd92ecb2adc, type: 3}
+    second:
+      variants:
+      - keywords: _WATER_ABOVE
+        passType: 13
+      - keywords: _WATER_UNDER
+        passType: 13
+  - first: {fileID: 4800000, guid: bd63419e7449c164b9e8f304e8a1a2f8, type: 3}
+    second:
+      variants:
+      - keywords: _STRAIGHT_ALPHA_INPUT
+        passType: 13
+  - first: {fileID: 4800000, guid: 8c864225ede7e134d9ae9330b9c5205e, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 0eeafad69141ca8498bf8ae8bed0da8b, type: 3}
+    second:
+      variants:
+      - keywords: _STRAIGHT_ALPHA_INPUT
+        passType: 0
+      - keywords:
+        passType: 8
+  - first: {fileID: 4800000, guid: 3654f37e4fafae54680ff04c18632299, type: 3}
+    second:
+      variants:
+      - keywords: _DISSOLVE _STRAIGHT_ALPHA_INPUT
+        passType: 13
+      - keywords: _STRAIGHT_ALPHA_INPUT
+        passType: 13
+  - first: {fileID: 4800000, guid: 18e513eb789c8f34d9f71ac89d37cc39, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: d4456d131559ae241a01682553fb65b1, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: IsSqueueRecycle
+        passType: 0
+  - first: {fileID: 4800000, guid: 0797dc4102b57f244aaf7885da096c4d, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: bc2ba549533004a4caacc61dadc42916, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 2eadaeeaea9cbac4a8219f2a43a54b92, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: _STRAIGHT_ALPHA_INPUT
+        passType: 0
+  - first: {fileID: 4800000, guid: afb1f7ee3c4922d4c870def4078d5dc3, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 7f4b33bfa0ecdca47bb88850f5c8a4e1, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 10d99b81f72a0f04f86b0a54e6165b19, type: 3}
+    second:
+      variants:
+      - keywords: _CANVAS_GROUP_COMPATIBLE
+        passType: 0
+  - first: {fileID: 4800000, guid: d9eb0406c03c75e4eb2cb9b1782b353c, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: SHADOWS_DEPTH
+        passType: 8
+  - first: {fileID: 4800000, guid: 6cd4b169476fae54fb8df2646fb7c80d, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 8eba60b3c632720499b65512d151da05, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: SHADOWS_DEPTH
+        passType: 8
+  - first: {fileID: 4800000, guid: c3cfc431eb65b1b4f91a3fc521b15aad, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 27ade57c5d822284287158c1e04d1a6b, type: 3}
+    second:
+      variants:
+      - keywords: _STRAIGHT_ALPHA_INPUT
+        passType: 13
+  - first: {fileID: 4800000, guid: b8d168d603328f14c8905d513fd35c7f, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 29a1a1a600577694e8a3a14b834136a6, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: d74168c25eab20c4d8682f8d3a06492b, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: cbac1a223316a7e428c240d5345598ef, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: a9c05cade48b0694b967579330124e8a, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: SHADOWS_DEPTH
+        passType: 8
+  - first: {fileID: 4800000, guid: 38adc34abd9dd044296d701ac2196628, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: 123d824a41431e24ca6c89287f13799f, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: 0e016d479e54ad2418661baa8d6655d9, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: ee458b5e02b585d438916fc4776c90f9, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: bed2723227f93e046af16c0090534afb, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 8283e4ff9d59ce447a1e9321adf51d7f, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 4a4df8bbfe53b314d9d4d29158a1cdbd, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: b80cacd973cbdbb41b6d04f1bd9e1302, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: 48176dab7fe0d274bb17c18fd0a19a26, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 7fcaca5db46de1f4cbd0c3dde9e0b92c, type: 3}
+    second:
+      variants:
+      - keywords: _CANVAS_GROUP_COMPATIBLE _STRAIGHT_ALPHA_INPUT
+        passType: 0
+  - first: {fileID: 4800000, guid: cbfe7ae4b5e0cfc48af8df0567f22a9c, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 2628857da5795fb4696da6cbf2e245c2, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 251577b488b953c4485ddf31a8948eb9, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 0e56bf68c61ba8340ac594849f9e334b, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 8770a069515280e49913565a4d87e688, type: 3}
+    second:
+      variants:
+      - keywords: _STRAIGHT_ALPHA_INPUT
+        passType: 13
+  - first: {fileID: 4800000, guid: 73b8c472948b33b4d99e5e9db5227d00, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 40224f3abff672b4b8a7c40960e3b127, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: e7be039a8ab523b45967a266293541a7, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 1f8b6271ac4a84146a2e20c6067fb3be, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: e8582644e59c04c4cbeac68acdee5b0e, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 207b4757f7baad14988109658a3beb33, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 13

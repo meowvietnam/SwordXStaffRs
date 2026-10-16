@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1306098005, guid: aaa4cabc8380761bc11240a16447975f, type: 3}
+  m_Name: StoryDialogSetting
+  m_EditorClassIdentifier:
+  mStoryDialogConfigs:
+  - StoryId: 1
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 2
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 3
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 4
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 5
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 6
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 7
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 8
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 9
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 10
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 11
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 12
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 13
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 14
+    DialogPath: StoryBook/StoryWitchBookDialog
+  - StoryId: 201
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 206
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 211
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 216
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 221
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 226
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 231
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 236
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 241
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 246
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 251
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 256
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 261
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 266
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 271
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 276
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 281
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 286
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 291
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 296
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 301
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 306
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 311
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 316
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 321
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 326
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 331
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 336
+    DialogPath: StoryBook/OptionStoryDialog
+  - StoryId: 361
+    DialogPath: StoryBook/OptionStoryGalaxyDialog
+  - StoryId: 365
+    DialogPath: StoryBook/OptionStoryGalaxyDialog
+  - StoryId: 371
+    DialogPath: StoryBook/OptionStoryGalaxyDialog
+  - StoryId: 375
+    DialogPath: StoryBook/OptionStoryGalaxyDialog
+  - StoryId: 381
+    DialogPath: StoryBook/OptionStoryGalaxyDialog
+  - StoryId: 385
+    DialogPath: StoryBook/OptionStoryGalaxyDialog
+  - StoryId: 391
+    DialogPath: StoryBook/OptionStoryGalaxyDialog
+  - StoryId: 395
+    DialogPath: StoryBook/OptionStoryGalaxyDialog

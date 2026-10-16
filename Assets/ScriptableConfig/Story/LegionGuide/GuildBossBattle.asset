@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: GuildBossBattle
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: ead25b3530f025b4f9e1e19c47410997, type: 2}
+  - {fileID: 11400000, guid: 4bdd6a341284afc4c82b056112726ea4, type: 2}
+  - {fileID: 11400000, guid: 79961fe56e1113a42b1d3563313ad2f1, type: 2}
+  - {fileID: 11400000, guid: f6d28e3a82201494cad61ac7855bd20a, type: 2}
+  - {fileID: 11400000, guid: d8743e03ef4476f4b90ed717cbbdca9c, type: 2}
+  - {fileID: 11400000, guid: 96a207c84d51fdc4fb7a7103d952e458, type: 2}
+  - {fileID: 11400000, guid: 7146bd2a3c8a7a344b47f115aff60e97, type: 2}
+  - {fileID: 11400000, guid: 4e3e89529283c5d4eaa51d6fce987169, type: 2}
+  NodeIdRecoder: 8

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5806d15bf38601ffe3ef2ef27fe451e0, type: 3}
+  m_Name: Click Map Entity In Logic Ex
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: f4503012f9152cd468cad1bb492cdeaa, type: 2}
+  position: {x: -216, y: 728}
+  ports:
+    keys:
+    - CheckFailed
+    - Entry
+    - Exit
+    values:
+    - _fieldName: CheckFailed
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 31e2036d718b1da46923587ca59b4cbf, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: c3ce8bd4522d4b24b825ae7ad6445247, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 31e2036d718b1da46923587ca59b4cbf, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 67
+  Entry: {}
+  Exit: {}
+  mEntityTag: 杖剑刷新点_羽国主线
+  mEntityStateExpect: 0
+  mSkipMapInteract: 1
+  mNeedWaitLogicComplete: 1
+  CheckFailed: {}

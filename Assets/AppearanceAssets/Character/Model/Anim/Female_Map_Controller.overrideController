@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Female_Map_Controller
+  m_Controller: {fileID: 9100000, guid: e133538494c6fb247b9216edcf23e4ec, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c4be4f8feb0e9e6458c42dabf90c1aa7, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 38cb2a38693eec84fb951616c6f636ac, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 0753abe6bf95f8e43bf74263c67ec08a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: cc971f4de2cae994ca13de51e738add8, type: 2}

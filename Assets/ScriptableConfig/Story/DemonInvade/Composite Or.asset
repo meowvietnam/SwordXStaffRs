@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acc5f56d3c9d5d4749f7ba145aca3747, type: 3}
+  m_Name: Composite Or
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: dc1a946cc860ec541817c7f771de398a, type: 2}
+  position: {x: -594.6838, y: 131.15887}
+  ports:
+    keys:
+    - Input
+    - Output
+    values:
+    - _fieldName: Input
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Output
+        node: {fileID: 11400000, guid: 3cd6d1532621d5648a436cc1423a8d64, type: 2}
+        reroutePoints: []
+      - fieldName: Output
+        node: {fileID: 11400000, guid: 2ba5cc1aeb97e8747b0ac576365f4f47, type: 2}
+        reroutePoints: []
+      - fieldName: Output
+        node: {fileID: 11400000, guid: c2c5b74ffdf704e4bb054d1a2f4a8b0d, type: 2}
+        reroutePoints: []
+      - fieldName: Output
+        node: {fileID: 11400000, guid: 15180dc406145f349b676de267008a12, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Output
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Input
+        node: {fileID: 11400000, guid: 8150f8be4d88b5845b86ca79de02bf8b, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 27
+  Input: {}
+  Output: {}

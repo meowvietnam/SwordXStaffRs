@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: LevelDoorActive
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 62deeecf0f887ab469a1cdcdd9862a62, type: 2}
+  - {fileID: 11400000, guid: db62245ecc1378e4a819f1a951f89de8, type: 2}
+  - {fileID: 11400000, guid: 28d1caa40cf2ef84996c8ecacc81b7ad, type: 2}
+  - {fileID: 11400000, guid: cc2068a84b1017144ab519457b8c6917, type: 2}
+  - {fileID: 11400000, guid: 1c70ebd50dec9b743a1898e3f14bda98, type: 2}
+  - {fileID: 11400000, guid: 0b7c6a32b5c9bae4a8f05806ac734602, type: 2}
+  - {fileID: 11400000, guid: b5c0e76afd83ed746865d282c23d3ccd, type: 2}
+  - {fileID: 11400000, guid: b8011ffeeac2cee49b0a973d97b3d5d0, type: 2}
+  - {fileID: 11400000, guid: d3cecc065c7858c42a75bdbb03cc42b1, type: 2}
+  - {fileID: 11400000, guid: 089af18b7e707a444a251cef9b5ef1bc, type: 2}
+  - {fileID: 11400000, guid: 2dadffe4cddaaf0479d0e6de09fdb1d9, type: 2}
+  - {fileID: 11400000, guid: 0f7358628d3e955428b816fa516ee84a, type: 2}
+  - {fileID: 11400000, guid: df89af5349d6c424c96ba92eab3d4dc7, type: 2}
+  NodeIdRecoder: 21

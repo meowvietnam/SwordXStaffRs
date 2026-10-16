@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: SweepGameGuide1
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: ddbfdcb9d06f18843901307d4fc3234e, type: 2}
+  - {fileID: 11400000, guid: 575465e3a5cda5b44b7bad547d9a04db, type: 2}
+  - {fileID: 11400000, guid: df35c67bf8f859b4bbcc3c381309e223, type: 2}
+  - {fileID: 11400000, guid: 991580eccd7225e439a82fd59c8eb6b4, type: 2}
+  - {fileID: 11400000, guid: ead6d81fd6f5a2e489cd9a7783062f87, type: 2}
+  - {fileID: 11400000, guid: e7865f97fdb78ad42b6fa8d96e4a7bb5, type: 2}
+  - {fileID: 11400000, guid: 72f5812adc10abc448e1c1e68e21ec93, type: 2}
+  - {fileID: 11400000, guid: 1e51acb7d5f602f4daef0ef408ccde50, type: 2}
+  - {fileID: 11400000, guid: b4e5b8ce05ee6044a97c1965b6a17aa5, type: 2}
+  - {fileID: 11400000, guid: 6f4f5a42abbb1694f97e093f2b2e4c3c, type: 2}
+  - {fileID: 11400000, guid: 73cfcde8998f3ae429a3b534c1610675, type: 2}
+  NodeIdRecoder: 11

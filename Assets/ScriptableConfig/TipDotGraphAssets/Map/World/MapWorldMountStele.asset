@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: MapWorldMountStele
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 0a41db4d6f84bea4abd46e72ed34fcad, type: 2}
+  - {fileID: 11400000, guid: c3d18452909c5a04c82ba57e68056ece, type: 2}
+  - {fileID: 11400000, guid: a6b78073ee3eff24080841023d637b9c, type: 2}
+  Type: 1
+  Scope: 2

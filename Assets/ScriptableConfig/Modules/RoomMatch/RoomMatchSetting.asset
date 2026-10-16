@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ff1d240738a89eebd0339a8f67ab364, type: 3}
+  m_Name: RoomMatchSetting
+  m_EditorClassIdentifier:
+  RoomTargetCatalogSpritesProxy:
+    mSerializeBuffer:
+    - Key: 12
+      Value:
+        mAssetGuid: 3102b0eeeeec15e4e8baf9f042531677
+    - Key: 15
+      Value:
+        mAssetGuid: 37d326c00478c9243873d21350059c4c
+  RoomTargetCatalogResultPanelPath:
+    mSerializeBuffer:
+    - Key: 12
+      Value: RoomMatch/RoomMatchResultBattleRoyalePanel
+    - Key: 15
+      Value: RoomMatch/RoomMatchResultActivityGamePanel
+  RoomTargetCatalogFunctionLimitTipKey:
+    mSerializeBuffer:
+    - Key: 12
+      Value: match_battle_royale_functionLimit_tip
+    - Key: 15
+      Value: match_activity_game_functionLimit_tip
+  RoomTargetCatalogExtraFunctionLimitTipKey:
+    mSerializeBuffer:
+    - Key: 12
+      Value: match_battle_royale_extra_functionLimit_tip

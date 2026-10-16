@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea2f3d83d53d097a7995d4ba72dd339d, type: 3}
+  m_Name: Map Wear Skill
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 63817bd97fc168a42b8fbacd862c303a, type: 2}
+  position: {x: 1384, y: -344}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: True
+        node: {fileID: 11400000, guid: a6a0e6ffae2b5c8499fceb9d11710f21, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: f3ad0b2cb8f744146af252d852b930d3, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 76
+  Entry: {}
+  Exit: {}
+  ItemTypes: 6400000065000000
+  OnlyEmptyPos: 1
+  SkillSlotContentKey: PlayerDetailInfoPanel.SkillContent
+  DetailPanelEmptySlotMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0
+  SkillEmptySlotMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0
+  SelectSkillMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0
+  WearSkillButtonMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0
+  SwitchTabMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 0.8, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0

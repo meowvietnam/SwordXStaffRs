@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7963a8ce08a3ab655a5259ae8d17ae6b, type: 3}
+  m_Name: AppearanceShotConfig
+  m_EditorClassIdentifier:
+  ProfessionConfigDict:
+    mSerializeBuffer:
+    - Key: 1
+      Value:
+        SceneBg: {fileID: 21300000, guid: 4aa691bc50853f1498a8091e126042eb, type: 2}
+        Bg: {fileID: 21300000, guid: 17ea4623d7f618b4299bc210c82423e2, type: 2}
+        ProfessionNameColor: {fileID: 11400000, guid: a449205f7671c7543a0f0158ee79b054, type: 2}
+        NameLineColor: {r: 1, g: 0.39607844, b: 0.39607844, a: 1}
+    - Key: 6
+      Value:
+        SceneBg: {fileID: 21300000, guid: 4aa691bc50853f1498a8091e126042eb, type: 2}
+        Bg: {fileID: 21300000, guid: 17ea4623d7f618b4299bc210c82423e2, type: 2}
+        ProfessionNameColor: {fileID: 11400000, guid: 0e4c1c2252be1304f99e9fb0f7012b37, type: 2}
+        NameLineColor: {r: 1, g: 0.39607844, b: 0.39607844, a: 1}
+    - Key: 2
+      Value:
+        SceneBg: {fileID: 21300000, guid: 4aa691bc50853f1498a8091e126042eb, type: 2}
+        Bg: {fileID: 21300000, guid: 17ea4623d7f618b4299bc210c82423e2, type: 2}
+        ProfessionNameColor: {fileID: 11400000, guid: dea7e3eeeaed52246b42439358da64de, type: 2}
+        NameLineColor: {r: 1, g: 0.6392157, b: 0.21960784, a: 1}
+    - Key: 10
+      Value:
+        SceneBg: {fileID: 21300000, guid: 4aa691bc50853f1498a8091e126042eb, type: 2}
+        Bg: {fileID: 21300000, guid: 17ea4623d7f618b4299bc210c82423e2, type: 2}
+        ProfessionNameColor: {fileID: 11400000, guid: 5b91d88fc4f7f0946a999e521b8d502a, type: 2}
+        NameLineColor: {r: 0.39607844, g: 0.54509807, b: 0.98039216, a: 1}
+    - Key: 11
+      Value:
+        SceneBg: {fileID: 21300000, guid: 4aa691bc50853f1498a8091e126042eb, type: 2}
+        Bg: {fileID: 21300000, guid: 17ea4623d7f618b4299bc210c82423e2, type: 2}
+        ProfessionNameColor: {fileID: 11400000, guid: 0dece1cad6b6a5843884c5ff633568aa, type: 2}
+        NameLineColor: {r: 0.39607844, g: 0.54509807, b: 0.98039216, a: 1}
+    - Key: 15
+      Value:
+        SceneBg: {fileID: 21300000, guid: 4aa691bc50853f1498a8091e126042eb, type: 2}
+        Bg: {fileID: 21300000, guid: 17ea4623d7f618b4299bc210c82423e2, type: 2}
+        ProfessionNameColor: {fileID: 11400000, guid: 88b7647cdf7a8e1488c216694593d5dd, type: 2}
+        NameLineColor: {r: 0.30980393, g: 0.8784314, b: 0.7254902, a: 1}
+  RegionConfigDict:
+    mSerializeBuffer:
+    - Key: 0
+      Value:
+        Logo: {fileID: 21300000, guid: 128382c3e2c373b4ca98e1b6246fbb8b, type: 2}
+    - Key: 1
+      Value:
+        Logo: {fileID: 21300000, guid: 446ecbb7101bcc54e832313ef5e44a96, type: 2}
+    - Key: 4
+      Value:
+        Logo: {fileID: 21300000, guid: 56aca173e431b5c4aa51b13d615870c7, type: 2}
+    - Key: 6
+      Value:
+        Logo: {fileID: 21300000, guid: 446ecbb7101bcc54e832313ef5e44a96, type: 2}
+    - Key: 3
+      Value:
+        Logo: {fileID: 21300000, guid: 446ecbb7101bcc54e832313ef5e44a96, type: 2}

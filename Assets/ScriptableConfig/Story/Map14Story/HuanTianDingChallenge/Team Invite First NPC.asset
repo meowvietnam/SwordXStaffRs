@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff4c6c66710d8348e74e76b539675408, type: 3}
+  m_Name: Team Invite First NPC
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 5e74bce1170d8af429abeffa6c685952, type: 2}
+  position: {x: 2040, y: 648}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 4c5ea12cd854c774d9aec21ccc7e3b1b, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 5e361cfd11b6fec48a7ec8c1a6392971, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 35
+  Entry: {}
+  Exit: {}
+  PartnerBtnUIKey: TeamInvitePanel.PartnerBtn
+  PartnerBtnMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0
+  NpcMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0
+  ConfirmBtnUIKey: TeamInvitePanel.ConfirmBtn
+  ConfirmBtnMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0

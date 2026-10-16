@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: PhoenixRegionLeave
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 4a59a3cef6ee62343a149800fe0e0b65, type: 2}
+  - {fileID: 11400000, guid: 49bc679f11a3dfd4f83e5182045185d7, type: 2}
+  - {fileID: 11400000, guid: 08c790993d3649b46a6953f8bd722c2a, type: 2}
+  - {fileID: 11400000, guid: 9efb1794dcdd81241b28756f93b1ab84, type: 2}
+  - {fileID: 11400000, guid: 8aa357c8573cd5e4fab9fb705ba6cc74, type: 2}
+  - {fileID: 11400000, guid: 5ea646a155558234da1ab2da24a38951, type: 2}
+  - {fileID: 11400000, guid: 054e1fbd5f4defa48ac45fa3e9c4632c, type: 2}
+  - {fileID: 11400000, guid: 3fb3a72bb7c735448bc61c1b720e94cb, type: 2}
+  - {fileID: 11400000, guid: 3a7db5f3b107f3f45be3bc9e4841940f, type: 2}
+  NodeIdRecoder: 23

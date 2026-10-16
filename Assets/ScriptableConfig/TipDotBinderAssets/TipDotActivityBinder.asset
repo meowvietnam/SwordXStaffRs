@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04b26f954e8204baa5bb29917686e262, type: 3}
+  m_Name: TipDotActivityBinder
+  m_EditorClassIdentifier:
+  BinderDict:
+    mSerializeBuffer:
+    - Key: 13
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: b500ec7043e534c46bf153660106c6b4, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 100
+            Value: {fileID: 11400000, guid: b500ec7043e534c46bf153660106c6b4, type: 2}
+          - Key: 200
+            Value: {fileID: 11400000, guid: b500ec7043e534c46bf153660106c6b4, type: 2}
+          - Key: 204
+            Value: {fileID: 11400000, guid: b500ec7043e534c46bf153660106c6b4, type: 2}
+          - Key: 209
+            Value: {fileID: 11400000, guid: 0b74f272821c56f49914631e1b82fc49, type: 2}
+    - Key: 18
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: bc1833aa1bcb8bd43aea7a67387d38df, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 100
+            Value: {fileID: 11400000, guid: bc1833aa1bcb8bd43aea7a67387d38df, type: 2}
+    - Key: 15
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: f92fcb6e2c11f844d98ae92cfdde8d15, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 17
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 38b24d8806d8e8e498b29133203dd06f, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 5
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 335a60a4e1b241a4b92597c838f511db, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 0
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 7fc9ff9edec0ee14c8dc601d808e984f, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 21
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 95ccd954f1bed0a49b08bc3715c78083, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 202
+            Value: {fileID: 11400000, guid: a9d36e6b317cff74fb3c0cbecdd4c3eb, type: 2}
+          - Key: 200
+            Value: {fileID: 11400000, guid: f775ec419da08e44b97579b9a721fb1c, type: 2}
+          - Key: 199
+            Value: {fileID: 11400000, guid: 95ccd954f1bed0a49b08bc3715c78083, type: 2}
+          - Key: 2061
+            Value: {fileID: 11400000, guid: 95ccd954f1bed0a49b08bc3715c78083, type: 2}
+          - Key: 2071
+            Value: {fileID: 11400000, guid: f775ec419da08e44b97579b9a721fb1c, type: 2}
+    - Key: 19
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 5bdc387f3597d5c4dbaf4cbcfc17308a, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 20
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 97149fe971c05b04baca9b03aca430e1, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 2065
+            Value: {fileID: 11400000, guid: 821e745f108a77943bf9d2bdda873255, type: 2}
+    - Key: 16
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 14137f7072921d345b68f296670feded, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 200
+            Value: {fileID: 11400000, guid: 748145ccc97d9324f808fe003a41f566, type: 2}
+          - Key: 206
+            Value: {fileID: 11400000, guid: 421dffb9fefa0c940a9bf0cab29e9613, type: 2}
+          - Key: 208
+            Value: {fileID: 11400000, guid: 421dffb9fefa0c940a9bf0cab29e9613, type: 2}
+    - Key: 6
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: eb51d935afd538d41956c5b8e0e3f815, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 13
+            Value: {fileID: 11400000, guid: 4a6e813d6b270a44fa30cc6a5f28fc78, type: 2}
+    - Key: 12
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 266f74b460dc97147b7203e1d2976f83, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 202
+            Value: {fileID: 11400000, guid: 266f74b460dc97147b7203e1d2976f83, type: 2}
+          - Key: 200
+            Value: {fileID: 11400000, guid: 162233fd87c862f408deec663f895466, type: 2}
+          - Key: 204
+            Value: {fileID: 11400000, guid: 9b8ed123bfcc3fe46a4a7a08c5cbcb07, type: 2}
+          - Key: 206
+            Value: {fileID: 11400000, guid: 094667d273f15ca47bac53d736a70b34, type: 2}
+          - Key: 2076
+            Value: {fileID: 11400000, guid: 162233fd87c862f408deec663f895466, type: 2}
+          - Key: 2077
+            Value: {fileID: 11400000, guid: d0648ce5096aba8418a30a3397230c8a, type: 2}
+    - Key: 23
+      Value:
+        DefaultGraphNode: {fileID: 0}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 200
+            Value: {fileID: 11400000, guid: 0cd46b83f221c9b49933c572d79329b4, type: 2}
+          - Key: 102
+            Value: {fileID: 11400000, guid: 0cd46b83f221c9b49933c572d79329b4, type: 2}
+    - Key: 14
+      Value:
+        DefaultGraphNode: {fileID: 0}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 200
+            Value: {fileID: 11400000, guid: 9824556d8613f824f9fb85f34499ef9f, type: 2}
+    - Key: 27
+      Value:
+        DefaultGraphNode: {fileID: 0}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 204
+            Value: {fileID: 11400000, guid: eb52930cb0d8aae44861eff57d448a65, type: 2}
+    - Key: 26
+      Value:
+        DefaultGraphNode: {fileID: 0}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 204
+            Value: {fileID: 11400000, guid: 48470b91686e35646b6a33351d442b16, type: 2}
+    - Key: 1
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: c0ad457e433d5604a8d6e475c0d554c5, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 24
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: f33b9ad3ebdbce94397a04bcfa66d762, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 29
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 3ddfa06ec1f17174182680558a205655, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 22
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 9214e111e149ac04d8e99645ffef04d2, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 30
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 70ea8a204e9667d488a5cda092d9fc31, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 33
+      Value:
+        DefaultGraphNode: {fileID: 11400000, guid: 8df80dcacddf3354282bcdb26a12fd66, type: 2}
+        OverrideGraphNodeDict:
+          mSerializeBuffer: []
+    - Key: 32
+      Value:
+        DefaultGraphNode: {fileID: 0}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 209
+            Value: {fileID: 11400000, guid: 2d1315e6016a1784986e42a6283748a2, type: 2}
+    - Key: 10
+      Value:
+        DefaultGraphNode: {fileID: 0}
+        OverrideGraphNodeDict:
+          mSerializeBuffer:
+          - Key: 209
+            Value: {fileID: 11400000, guid: b9f22fd26e1bb4e4b97d98584fad6516, type: 2}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: ChickFly
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: eac492e28053901419e3e5e3d622fdc5, type: 2}
+  - {fileID: 11400000, guid: 2e54d611e5fdf0040989e7239fdcfcd4, type: 2}
+  - {fileID: 11400000, guid: 7d789d46c4702674ea4e52f96ff16007, type: 2}
+  - {fileID: 11400000, guid: bbf01e9225b2cc040a44d129abe06670, type: 2}
+  - {fileID: 11400000, guid: fcfa1616cf880a84995c22a23fb25fde, type: 2}
+  - {fileID: 11400000, guid: 19fbed3191516464bb1629e5bd4c475b, type: 2}
+  - {fileID: 11400000, guid: 451cd2b50adf05d489ca563058bb3247, type: 2}
+  - {fileID: 11400000, guid: 943c1eab364b45248b6f42447c4fe8f6, type: 2}
+  - {fileID: 11400000, guid: cd61875980c28584a8f86208ca0a3166, type: 2}
+  - {fileID: 11400000, guid: a9dbe53b1406de540b054400b09f8989, type: 2}
+  - {fileID: 11400000, guid: e720db77cb12ecf4d8da7598b9c7b0b5, type: 2}
+  NodeIdRecoder: 65

@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c02912a1472202673b929106f4d7fc6, type: 3}
+  m_Name: Map Position Change Type
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 8ddf9a37f938d3b46a98590f597f9fa9, type: 2}
+  position: {x: 664, y: 440}
+  ports:
+    keys:
+    - GridPosIn
+    - VectorPosOut
+    - VectorPosIn
+    - GridPosOut
+    values:
+    - _fieldName: GridPosIn
+      _node: {fileID: 11400000}
+      _typeQualifiedName: Common.Pos2d, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: VectorPosOut
+      _node: {fileID: 11400000}
+      _typeQualifiedName: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: VectorPosIn
+      _node: {fileID: 11400000}
+      _typeQualifiedName: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Result
+        node: {fileID: 11400000, guid: 4fe0966c115059f4e9fddea29863e8b0, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: GridPosOut
+      _node: {fileID: 11400000}
+      _typeQualifiedName: Common.Pos2d, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Pos
+        node: {fileID: 11400000, guid: 60b4081742868354c9df51150841d684, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 47
+  TransferType: 1
+  GridPosIn:
+    X: 0
+    Y: 0
+  VectorPosOut: {x: 0, y: 0}
+  VectorPosIn: {x: 0, y: 0}
+  GridPosOut:
+    X: 0
+    Y: 0

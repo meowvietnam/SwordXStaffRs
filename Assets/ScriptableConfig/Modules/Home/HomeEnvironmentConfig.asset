@@ -1,0 +1,1344 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c217dec45a301bd5662bea547a7e95d2, type: 3}
+  m_Name: HomeEnvironmentConfig
+  m_EditorClassIdentifier:
+  HomeTimeScale: 30
+  SecondsPerMinute: 60
+  MinutesPerHour: 60
+  HoursPerDay: 24
+  DaysPerMonth: 30
+  MonthsPerYear: 12
+  DayStageList:
+  - Stage: 4
+    Time:
+      Hour: 0
+      Minute: 0
+      Second: 0
+  - Stage: 1
+    Time:
+      Hour: 5
+      Minute: 0
+      Second: 0
+  - Stage: 2
+    Time:
+      Hour: 7
+      Minute: 0
+      Second: 0
+  - Stage: 3
+    Time:
+      Hour: 18
+      Minute: 0
+      Second: 0
+  - Stage: 4
+    Time:
+      Hour: 20
+      Minute: 0
+      Second: 0
+  FastCycleDays: 1
+  FastCycleDaySeconds: 2.5
+  FastCycleCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.3046025
+      outSlope: 0.3046025
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.048076924
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: -0
+      outSlope: -0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.026223779
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  RefreshDayTime:
+    Hour: 8
+    Minute: 0
+    Second: 0
+  HomeLightTimeConfigs:
+  - BeginTime:
+      Hour: 0
+      Minute: 0
+      Second: 0
+    DefaultLights:
+    - Name: DoorLight
+      IsOn: 1
+    - Name: LobbyLight
+      IsOn: 1
+    - Name: BedRoomLight
+      IsOn: 1
+    - Name: StudyLight
+      IsOn: 1
+    - Name: DeskLight
+      IsOn: 0
+    - Name: DiningTableLight
+      IsOn: 0
+    Overrides:
+    - BehaviourType: Sleep
+      LightOverrides:
+      - Index: 1
+        IsOn: 0
+      - Index: 2
+        IsOn: 0
+      - Index: 3
+        IsOn: 0
+    - BehaviourType: Read
+      LightOverrides:
+      - Index: 4
+        IsOn: 1
+    - BehaviourType: Cook
+      LightOverrides: []
+    - BehaviourType: Eat
+      LightOverrides:
+      - Index: 5
+        IsOn: 1
+    - BehaviourType: TreeLie
+      LightOverrides: []
+    - BehaviourType: TreeSit
+      LightOverrides: []
+    - BehaviourType: Idle
+      LightOverrides: []
+    - BehaviourType: IdleB
+      LightOverrides: []
+    - BehaviourType: BedSit
+      LightOverrides: []
+  - BeginTime:
+      Hour: 6
+      Minute: 0
+      Second: 0
+    DefaultLights:
+    - Name: DoorLight
+      IsOn: 0
+    - Name: LobbyLight
+      IsOn: 0
+    - Name: DeskLight
+      IsOn: 0
+    - Name: BedRoomLight
+      IsOn: 0
+    - Name: StudyLight
+      IsOn: 0
+    - Name: StudyLight
+      IsOn: 0
+    - Name: DiningTableLight
+      IsOn: 0
+    Overrides: []
+  - BeginTime:
+      Hour: 17
+      Minute: 0
+      Second: 0
+    DefaultLights: []
+    Overrides: []
+  - BeginTime:
+      Hour: 18
+      Minute: 0
+      Second: 0
+    DefaultLights:
+    - Name: DoorLight
+      IsOn: 1
+    - Name: LobbyLight
+      IsOn: 1
+    - Name: BedRoomLight
+      IsOn: 1
+    - Name: StudyLight
+      IsOn: 1
+    - Name: DeskLight
+      IsOn: 0
+    - Name: DanluLight
+      IsOn: 1
+    - Name: DiningTableLight
+      IsOn: 0
+    Overrides:
+    - BehaviourType: Sleep
+      LightOverrides:
+      - Index: 1
+        IsOn: 0
+      - Index: 2
+        IsOn: 0
+      - Index: 3
+        IsOn: 0
+    - BehaviourType: Read
+      LightOverrides:
+      - Index: 4
+        IsOn: 1
+    - BehaviourType: Cook
+      LightOverrides: []
+    - BehaviourType: Eat
+      LightOverrides:
+      - Index: 6
+        IsOn: 1
+    - BehaviourType: TreeLie
+      LightOverrides: []
+    - BehaviourType: TreeSit
+      LightOverrides: []
+    - BehaviourType: Idle
+      LightOverrides: []
+    - BehaviourType: IdleB
+      LightOverrides: []
+    - BehaviourType: BedSit
+      LightOverrides: []
+    - BehaviourType: ObserverStar
+      LightOverrides:
+      - Index: 1
+        IsOn: 0
+      - Index: 2
+        IsOn: 0
+      - Index: 3
+        IsOn: 0
+  EffectLightOnTime:
+    Hour: 18
+    Minute: 0
+    Second: 0
+  EffectLightOffTime:
+    Hour: 6
+    Minute: 0
+    Second: 0
+  PlayerBehaviourSettings:
+    DefaultMoveSpeed: 1.4
+  PlayerBehaviourList:
+  - BehaviourType: IdleB
+    Furniture: 10000
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 112980774a1155e4da8a5e875aaf21d9, type: 2}
+    Enter: {fileID: 11400000, guid: 674bbe757c994c248be3a36d59b9c9cf, type: 2}
+    Exit: {fileID: 11400000, guid: 590c48e26447fe147b794a1297537b0f, type: 2}
+  - BehaviourType: Sleep
+    Furniture: 0
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 0f69d08e24cda6241a03379dd5c3af11, type: 2}
+    Enter: {fileID: 11400000, guid: f072d691ae96e7044896e0381ee6772f, type: 2}
+    Exit: {fileID: 11400000, guid: 74e3fc108c17f1741b6c751967987700, type: 2}
+  - BehaviourType: Read
+    Furniture: 1
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 4c92ca366a550ee4babe87a6330b460e, type: 2}
+    Enter: {fileID: 11400000, guid: f94c9e53cbe4be84393e78fd05c2104d, type: 2}
+    Exit: {fileID: 11400000, guid: 15b92349337b1ce4d8c6f19a45cd7c78, type: 2}
+  - BehaviourType: Eat
+    Furniture: 2
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 3fa8d2a4ed1f2a14c887376e89894ced, type: 2}
+    Enter: {fileID: 11400000, guid: 1518030d012fc064fb56d733ce775d0c, type: 2}
+    Exit: {fileID: 11400000, guid: f56891173d3cf544f8049dbff709d687, type: 2}
+  - BehaviourType: Idle
+    Furniture: 10000
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: aa9b35a89b7431b42bfd39a3d0ae24ea, type: 2}
+    Enter: {fileID: 11400000, guid: d1b14c1f110c738499e1dde6656f460f, type: 2}
+    Exit: {fileID: 11400000, guid: 8f2e8369fbf495e4d95fec07d4f165f7, type: 2}
+  - BehaviourType: BedSit
+    Furniture: 0
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: ee349c029c5e2fc4090c39958f6a522f, type: 2}
+    Enter: {fileID: 11400000, guid: 4ecc6f1e67ba4fe46b8c58fb6eed3cdf, type: 2}
+    Exit: {fileID: 11400000, guid: 2d97609f0a992444991064e0078a2307, type: 2}
+  - BehaviourType: PutOnSleepClothes
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 26
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 0f69d08e24cda6241a03379dd5c3af11, type: 2}
+    Enter: {fileID: 11400000, guid: 432cc8f6ee6caba4386e941d0232e476, type: 2}
+    Exit: {fileID: 11400000, guid: f433ad4d77e384145afffd79e02d8b07, type: 2}
+  - BehaviourType: PutOffSleepClothes
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 26
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 0f69d08e24cda6241a03379dd5c3af11, type: 2}
+    Enter: {fileID: 11400000, guid: de29f912f7ca22348a9c688fc59e7724, type: 2}
+    Exit: {fileID: 11400000, guid: 6551167cbb580234c9ed83f06faa1230, type: 2}
+  - BehaviourType: Training
+    Furniture: 7
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 63c68d26209c03b42bb2f240ccb60e95, type: 2}
+    Enter: {fileID: 11400000, guid: d67641fb9860f50448fab526cc726fe3, type: 2}
+    Exit: {fileID: 11400000, guid: 32763263fe9edfc45be76a3833f190ab, type: 2}
+  - BehaviourType: WatchWeapon
+    Furniture: 7
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 90b2575928b38c44086b115d30377fb0, type: 2}
+    Enter: {fileID: 11400000, guid: 4142abf68bc1ba1449bdb3d0488b6888, type: 2}
+    Exit: {fileID: 11400000, guid: 19b99250bdc0c5040b80a3d9e46a7383, type: 2}
+  - BehaviourType: Exercise
+    Furniture: 10000
+    IsGeneral: 1
+    ExecuteOption: 56
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 53f3ca43dcc689845997e951979f40ed, type: 2}
+    Enter: {fileID: 11400000, guid: 94799df355e745b4db999e15ca019a67, type: 2}
+    Exit: {fileID: 11400000, guid: f5414690d987abd4ca55604fd9e44891, type: 2}
+  - BehaviourType: Sweep
+    Furniture: 10000
+    IsGeneral: 1
+    ExecuteOption: 24
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: df78353226104df46918a3195602ffd3, type: 2}
+    Enter: {fileID: 11400000, guid: a94861fc613deac4c87e0bec4de9101a, type: 2}
+    Exit: {fileID: 11400000, guid: 709aab9acd3a00a40be37236e2cdd6f0, type: 2}
+  - BehaviourType: Sweep2
+    Furniture: 10000
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 9d211ee0306fc5c41a4f990f72930da6, type: 2}
+    Enter: {fileID: 11400000, guid: 912c3c5cbf33b9b4681335e511e3e8a0, type: 2}
+    Exit: {fileID: 11400000, guid: 7e98f05bfb4241c478e01ec859b8854e, type: 2}
+  - BehaviourType: StoryStun
+    Furniture: 10000
+    IsGeneral: 1
+    ExecuteOption: 4
+    DefaultDuration: 100000
+    GoTo: {fileID: 11400000, guid: 49f36b4820e98504f8a19d74f447de39, type: 2}
+    Enter: {fileID: 11400000, guid: 507613f0c05e3ec44b344389c5465ae7, type: 2}
+    Exit: {fileID: 11400000, guid: 06d6dbb601e4a6041a47ef76f8ccb118, type: 2}
+  - BehaviourType: StoryWakeUp
+    Furniture: 10000
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 7c3244ddbae471c44915354d84a32bd9, type: 2}
+    Enter: {fileID: 11400000, guid: 6d36d3ea68a39844e982b0a2e838fd11, type: 2}
+    Exit: {fileID: 11400000, guid: 22c8403423d7eba4ba2f1d73596cdab0, type: 2}
+  - BehaviourType: ObserverStar
+    Furniture: 12
+    IsGeneral: 1
+    ExecuteOption: 0
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 73e0f190ea7ec9248a9e4585d70c7fc1, type: 2}
+    Enter: {fileID: 11400000, guid: 5f3ba8f54cfa5014db5cbd77dc2d1aaa, type: 2}
+    Exit: {fileID: 11400000, guid: 7898fc513906f434ca34ad28fc72a606, type: 2}
+  - BehaviourType: EditHomeSkin
+    Furniture: 10000
+    IsGeneral: 1
+    ExecuteOption: 4
+    DefaultDuration: 100000000
+    GoTo: {fileID: 11400000, guid: f7675f0381856a643bd71efa449123c4, type: 2}
+    Enter: {fileID: 11400000, guid: 670aeb9c4ab5bc347b4f6e1a7daaeb6d, type: 2}
+    Exit: {fileID: 11400000, guid: d6a185d96ce6bf246aa7275fff9f54c2, type: 2}
+  PlayerTimeConfigList:
+  - GroupId: 0
+    BeginTime:
+      Hour: 0
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Sleep
+      Probability: 8
+      DurationSecondsRange: {x: 451, y: 800}
+    - BehaviourType: Read
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: BedSit
+      Probability: 95
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 1
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList:
+    - BehaviourType: Sleep
+      IsOpposite: 1
+      Count: 1
+  - GroupId: 1
+    BeginTime:
+      Hour: 7
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Sleep
+      Probability: 345
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Read
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: BedSit
+      Probability: 595
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 1
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 2
+    BeginTime:
+      Hour: 8
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 500
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 255
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 1
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 9
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 115
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 400
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 55
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 55
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 150
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 55
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 10
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 10
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 235
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 235
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 300
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 1
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 11
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 155
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 500
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 85
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 85
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 85
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 45
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 20
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 1
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 12
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 155
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 500
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 65
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 85
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 85
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 45
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 40
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 1
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 13
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 220
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 1
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 14
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 220
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 1
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 15
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 300
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 275
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 30
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 16
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 500
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 25
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 1
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 17
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 500
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 75
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 1
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 18
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Read
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 100
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 40
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 25
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 25
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 200
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 50
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList: []
+  - GroupId: 0
+    BeginTime:
+      Hour: 22
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: Sleep
+      Probability: 90
+      DurationSecondsRange: {x: 36, y: 5}
+    - BehaviourType: Read
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Cook
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Eat
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeLie
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeSit
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Idle
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: IdleB
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: BedSit
+      Probability: 40
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Training
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: WatchWeapon
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Exercise
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep2
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: Sweep
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: ObserverStar
+      Probability: 40
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeObserver
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    - BehaviourType: TreeGift
+      Probability: 5
+      DurationSecondsRange: {x: 1800, y: 2700}
+    CountLimitList:
+    - BehaviourType: Sleep
+      IsOpposite: 1
+      Count: 1
+  PutOnSleepClothesTime:
+    Hour: 22
+    Minute: 0
+    Second: 0
+  PutOffSleepClothesTime:
+    Hour: 8
+    Minute: 0
+    Second: 0
+  PetBehaviourSettings:
+    DefaultMoveSpeed: 2
+  PetBehaviourDict:
+    mSerializeBuffer:
+    - Key: 1
+      Value:
+      - BehaviourType: PetOutsideHomeIdle
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 5605e9d2874493a4cb27c0a04654cecf, type: 2}
+        Enter: {fileID: 0}
+        Exit: {fileID: 0}
+      - BehaviourType: PetOutsideHomeIdle2
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 77dfa62567ff14f449eaaab6f8e0964f, type: 2}
+        Enter: {fileID: 11400000, guid: 28cba1cce1aafc44b9fa2a4e5d99a368, type: 2}
+        Exit: {fileID: 11400000, guid: 3d7b72ed20b3d8c4b8d81d31f5dd75a1, type: 2}
+      - BehaviourType: PetOutsideHomeIdle3
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 8139bc719d7c05242a1aec2a1d079e26, type: 2}
+        Enter: {fileID: 11400000, guid: 150791a7ed70c5945a334d118ff846ed, type: 2}
+        Exit: {fileID: 11400000, guid: 725be9e042ddaa34b925c6c59e309b50, type: 2}
+      - BehaviourType: PetOutsideHomeIdle4
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 977c8cc093bd7624fb1385bf0cd8eeb1, type: 2}
+        Enter: {fileID: 11400000, guid: ec70dd259b7691145b6eac85f0eb1eed, type: 2}
+        Exit: {fileID: 11400000, guid: 7a3b1d2a28837334b89a16c01f9e8165, type: 2}
+      - BehaviourType: PetInsideHomeSleep1
+        Furniture: 0
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 28f078e7663f63745811aa25e69452f5, type: 2}
+        Enter: {fileID: 11400000, guid: d5ebca6e3fc867244b3f55b4acee8e58, type: 2}
+        Exit: {fileID: 11400000, guid: a727c9e8450e75e46a0e873812390106, type: 2}
+      - BehaviourType: PetInsideHomeSleep2
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 79900bcd4f308ff4fbff5ea0dc670f0c, type: 2}
+        Enter: {fileID: 11400000, guid: 88d5bd9cd481ecc47b67344f3cad223f, type: 2}
+        Exit: {fileID: 11400000, guid: 2a5ef86a8193e6042928a6014636210b, type: 2}
+      - BehaviourType: PetInsideHomeSleep3
+        Furniture: 1
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: df2701cea9fb19f4cac8bc5b59130734, type: 2}
+        Enter: {fileID: 11400000, guid: be42c3c7596ad6e46adafd6560740c0d, type: 2}
+        Exit: {fileID: 11400000, guid: 23c69ee2ca1cf7949a221c02b3943a86, type: 2}
+      - BehaviourType: PetInsideHomeSleep4
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 437c1b74dba09ba46aced8d3e22ba680, type: 2}
+        Enter: {fileID: 11400000, guid: c60dabe5ab38d504d89fa654bb2df33b, type: 2}
+        Exit: {fileID: 11400000, guid: e6c64536f84d67b48a06257050c954e5, type: 2}
+    - Key: 0
+      Value:
+      - BehaviourType: PetOutsideHomeIdle
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 2b325db48eebece48a29018f9d5022bf, type: 2}
+        Enter: {fileID: 11400000, guid: 4523bcfaaafc7004f842d5cb055ae390, type: 2}
+        Exit: {fileID: 11400000, guid: a5f6c1c40926ef248ac5f744ed5450a2, type: 2}
+      - BehaviourType: PetOutsideHomeIdle2
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: e12fa1227db0d914895cc9836c2a12a8, type: 2}
+        Enter: {fileID: 11400000, guid: 249f77d793e649c4ca4055d625c5cd73, type: 2}
+        Exit: {fileID: 11400000, guid: 492717de8f0bbfd4997e88be4371776a, type: 2}
+      - BehaviourType: PetOutsideHomeIdle3
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 109eb1a410ec83247b2aad59ac1b3b1c, type: 2}
+        Enter: {fileID: 11400000, guid: bff12368ff30fd44399bd30c1bf8fde6, type: 2}
+        Exit: {fileID: 11400000, guid: 353a111e55fa69942a93d10e7c7f8006, type: 2}
+      - BehaviourType: PetOutsideHomeIdle4
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 13bd994aebaf28a42925b90077db5535, type: 2}
+        Enter: {fileID: 11400000, guid: 5a58f42ce557f054b95230e5accfc8e7, type: 2}
+        Exit: {fileID: 11400000, guid: b385435bce4d9e94fb33aaf40442ba2f, type: 2}
+      - BehaviourType: PetInsideHomeSleep1
+        Furniture: 0
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 9f8b62ef70a6a654ca5219ad8c314749, type: 2}
+        Enter: {fileID: 11400000, guid: 0aa67c5ec0340544eb1c47c78d59d7ea, type: 2}
+        Exit: {fileID: 11400000, guid: a3c3d2f13ba67d241bc75d4684128cb7, type: 2}
+      - BehaviourType: PetInsideHomeSleep2
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: fae2d593160780248a0fb9b6dc2bbb99, type: 2}
+        Enter: {fileID: 11400000, guid: 79f54778f76620f4ba68dff22e1cd09c, type: 2}
+        Exit: {fileID: 11400000, guid: 96e3222923db58541b3218b3ffcf5b60, type: 2}
+      - BehaviourType: PetInsideHomeSleep3
+        Furniture: 1
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 90c29aeb12b24dc4d944d6aa53f46eab, type: 2}
+        Enter: {fileID: 11400000, guid: 63eb55948eac33f4abb13facbfb2e213, type: 2}
+        Exit: {fileID: 11400000, guid: 1538d4808e216a64e8b762fb920eedf9, type: 2}
+      - BehaviourType: PetInsideHomeSleep4
+        Furniture: 10000
+        IsGeneral: 1
+        ExecuteOption: 0
+        DefaultDuration: 0
+        GoTo: {fileID: 11400000, guid: 7c9bc4425dd8e76459d2d4ee08fc6fd9, type: 2}
+        Enter: {fileID: 11400000, guid: 0620e45a5a9ca804e9b3b2022f91621d, type: 2}
+        Exit: {fileID: 11400000, guid: 9cc2e44712ceca446bff95d42c33bac9, type: 2}
+  PetTimeConfigList:
+  - GroupId: 0
+    BeginTime:
+      Hour: 0
+      Minute: 0
+      Second: 0
+    ConfigList:
+    - BehaviourType: PetOutsideHomeIdle
+      Probability: 2
+      DurationSecondsRange: {x: 1800, y: 3600}
+    - BehaviourType: PetOutsideHomeIdle2
+      Probability: 2
+      DurationSecondsRange: {x: 1800, y: 3600}
+    - BehaviourType: PetOutsideHomeIdle3
+      Probability: 2
+      DurationSecondsRange: {x: 1800, y: 3600}
+    - BehaviourType: PetOutsideHomeIdle4
+      Probability: 1
+      DurationSecondsRange: {x: 3600, y: 7200}
+    - BehaviourType: PetInsideHomeSleep1
+      Probability: 1
+      DurationSecondsRange: {x: 3600, y: 7200}
+    - BehaviourType: PetInsideHomeSleep2
+      Probability: 1
+      DurationSecondsRange: {x: 3600, y: 7200}
+    - BehaviourType: PetInsideHomeSleep3
+      Probability: 1
+      DurationSecondsRange: {x: 3600, y: 7200}
+    - BehaviourType: PetInsideHomeSleep4
+      Probability: 1
+      DurationSecondsRange: {x: 3600, y: 7200}
+    CountLimitList: []
+  PetInfluenceByPlayerConfigList: []
+  NpcBehaviourSettings:
+    DefaultMoveSpeed: 1.4
+  NpcBehaviourList:
+  - BehaviourType: =====Npc=====
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 4
+    DefaultDuration: 0
+    GoTo: {fileID: 0}
+    Enter: {fileID: 0}
+    Exit: {fileID: 0}
+  - BehaviourType: IdleFloorLeft
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 4
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 32eb341f808e8024e895c1b05c52492a, type: 2}
+    Enter: {fileID: 11400000, guid: 34a2518d7cf3c6c469a36c9079e81791, type: 2}
+    Exit: {fileID: 11400000, guid: 043cc45524d56394c95d9f80b806cc3a, type: 2}
+  - BehaviourType: IdleFloorRight
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 4
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 9ac39aac392300f44bbbf9a3fc712078, type: 2}
+    Enter: {fileID: 11400000, guid: 99a01b06aeeacec4a990afeddb0fffe8, type: 2}
+    Exit: {fileID: 11400000, guid: 807b8338847dfcb45b6cd967742ec7fc, type: 2}
+  - BehaviourType: IdleSecondLeft
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 4
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 03c04049e5b31d24f821efb007253c70, type: 2}
+    Enter: {fileID: 11400000, guid: 836fdc54c5aa66746a3bcf3c07ccc6cb, type: 2}
+    Exit: {fileID: 11400000, guid: 520a673c2c0b496418e93d62740a6c02, type: 2}
+  - BehaviourType: IdleSecondRight
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 12
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 05e8055593cf64244a4bd8b845e2338c, type: 2}
+    Enter: {fileID: 11400000, guid: 108b8eb6414204e4a918e32deb6e6248, type: 2}
+    Exit: {fileID: 11400000, guid: 67c6cd67f4dc15044b467f8465efca87, type: 2}
+  - BehaviourType: IdleTreeLeft
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 12
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 55ac616c2a43f854695c7ee8b8e81bf8, type: 2}
+    Enter: {fileID: 11400000, guid: 78459902479aa3742a78f89f0dbea923, type: 2}
+    Exit: {fileID: 11400000, guid: f3ab054470c97b04dad4d0a7c2e4373d, type: 2}
+  - BehaviourType: IdleTreeRight
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 12
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 2b03f59e46254d449bbaaa80038ea75f, type: 2}
+    Enter: {fileID: 11400000, guid: 3409f09a9a4428946b9549c4b9071455, type: 2}
+    Exit: {fileID: 11400000, guid: 51ccd24f135ed06459bcc7b41aec8584, type: 2}
+  - BehaviourType: PortalLeave
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 12
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: c3a9c075fd1b15c44b608113d13d63a7, type: 2}
+    Enter: {fileID: 11400000, guid: 6f40d699d0dc12e4081cf046e1986472, type: 2}
+    Exit: {fileID: 11400000, guid: 3de1e8bcc7ea25642ae4995535523900, type: 2}
+  - BehaviourType: TurnLeft
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 12
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 199e202881801bb419176629b9618b2a, type: 2}
+    Enter: {fileID: 11400000, guid: 6d5837d30f4710d4e9289e5067c9ae26, type: 2}
+    Exit: {fileID: 11400000, guid: ec63d6a5d92c8354eb318c29c42234dc, type: 2}
+  - BehaviourType: TurnRight
+    Furniture: 10000
+    IsGeneral: 0
+    ExecuteOption: 12
+    DefaultDuration: 0
+    GoTo: {fileID: 11400000, guid: 844b3b57a06f7e04ea39e987133eb803, type: 2}
+    Enter: {fileID: 11400000, guid: 81f72e9e23b404140a8782188fcae7f8, type: 2}
+    Exit: {fileID: 11400000, guid: 93177660a26d06344b9f64ec1e7b1a95, type: 2}
+  MeteorConfig:
+    BeginTime:
+      Hour: 20
+      Minute: 0
+      Second: 0
+    EndTime:
+      Hour: 6
+      Minute: 0
+      Second: 0
+    Probability: 1
+    Interval: 600
+    Templates:
+    - mProxyRes:
+        mAssetGuid: d997ed1d45b207446aac55e6a6c4a86f
+      mTrans: {fileID: 0}
+  MoonConfig:
+    DayDuration: 2
+    DayCycle: 30

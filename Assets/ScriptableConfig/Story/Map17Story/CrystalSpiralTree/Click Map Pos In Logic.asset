@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b548a696298cdfe90ad5fe971af75d5d, type: 3}
+  m_Name: Click Map Pos In Logic
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 253ada77615d50e45b0b972a60b9c99a, type: 2}
+  position: {x: -648, y: 312}
+  ports:
+    keys:
+    - mTargetPos
+    - RealTargetPos
+    - Entry
+    - Exit
+    values:
+    - _fieldName: mTargetPos
+      _node: {fileID: 11400000}
+      _typeQualifiedName: Common.Pos2d, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: RealTargetPos
+      _node: {fileID: 11400000}
+      _typeQualifiedName: Common.Pos2d, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: mTargetPos
+        node: {fileID: 11400000, guid: 9c18b224b6c13a14d9aeb9e402f3c4e6, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 67b5a7246c336ad4aaf2aba27aefb19a, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 7f0b9b5ef75801448a19d9f24bd0fdb3, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 40
+  Entry: {}
+  Exit: {}
+  mTargetPos:
+    X: 12
+    Y: 21
+  RealTargetPos:
+    X: 0
+    Y: 0

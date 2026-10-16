@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: DemonBattle
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: b3f42d713dee02c469c40c3017cf78ac, type: 2}
+  - {fileID: 11400000, guid: 11921e7dc0831464ca27f8a5a74f241c, type: 2}
+  - {fileID: 11400000, guid: e603fb207ae2057439b4ac3286fa27ff, type: 2}
+  - {fileID: 11400000, guid: b3307aafc925c174dbef43e357ef2d4f, type: 2}
+  Type: 0
+  Scope: 0

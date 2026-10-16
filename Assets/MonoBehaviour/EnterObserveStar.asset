@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74eb7b00d6500883f79c4aaab91b19cd, type: 3}
+  m_Name: EnterObserveStar
+  m_EditorClassIdentifier:
+  mConditions: []
+  mCanAborting: 0
+  Behaviours:
+  - {fileID: 11400000, guid: 8e0dadb16de39cf4b82a85c0e5123e5f, type: 2}
+  - {fileID: 11400000, guid: 2233d8757ea223b43b5fc6394f4264d6, type: 2}
+  - {fileID: 11400000, guid: 4f473ca4598a938448f1800bc13b41a1, type: 2}
+  - {fileID: 11400000, guid: f2897e8c709561449a60d67c40ccc8c6, type: 2}
+  - {fileID: 11400000, guid: 88a784d062fff1b4ebcea97c84bb13d2, type: 2}
+  - {fileID: 11400000, guid: cc4992bafad565d44b70dedb94b5833c, type: 2}
+  - {fileID: 11400000, guid: 3b3932fb8b17bca48a876badfe0a4448, type: 2}
+  - {fileID: 11400000, guid: 32854cf0e1af0604e9f18f5fa44d0921, type: 2}
+  - {fileID: 11400000, guid: e0deabd42b600c048b1975cfe4b6c00b, type: 2}
+  - {fileID: 11400000, guid: ba2d883cd2d20964fb2d1d4808a95110, type: 2}

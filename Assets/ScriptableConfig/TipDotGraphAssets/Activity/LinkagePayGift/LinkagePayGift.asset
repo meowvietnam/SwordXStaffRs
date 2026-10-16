@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: LinkagePayGift
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 70ea8a204e9667d488a5cda092d9fc31, type: 2}
+  - {fileID: 11400000, guid: 3d5286f18b66b2e4f92dc9d70af5d5a8, type: 2}
+  - {fileID: 11400000, guid: 85a5fb2f8e481e9479213f03ba0b1975, type: 2}
+  - {fileID: 11400000, guid: d2c38f33717e9794684c2585744158cc, type: 2}
+  - {fileID: 11400000, guid: ceb0e79bf91d183499a3a786f5197294, type: 2}
+  Type: 0
+  Scope: 0

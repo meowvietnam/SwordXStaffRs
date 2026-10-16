@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e25ee92a20e8ed4d5f116db74e2fe549, type: 3}
+  m_Name: FightSettings
+  m_EditorClassIdentifier:
+  StageCameraOffsetSettings:
+  - StageType: 500
+    Setting:
+    - Faction: 0
+      Offset: {x: 0, y: -0.5, z: 0}
+    - Faction: 1
+      Offset: {x: 0, y: 2.3, z: 0}
+  BattleStatusTypeSettings:
+  - StatusType: 0
+    BgSpritePath: ItemIcon/Buff/BG_Abnormal
+  - StatusType: 1
+    BgSpritePath: ItemIcon/Buff/BG_Buff
+  - StatusType: 2
+    BgSpritePath: ItemIcon/Buff/BG_Debuff
+  CameraViewBound: {x: 8, y: 8}
+  CameraDefTeamInitOffset: {x: 0, y: -1, z: 0}
+  CameraTeamInitOffset:
+  - StageType: 35
+    Offset: {x: 0, y: -1, z: 0}
+  CameraInitOffset:
+  - StageType: 38
+    Offset: {x: 0, y: -1, z: 0}
+  ElementConfrontThreshold: 0.5
+  MainPanelTypeSettings:
+  - StageType: 8
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightVoidFissureMainPanel
+  - StageType: 11
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightDailyDungeonMainPanel
+  - StageType: 26
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightRuinMainPanel
+  - StageType: 14
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightDemonKingMainPanel
+  - StageType: 28
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightArenaMainPanel
+  - StageType: 3
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightDemonBattlefieldMainPanel
+  - StageType: 2
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightMainPanelSecretArea
+  - StageType: 32
+    PrefabPath: UI/Fight/FightMainPanel/Debug/FightDebugMainPanel
+  - StageType: 33
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightMainPanelRecordFight
+  - StageType: 34
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightLegionFightMainPanel
+  - StageType: 40
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightStoryFightMainPanel
+  - StageType: 35
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightJointStrikeMainPanel
+  - StageType: 41
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightNpcAdventureMainPanel
+  - StageType: 15
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightTeamChallengeMainPanel
+  - StageType: 39
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightTeamChallengeMainPanel
+  - StageType: 101
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/PlayerBattleRoyal/PlayerBattleRoyaleFightMainPanel
+  - StageType: 102
+    PrefabPath: UI/Fight/FightMainPanel/ExtModel/FightMainPanelActivityDomainBoss
+  PlaybackMainPanelTypeSettings:
+  - StageType: 15
+    PrefabPath: UI/Fight/FightPlaybackMainPanel/ExtModel/FightPlaybackTeamChallengeMainPanel
+  - StageType: 39
+    PrefabPath: UI/Fight/FightPlaybackMainPanel/ExtModel/FightPlaybackTeamChallengeMainPanel
+  ChatInvalidSettings: 0f00000027000000
+  ReportSetting:
+    BreakResilienceScoreFactor: 1
+    ApplyStatusScore:
+    - StageType: 0
+      Score: 0
+    - StageType: 1
+      Score: 5
+    - StageType: 2
+      Score: 5
+    - StageType: 3
+      Score: 10
+  GMPersonalRoundGO: {fileID: 1709254077376921, guid: 4b72421a80d78074abb1ed765b145cc9, type: 2}
+  PlaybackSpeeds:
+  - 1
+  - 1.5
+  - 2.5
+  - 3.5
+  DefaultPlaybackSpeed: 1.5
+  FightRecordGetMethod: 1
+  CacheRecordCleanPeriod: 7
+  CacheRecordMaxCount: 20
+  PlayerActiveSaveRecordMaxCount: 30
+  SupportSaveRecordStageTypes: f4010000
+  FightWarmupSettings:
+  - StageType: 101
+    PlayablePresetCount: 10
+    WarmupPlatformSettings:
+    - Platform: 11
+      Multiple: 10
+    PlayableWarmupSpecialSettings:
+    - PlayableName: playable16600
+      PresetCount: 200
+    - PlayableName: playable_damage_fire
+      PresetCount: 200
+    DamageEffectUIs:
+    - EffectUIType: 0
+      PresetCount: 100
+    - EffectUIType: 1
+      PresetCount: 50

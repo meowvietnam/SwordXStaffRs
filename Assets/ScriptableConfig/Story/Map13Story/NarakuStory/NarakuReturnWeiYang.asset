@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: NarakuReturnWeiYang
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 8d160b0b1bd7ee342ae61a3c4b38dc47, type: 2}
+  - {fileID: 11400000, guid: 61772efa71d56f84680b8fe6dddce5ba, type: 2}
+  - {fileID: 11400000, guid: 07cf5acb9216f434fbbd10664c12091b, type: 2}
+  - {fileID: 11400000, guid: ec0c74d4482099344a86a959efecaf97, type: 2}
+  - {fileID: 11400000, guid: 9369f6f3512745446918a84852e426b3, type: 2}
+  - {fileID: 11400000, guid: f49e07c5723a6d3438a54e1052b7a03c, type: 2}
+  NodeIdRecoder: 20

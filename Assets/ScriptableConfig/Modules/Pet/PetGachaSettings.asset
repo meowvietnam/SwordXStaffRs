@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1684296309, guid: aaa4cabc8380761bc11240a16447975f, type: 3}
+  m_Name: PetGachaSettings
+  m_EditorClassIdentifier:
+  RewardDropPlayable: {fileID: 1709254077376921, guid: 0db7b1684e1bf1d4392b557b2be8bd9d, type: 2}
+  RewardCollectPlayable: {fileID: 1709254077376921, guid: d9b12fecff31b78439caaeb5f9f8995b, type: 2}
+  RewardDropSfxs:
+  - Quality: 1
+    Item: {fileID: 1709254077376921, guid: c38aa0835e1888c49ae0364586b7b72d, type: 2}
+  - Quality: 2
+    Item: {fileID: 1709254077376921, guid: c38aa0835e1888c49ae0364586b7b72d, type: 2}
+  - Quality: 3
+    Item: {fileID: 1709254077376921, guid: fca78f5a18612dd49999d5b63efccd4b, type: 2}
+  - Quality: 4
+    Item: {fileID: 1709254077376921, guid: 989204f997e3946409caa2f7d2ed2371, type: 2}
+  - Quality: 5
+    Item: {fileID: 1709254077376921, guid: 989204f997e3946409caa2f7d2ed2371, type: 2}
+  RewardCollectSfxs:
+  - Quality: 1
+    Item: {fileID: 1709254077376921, guid: 44fc796e71851d5449c9765d70fb48bc, type: 2}
+  - Quality: 2
+    Item: {fileID: 1709254077376921, guid: 44fc796e71851d5449c9765d70fb48bc, type: 2}
+  - Quality: 3
+    Item: {fileID: 1709254077376921, guid: f11e1719605f248429b61d86badff606, type: 2}
+  - Quality: 4
+    Item: {fileID: 1709254077376921, guid: 96685149fed63574896e8dfcff95570a, type: 2}
+  - Quality: 5
+    Item: {fileID: 1709254077376921, guid: 96685149fed63574896e8dfcff95570a, type: 2}
+  RewardShowSfxs:
+  - Quality: 1
+    Item: {fileID: 1709254077376921, guid: 5fc29b6d0c96d034fb474fe5b7ecb72e, type: 2}
+  - Quality: 2
+    Item: {fileID: 1709254077376921, guid: 5fc29b6d0c96d034fb474fe5b7ecb72e, type: 2}
+  - Quality: 3
+    Item: {fileID: 1709254077376921, guid: 7796f7e8ecc55b549a05ca83600c5d4c, type: 2}
+  - Quality: 4
+    Item: {fileID: 1709254077376921, guid: 3e3963dde795ffe4c82dedbbf21e4370, type: 2}
+  - Quality: 5
+    Item: {fileID: 1709254077376921, guid: 3e3963dde795ffe4c82dedbbf21e4370, type: 2}
+  RewardQualitySfxs:
+  - Quality: 1
+    Item: {fileID: 1709254077376921, guid: d059a2045d27ec141b7e37756c2365c8, type: 2}
+  - Quality: 2
+    Item: {fileID: 1709254077376921, guid: d059a2045d27ec141b7e37756c2365c8, type: 2}
+  - Quality: 3
+    Item: {fileID: 1709254077376921, guid: d3dc4e8596b70da4592af9bbd248b56b, type: 2}
+  - Quality: 4
+    Item: {fileID: 1709254077376921, guid: a1fb38eda7276f244bc384d308b3bb65, type: 2}
+  - Quality: 5
+    Item: {fileID: 1709254077376921, guid: a1fb38eda7276f244bc384d308b3bb65, type: 2}
+  ItemTranslateSfx: {fileID: 1709254077376921, guid: 38775749e4cfc894899ea2514c8df3fd, type: 2}
+  RewardCollectFeedbackSfx: {fileID: 1709254077376921, guid: b60793a3697baeb4eb0a14c6cf805ce4, type: 2}
+  NormalAwardScale: {x: 1, y: 1, z: 1}
+  SpecialAwardScale: {x: 1.25, y: 1.25, z: 1}

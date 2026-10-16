@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: MonsterToNPC
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 9506a0a0386f1504b8cc035f863216d9, type: 2}
+  - {fileID: 11400000, guid: cf6e762f86858634f898d67b31258811, type: 2}
+  - {fileID: 11400000, guid: 6e3c617e0141024429f4ad0c4036469a, type: 2}
+  - {fileID: 11400000, guid: 1c4fb01dc65b9184597624dde02e9ede, type: 2}
+  - {fileID: 11400000, guid: d52c3bfac9d33f3449098f39dc899494, type: 2}
+  - {fileID: 11400000, guid: aa07e33eec102ea4ab38c39313a7fdff, type: 2}
+  - {fileID: 11400000, guid: 9e6565e0beeb3074f91efb3b3f714a04, type: 2}
+  - {fileID: 11400000, guid: 24a6a17574098cf46ac18d33dbde15df, type: 2}
+  - {fileID: 11400000, guid: b74937e4d87c32341b2b52ec2962d51f, type: 2}
+  NodeIdRecoder: 11

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: FruitTreeLock2
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 299af95d7d91e71439eb59be05693288, type: 2}
+  - {fileID: 11400000, guid: 022840b0afb9cc446a3a7dcd3f707daf, type: 2}
+  - {fileID: 11400000, guid: db19baf9e55f340448adcd3f470f57ff, type: 2}
+  - {fileID: 11400000, guid: 8022601b0c72a144ca1248b5ce02769d, type: 2}
+  - {fileID: 11400000, guid: 7c310d60aa213a240aea05486a76f4fd, type: 2}
+  - {fileID: 11400000, guid: a8efa654b5442e0499c740509b732a3a, type: 2}
+  - {fileID: 11400000, guid: 828c1a9966aad3e48ad76046595f4e3c, type: 2}
+  - {fileID: 11400000, guid: 8d6f0d5e46d4f504e871d16751774e02, type: 2}
+  - {fileID: 11400000, guid: 0f9f743c0400984469dec6d800dabc3a, type: 2}
+  - {fileID: 11400000, guid: 77b2a2f3091dc2241a173b2f00e4d94f, type: 2}
+  - {fileID: 11400000, guid: 1276667bafc84e342afa173e87245431, type: 2}
+  NodeIdRecoder: 25

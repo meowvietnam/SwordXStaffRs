@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: GujiActive
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: f05def1758c95f1409d7030aa1028479, type: 2}
+  - {fileID: 11400000, guid: a58471ac6a9eadc4c8eca503d50cf437, type: 2}
+  - {fileID: 11400000, guid: 2c8e9f66161eef6458aa0351d9a7d721, type: 2}
+  - {fileID: 11400000, guid: 13120b77ddd3ca6439514e4d09a01cc7, type: 2}
+  - {fileID: 11400000, guid: 7ef6d4a65ecd0684cb667f3e192d8b81, type: 2}
+  - {fileID: 11400000, guid: b36e6afb09a539348ae8d0bfa38f7071, type: 2}
+  - {fileID: 11400000, guid: fbf7f6c2dc9412b4e879d36e5ac969ec, type: 2}
+  - {fileID: 11400000, guid: dde2881395833bb44bf235b7fb15fb85, type: 2}
+  - {fileID: 11400000, guid: f31bd1d554e76794e9a1f42143e8ee5f, type: 2}
+  NodeIdRecoder: 9

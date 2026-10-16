@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: AbyssalFortressTeamUp
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 0889ce6c034972842a05dcf6e82a914b, type: 2}
+  - {fileID: 11400000, guid: b33d1224562ba164cbb7e887e79f4024, type: 2}
+  - {fileID: 11400000, guid: 15cfa7ff45196904fbbaddbadcef03e6, type: 2}
+  - {fileID: 11400000, guid: 421064c67aca6b04f8698e310764d505, type: 2}
+  - {fileID: 11400000, guid: 4b62153224cf30841b74e8f0caa05020, type: 2}
+  - {fileID: 11400000, guid: 1486682128de6f243b65438c9ab886e3, type: 2}
+  NodeIdRecoder: 32

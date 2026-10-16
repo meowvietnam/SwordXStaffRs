@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: BattlePass
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 7fc9ff9edec0ee14c8dc601d808e984f, type: 2}
+  - {fileID: 11400000, guid: 0d796e394adb749499c2a42d44f9324b, type: 2}
+  - {fileID: 11400000, guid: c2bd09db94baebc499c047707a437686, type: 2}
+  - {fileID: 11400000, guid: 0c84735dd2a84e04aa286cbf326eaf00, type: 2}
+  - {fileID: 11400000, guid: eae66b4f20e44ea4896debcc7cad45a9, type: 2}
+  Type: 0
+  Scope: 0

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: WhaleIslandArrive
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 834a4eda249f9ca4d9fbfa624bd4ab92, type: 2}
+  - {fileID: 11400000, guid: fa34d2b7b54293048b529629dbdc2cff, type: 2}
+  - {fileID: 11400000, guid: ca4caae5661c5fe4a890f7e7f62d8ff6, type: 2}
+  - {fileID: 11400000, guid: 310f86316a4dac74785b301ff095d6e8, type: 2}
+  - {fileID: 11400000, guid: 33964676938c23149a0a41d2f4ce3823, type: 2}
+  - {fileID: 11400000, guid: 0b21b31fe3190e44da011cbd58cde291, type: 2}
+  - {fileID: 11400000, guid: 4f89b2cfd8f6b0e418a240ff67b61ef6, type: 2}
+  - {fileID: 11400000, guid: b71f8d93333562f4f81b87e99dcd39c8, type: 2}
+  - {fileID: 11400000, guid: 7d782a1be6422f44a9ceff7f1f6c4561, type: 2}
+  - {fileID: 11400000, guid: 29e171ba6a1287248a64022ecc061a36, type: 2}
+  - {fileID: 11400000, guid: 3cedceda80c9c7f48a5b15dee59b2518, type: 2}
+  - {fileID: 11400000, guid: 633df30fec4621249bdc51914b70f2ce, type: 2}
+  - {fileID: 11400000, guid: 7507b85914eddd34d803702acd495315, type: 2}
+  - {fileID: 11400000, guid: 284c35d837c70f24aacd634e04303177, type: 2}
+  - {fileID: 11400000, guid: 886a95045e8baee429b7849cccc5992e, type: 2}
+  - {fileID: 11400000, guid: 7b364c6ca1acaf34fa6ff67c4b04cbe1, type: 2}
+  - {fileID: 11400000, guid: 805d92abbb2391c4383bb687433dd87b, type: 2}
+  - {fileID: 11400000, guid: 922a37b8214311e498cc355523b6a999, type: 2}
+  - {fileID: 11400000, guid: c9ecee268585d594e904972250142eec, type: 2}
+  NodeIdRecoder: 55

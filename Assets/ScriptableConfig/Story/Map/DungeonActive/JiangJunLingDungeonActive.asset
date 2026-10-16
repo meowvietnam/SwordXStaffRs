@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: JiangJunLingDungeonActive
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 7da5efb94de24484f8c08876d76ec785, type: 2}
+  - {fileID: 11400000, guid: b562e3f2425c5b040a31e883cb5ec5e4, type: 2}
+  - {fileID: 11400000, guid: dc85fef8003222c4fadcb2f5fdfbfc64, type: 2}
+  - {fileID: 11400000, guid: 94dfd1e1183e30b43953278d83db9789, type: 2}
+  - {fileID: 11400000, guid: 2499a0badb8279449a784704b3397420, type: 2}
+  - {fileID: 11400000, guid: 7039de35040e35845ab2767d9f3b7ec6, type: 2}
+  - {fileID: 11400000, guid: c9e6bba8a3763984bafa06ab623bd84d, type: 2}
+  - {fileID: 11400000, guid: 7c0fca1f0ad12a9498d02e46b0ced307, type: 2}
+  - {fileID: 11400000, guid: dc6b5e5a904bd714d9ce9355551f659e, type: 2}
+  - {fileID: 11400000, guid: ffd5440d68e03a3458d7dba53c87a34c, type: 2}
+  - {fileID: 11400000, guid: 890ca97d097c24d41bfab8b43e3b8e1e, type: 2}
+  NodeIdRecoder: 101

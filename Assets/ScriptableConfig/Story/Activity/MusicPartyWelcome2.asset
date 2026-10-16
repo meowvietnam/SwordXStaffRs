@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: MusicPartyWelcome2
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 476613bf6d30fd441ac9de8c24807738, type: 2}
+  - {fileID: 11400000, guid: 142c9cdc40d0dae48b3439d970a3361c, type: 2}
+  - {fileID: 11400000, guid: f156268c6f0662d448d41511f078709d, type: 2}
+  - {fileID: 11400000, guid: 9c02b4446b75789459dd0f3fddf7d580, type: 2}
+  - {fileID: 11400000, guid: 21694b9ae7d2b9f4b9bf7a9ab9547b57, type: 2}
+  NodeIdRecoder: 53

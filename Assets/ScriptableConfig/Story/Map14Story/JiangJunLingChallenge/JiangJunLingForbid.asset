@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: JiangJunLingForbid
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 74927dbdfb40a6342bea6bc7aa74a44d, type: 2}
+  - {fileID: 11400000, guid: a7e57dd162d188f4b80cd13f3203ce44, type: 2}
+  - {fileID: 11400000, guid: 2d3b64bebf0ee0d4ab8f61c747376139, type: 2}
+  - {fileID: 11400000, guid: 169f19529a031ae449faaab3f530968b, type: 2}
+  - {fileID: 11400000, guid: f57d2ad109833d940aced371530ca7a5, type: 2}
+  NodeIdRecoder: 5

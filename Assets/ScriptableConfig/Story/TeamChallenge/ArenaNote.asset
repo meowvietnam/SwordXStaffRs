@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: ArenaNote
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 5e2fb6ce6e70b7c48b5995a1ba86bdb3, type: 2}
+  - {fileID: 11400000, guid: fddf83a1edf2e9b4c9d3780e8ce1062c, type: 2}
+  - {fileID: 11400000, guid: 8f956eb648a17f94a8066c89970804f1, type: 2}
+  - {fileID: 11400000, guid: ac44a0226e2b795459b669101999b9ee, type: 2}
+  - {fileID: 11400000, guid: be72f2f9a9187f64187a596df1510691, type: 2}
+  - {fileID: 11400000, guid: a496946532ffb764e9be38ea3e8d71fa, type: 2}
+  - {fileID: 11400000, guid: 696db9a536de5b343896e237e08b57cc, type: 2}
+  - {fileID: 11400000, guid: fca35061ebad6b44fa05bab3df45121b, type: 2}
+  - {fileID: 11400000, guid: 0cdc168bdb9970c4ba140f4e73d1274e, type: 2}
+  NodeIdRecoder: 24

@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c82df55218dfc656b8d2e79fbd3cbf6, type: 3}
+  m_Name: Add Map Npc At Pos
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 66d7959214660dc459dc58be571b7c83, type: 2}
+  position: {x: 424, y: -200}
+  ports:
+    keys:
+    - EntityClassId
+    - Pos
+    - Direction
+    - Movable
+    - Entity
+    - Entry
+    - Exit
+    - SourceEntity
+    - TargetEntity
+    values:
+    - _fieldName: EntityClassId
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Pos
+      _node: {fileID: 11400000}
+      _typeQualifiedName: Common.Pos2d, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Direction
+      _node: {fileID: 11400000}
+      _typeQualifiedName: AddMapEntityAroundPlayerNode+EntityDirection, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Movable
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entity
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entitys
+        node: {fileID: 11400000, guid: 8fcb818cb39996b4e86939bd025a7f82, type: 2}
+        reroutePoints: []
+      - fieldName: OperateEntity
+        node: {fileID: 11400000, guid: 76fd04c622a40454db0b0d2b96055f02, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: de4a0eb43c60ddb46b353f94f85520e5, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 76fd04c622a40454db0b0d2b96055f02, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: SourceEntity
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: TargetEntity
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 61
+  Entry: {}
+  Exit: {}
+  ShowMask: 0
+  IsTryGetInMap: 0
+  EntityClassId: 8417
+  PosType: 0
+  Pos:
+    X: 20
+    Y: 39
+  Direction: 1
+  Movable: 1
+  SourceEntity: {fileID: 0}
+  TargetEntity: {fileID: 0}
+  StoryPlayable:
+    Type: 0
+    CustomAssetProxy:
+      mProxyRes:
+        mAssetGuid:
+      mTrans: {fileID: 0}
+    PreDefineKey:
+  PlayableDura: -1
+  IsWaitPlayableStop: 0
+  IsRunWhenSkip: 0
+  IsStopAllPlayableWhenStoryFinish: 0
+  Entity: {fileID: 0}

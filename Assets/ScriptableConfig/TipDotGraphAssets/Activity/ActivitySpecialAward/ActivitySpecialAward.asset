@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: ActivitySpecialAward
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 0b74f272821c56f49914631e1b82fc49, type: 2}
+  - {fileID: 11400000, guid: 8735c307442c4b14c9b4a72cd5e3c5fb, type: 2}
+  - {fileID: 11400000, guid: 5ed4217dde792824d80fc337c87e8ef7, type: 2}
+  - {fileID: 11400000, guid: 97d9b5b8a11885b4992e0830c86ae5e6, type: 2}
+  Type: 0
+  Scope: 0

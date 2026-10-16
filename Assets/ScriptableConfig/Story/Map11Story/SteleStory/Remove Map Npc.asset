@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 369fb08f4583043259c53ecf0ca9443a, type: 3}
+  m_Name: Remove Map Npc
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 8371549380b82ff4babbe2db3f3bb374, type: 2}
+  position: {x: 3912, y: -1096}
+  ports:
+    keys:
+    - Entitys
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entitys
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Collections.Generic.List`1[[MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections:
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: 508a1e9f1bd35634e9e96d38234199e4, type: 2}
+        reroutePoints: []
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: 185f8fdb342f7434b8a3956a415858e5, type: 2}
+        reroutePoints: []
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: e6af25990990052458dd1a829f162e35, type: 2}
+        reroutePoints: []
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: a53903c6668893642a760e341cb08aa7, type: 2}
+        reroutePoints: []
+      - fieldName: Entity
+        node: {fileID: 11400000, guid: e2aa7935d0b4d3440a177a5b0f532c9a, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: cc91083d42207244bb01933ab8739638, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: bb850cb9f122d5c48be7d0d90a301a68, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 34
+  Entry: {}
+  Exit: {}
+  Entitys: []

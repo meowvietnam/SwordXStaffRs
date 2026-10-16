@@ -1,0 +1,261 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46e0317801fdbd7c3056da7911c5adf4, type: 3}
+  m_Name: MopUpSettings
+  m_EditorClassIdentifier:
+  mMaterialConfigs:
+    mSerializeBuffer:
+    - Key: 900
+      Value:
+        Guid: f93da8df344210d4da14ef4deeaf061b
+    - Key: 901
+      Value:
+        Guid: 387d4d1940716e4479f9deca36f87a41
+    - Key: 902
+      Value:
+        Guid: 0bb63da4df5cc2a468a48b4b08c7ddde
+    - Key: 903
+      Value:
+        Guid: b249d4dde56818747b1a4f781f49ac81
+    - Key: 910
+      Value:
+        Guid: 3a751e7f40e5c6b4e987d8cb8c9ad688
+    - Key: 911
+      Value:
+        Guid: 70bdc503a2acd694098763582631d849
+    - Key: 912
+      Value:
+        Guid: 14abf604ba4088d4a900e65325c42192
+    - Key: 913
+      Value:
+        Guid: d7f60cbc11e6c9c43ac0f701db903e60
+    - Key: 926
+      Value:
+        Guid: 5799387613766c44eb9477ca787bbd8c
+    - Key: 927
+      Value:
+        Guid: 79adcfe5deb615b47bcd04902091ab36
+    - Key: 930
+      Value:
+        Guid: 4493c43d8c3a9cb41b1459d7d3501f8e
+    - Key: 931
+      Value:
+        Guid: 79db92c528b70ed4cabbc40398246de4
+    - Key: 932
+      Value:
+        Guid: 4ba696dc058f1864791ad6d56d4822e0
+    - Key: 933
+      Value:
+        Guid: 4e90fcc1213478d46820010dbbe794f7
+  mMaterialConfigsForMapVarient:
+    mSerializeBuffer:
+    - Key: 920
+      Value:
+        mSerializeBuffer:
+        - Key: 11
+          Value:
+            Guid: afd784117e8ad8e4596c1de93a387669
+        - Key: 12
+          Value:
+            Guid: 3d95c44756fc5db4ca28227998958b96
+        - Key: 13
+          Value:
+            Guid: 7806e1c126c380d41bcd9011e627fcb6
+        - Key: 14
+          Value:
+            Guid: d79648c964b22964b9cde6fd13200c3a
+        - Key: 15
+          Value:
+            Guid: d79648c964b22964b9cde6fd13200c3a
+        - Key: 16
+          Value:
+            Guid: 7806e1c126c380d41bcd9011e627fcb6
+        - Key: 17
+          Value:
+            Guid: 8d03adbaa0f5f71498de28515e20508a
+        - Key: 18
+          Value:
+            Guid: 8d03adbaa0f5f71498de28515e20508a
+        - Key: 19
+          Value:
+            Guid: 8d03adbaa0f5f71498de28515e20508a
+    - Key: 921
+      Value:
+        mSerializeBuffer:
+        - Key: 11
+          Value:
+            Guid: 922f5e59deb53ba408cae4739f2bf562
+        - Key: 12
+          Value:
+            Guid: cf98cc8736fc1e947b51f15f5282e67e
+        - Key: 13
+          Value:
+            Guid: 53306f7dd6cb01446812243b2a4f883a
+        - Key: 14
+          Value:
+            Guid: d7e59ab322dd35944903305914d4849d
+        - Key: 15
+          Value:
+            Guid: d7e59ab322dd35944903305914d4849d
+        - Key: 16
+          Value:
+            Guid: 53306f7dd6cb01446812243b2a4f883a
+        - Key: 17
+          Value:
+            Guid: 2859d0e2fcdb28e42905b6883773c37d
+        - Key: 18
+          Value:
+            Guid: 2859d0e2fcdb28e42905b6883773c37d
+        - Key: 19
+          Value:
+            Guid: 2859d0e2fcdb28e42905b6883773c37d
+    - Key: 922
+      Value:
+        mSerializeBuffer:
+        - Key: 11
+          Value:
+            Guid: 2d484cd6a20454647850346b4b4e3696
+        - Key: 12
+          Value:
+            Guid: 59876d432d887f542bffb259615981e4
+        - Key: 13
+          Value:
+            Guid: 0213f7db09252da4a8a44ffbb91a881f
+        - Key: 14
+          Value:
+            Guid: 947367ec88b54d647893fa9635381944
+        - Key: 15
+          Value:
+            Guid: 947367ec88b54d647893fa9635381944
+        - Key: 16
+          Value:
+            Guid: 0213f7db09252da4a8a44ffbb91a881f
+        - Key: 17
+          Value:
+            Guid: a04663ff358566e419235bf9053f4835
+        - Key: 18
+          Value:
+            Guid: a04663ff358566e419235bf9053f4835
+        - Key: 19
+          Value:
+            Guid: a04663ff358566e419235bf9053f4835
+    - Key: 923
+      Value:
+        mSerializeBuffer:
+        - Key: 11
+          Value:
+            Guid: 257b5ff7a3cec134e877d5c32e43aa3e
+        - Key: 12
+          Value:
+            Guid: 4a5b275048c7ba9439ded7db08671578
+        - Key: 13
+          Value:
+            Guid: acac1b386fc389143adc6252d460395f
+        - Key: 14
+          Value:
+            Guid: 32864531771905546adba2d0ea21977e
+        - Key: 15
+          Value:
+            Guid: 32864531771905546adba2d0ea21977e
+        - Key: 16
+          Value:
+            Guid: acac1b386fc389143adc6252d460395f
+        - Key: 17
+          Value:
+            Guid: c9df7b9b0c366b3429260497af4e7d4a
+        - Key: 18
+          Value:
+            Guid: c9df7b9b0c366b3429260497af4e7d4a
+        - Key: 19
+          Value:
+            Guid: c9df7b9b0c366b3429260497af4e7d4a
+    - Key: 924
+      Value:
+        mSerializeBuffer:
+        - Key: 11
+          Value:
+            Guid: cf81649c8e7c2e242a1b51e4ce5fac01
+        - Key: 12
+          Value:
+            Guid: 5c99d301edb65f34bbe2ad7e944da787
+        - Key: 13
+          Value:
+            Guid: 443c5ff2f0ff90340ab6073e734067c7
+        - Key: 14
+          Value:
+            Guid: 5ce52684684358446a7bcc10fc24c336
+        - Key: 15
+          Value:
+            Guid: 5ce52684684358446a7bcc10fc24c336
+        - Key: 16
+          Value:
+            Guid: 443c5ff2f0ff90340ab6073e734067c7
+        - Key: 17
+          Value:
+            Guid: 7d482444fc151164b9905b3f184647d4
+        - Key: 18
+          Value:
+            Guid: 7d482444fc151164b9905b3f184647d4
+        - Key: 19
+          Value:
+            Guid: 7d482444fc151164b9905b3f184647d4
+    - Key: 925
+      Value:
+        mSerializeBuffer:
+        - Key: 11
+          Value:
+            Guid: 0ab594929f3f0d440902bcd385ce76e7
+        - Key: 12
+          Value:
+            Guid: bf56c9fe19173974a894695d73eee25a
+        - Key: 13
+          Value:
+            Guid: e05014f499a3e22438ca306f01abe1d0
+        - Key: 14
+          Value:
+            Guid: 89a7a419e1ea1a34bb4e9f05e71eb054
+        - Key: 15
+          Value:
+            Guid: 89a7a419e1ea1a34bb4e9f05e71eb054
+        - Key: 16
+          Value:
+            Guid: e05014f499a3e22438ca306f01abe1d0
+        - Key: 17
+          Value:
+            Guid: dbe3d20184c764244b61f20d292432a7
+        - Key: 18
+          Value:
+            Guid: dbe3d20184c764244b61f20d292432a7
+        - Key: 19
+          Value:
+            Guid: dbe3d20184c764244b61f20d292432a7
+  mMonsterDamageMaterial: {fileID: 2100000, guid: 2421dc343afcd144493b541eb69d8e96, type: 2}
+  mDungeonConfigs:
+  - TopItemTypes: 120000002d000000
+    DungeonType: 1
+  - TopItemTypes: 140000002b000000
+    DungeonType: 2
+  - TopItemTypes: 130000002e000000
+    DungeonType: 3
+  - TopItemTypes: 00000000050000002c000000
+    DungeonType: 4
+  mMaterialQuickCreateDelayTime: 0.22
+  mMaterialDungeonCreateFrontStates:
+    mSerializeBuffer:
+    - Key: 1
+      Value: 0
+    - Key: 2
+      Value: 1
+    - Key: 3
+      Value: 1
+    - Key: 4
+      Value: 1

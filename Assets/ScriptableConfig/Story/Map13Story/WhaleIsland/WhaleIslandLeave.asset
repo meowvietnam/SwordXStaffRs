@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: WhaleIslandLeave
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 1679ff6b6d560e54197b0ea2f553678b, type: 2}
+  - {fileID: 11400000, guid: 2c8a7b5fa0b5489478a43ae9af6bfa7a, type: 2}
+  - {fileID: 11400000, guid: 90f2c2e31dceb574ea06db70ecba0e3c, type: 2}
+  - {fileID: 11400000, guid: b74ebb42ad3fd054f9ae11fca92930b1, type: 2}
+  - {fileID: 11400000, guid: 0c96135a637463043b4483879353a96d, type: 2}
+  - {fileID: 11400000, guid: 5fffaa2d55618f84a82d5ed812b95eca, type: 2}
+  - {fileID: 11400000, guid: d79266ed72cea9f43882871633e093a5, type: 2}
+  NodeIdRecoder: 37

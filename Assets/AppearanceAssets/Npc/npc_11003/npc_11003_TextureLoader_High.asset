@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c4d867ed77ca8b9e9b0677ee741a0be, type: 3}
+  m_Name: npc_11003_TextureLoader_High
+  m_EditorClassIdentifier:
+  atlasAsset: {fileID: 11400000, guid: f52f3202a91dcc34d8d0f16188f89226, type: 2}
+  skeletonDataAsset: {fileID: 0}
+  maxPlaceholderSize: 128
+  unloadAfterSecondsUnused: 60
+  placeholderMap:
+  - placeholderTexture: {fileID: 2800000, guid: ff01dd8d27c3d474d87c589d154156ee, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 129e40b9e8b334a46a9b2860ccf89ede
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  LevelOfResolution: 2
+  PlaceholderPath:
+  TargetTexturePath:
+  DyeTexturePath:

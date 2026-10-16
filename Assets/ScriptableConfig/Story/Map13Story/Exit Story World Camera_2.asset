@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c3cfefe40141e0cd6a23e8ad82ce421, type: 3}
+  m_Name: Exit Story World Camera
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: f2e082023d23636429294c1a21f0f9bd, type: 2}
+  position: {x: 1144, y: -88}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 9e5840a9e1c0f5d4da602692c3adba5b, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 1aa1d98b3b9d6fb45ae9b4a76f0a4c75, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 5901d1588fc9d8a41b19ce552fff6e3b, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 30
+  Entry: {}
+  Exit: {}
+  ExitOnSkip: 0
+  NeedShowUi: 1

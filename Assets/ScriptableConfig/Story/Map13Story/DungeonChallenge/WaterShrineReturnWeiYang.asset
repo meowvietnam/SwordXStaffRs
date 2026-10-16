@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: WaterShrineReturnWeiYang
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 4f9d188bc4ed38a44a6547c8deeed11f, type: 2}
+  - {fileID: 11400000, guid: 2b728284efcea184d8334f34b1f297c0, type: 2}
+  - {fileID: 11400000, guid: 54b6a7fb90dbb5842ba711ac6dd13775, type: 2}
+  - {fileID: 11400000, guid: d08d271c4948c03449d392c0675122c2, type: 2}
+  - {fileID: 11400000, guid: d428b073b60f922448791f73b5a114f9, type: 2}
+  - {fileID: 11400000, guid: a696d45c4d7cc724da60615ebc7977b9, type: 2}
+  NodeIdRecoder: 37

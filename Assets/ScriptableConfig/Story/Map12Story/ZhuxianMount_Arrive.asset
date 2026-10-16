@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: ZhuxianMount_Arrive
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 8df2562959429c046ab36ae19c7fffc1, type: 2}
+  - {fileID: 11400000, guid: d7f08761f1cc3eb48825f3cbcfbfbfb5, type: 2}
+  - {fileID: 11400000, guid: 8d371a6a206c96346be53ab61b8ad271, type: 2}
+  - {fileID: 11400000, guid: 3a143eb8c1a4e644b82d877fcb3618f0, type: 2}
+  - {fileID: 11400000, guid: 0b7a5686f89e4154ab67295008ebaf5c, type: 2}
+  - {fileID: 11400000, guid: 4f8c020cb7cd3244b9d73c565d6117a2, type: 2}
+  - {fileID: 11400000, guid: 01eccf9bba5d8c24f891845d350f0dc1, type: 2}
+  - {fileID: 11400000, guid: 491d48a5aff7c69479e7de258daf90d0, type: 2}
+  - {fileID: 11400000, guid: e07282dbe9006bd4998dc2cb7de0404c, type: 2}
+  - {fileID: 11400000, guid: 31e5bd7f7fff4b644a2966d53e6f4329, type: 2}
+  - {fileID: 11400000, guid: ec1f4eba5d00ceb46858a69942417da0, type: 2}
+  - {fileID: 11400000, guid: d37714bed84063d4fbf5d0f6c6151567, type: 2}
+  - {fileID: 11400000, guid: 786b2dad0acacac489d22a915ee132b0, type: 2}
+  - {fileID: 11400000, guid: 550a5e81321854d4781a081c3af0c875, type: 2}
+  NodeIdRecoder: 34

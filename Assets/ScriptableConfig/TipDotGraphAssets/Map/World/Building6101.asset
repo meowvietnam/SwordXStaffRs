@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: Building6101
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 9ddb084a90996034390ea0df003555c9, type: 2}
+  - {fileID: 11400000, guid: f195feb998fdf954cbbf50ebc3953050, type: 2}
+  - {fileID: 11400000, guid: 2020d483b4251834e8f2d34d6f5905fd, type: 2}
+  - {fileID: 11400000, guid: 918dea701bc0e41429425d665dae6ae3, type: 2}
+  - {fileID: 11400000, guid: e8644136ac60f0a47a49114f07106d53, type: 2}
+  - {fileID: 11400000, guid: dc053151028befe4696794e43e918730, type: 2}
+  Type: 1
+  Scope: 2

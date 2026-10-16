@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: DecayKingAfterBattle
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 0be4885abb9893c4aa6df9c058f0477d, type: 2}
+  - {fileID: 11400000, guid: 1f634d3c3e2c29949ba7e6e6ba722ae7, type: 2}
+  - {fileID: 11400000, guid: d99b00bde0b64e94eadde5fca3d55996, type: 2}
+  - {fileID: 11400000, guid: 740787f3e0a69e1468c72bb4fa57ac10, type: 2}
+  - {fileID: 11400000, guid: 82146b9bcd7017246ae21223c6bd04fb, type: 2}
+  - {fileID: 11400000, guid: 063f00721e7418143b3aecfd1d6b5e1b, type: 2}
+  - {fileID: 11400000, guid: 0553562672045d74f9a41388b4afbaf6, type: 2}
+  - {fileID: 11400000, guid: a009269c08702f9489eb55d86345e4c9, type: 2}
+  - {fileID: 11400000, guid: 303dcdf394751e548b43c5fde0ca16df, type: 2}
+  - {fileID: 11400000, guid: 783cc50e64e57d24c95b8eb5a5c5ff81, type: 2}
+  - {fileID: 11400000, guid: fc4e431f53752314389f7ba305e89979, type: 2}
+  - {fileID: 11400000, guid: dbed4cc307d76e74ca464fa9d16b8d1b, type: 2}
+  - {fileID: 11400000, guid: 0c3bb8b73a8d17f4e876a6b6b2e4d31c, type: 2}
+  - {fileID: 11400000, guid: 1797e04b3f005924ea327a3fe6b3c3d4, type: 2}
+  - {fileID: 11400000, guid: 0ade064d7946fe74fa1411065a1aae73, type: 2}
+  - {fileID: 11400000, guid: 15ac4148361dc9c4d8452d531b80fa95, type: 2}
+  - {fileID: 11400000, guid: 7447a056fae11234eab1dcee41bedb65, type: 2}
+  - {fileID: 11400000, guid: 65324218918a9ab46b122e7292bc4fda, type: 2}
+  - {fileID: 11400000, guid: 1ad0d3897f560e74c8189597ffab30c3, type: 2}
+  - {fileID: 11400000, guid: 27a1a258ec4707c418426d88f31f03c8, type: 2}
+  - {fileID: 11400000, guid: d65943140deecbc44b63d811cf0b1531, type: 2}
+  - {fileID: 11400000, guid: f3849c682b87c774e98017c901d71e86, type: 2}
+  - {fileID: 11400000, guid: 9ab9ef180ad948947ab1fca05931d227, type: 2}
+  - {fileID: 11400000, guid: 60636bce8b7bb6641a2b840808666e31, type: 2}
+  - {fileID: 11400000, guid: cb5d20986f0a87448903aeb67437411a, type: 2}
+  - {fileID: 11400000, guid: 33f1b38aa4f1f9841bfc0f56fc421570, type: 2}
+  - {fileID: 11400000, guid: aefce9eaf15807947b1ad732026a9543, type: 2}
+  NodeIdRecoder: 99

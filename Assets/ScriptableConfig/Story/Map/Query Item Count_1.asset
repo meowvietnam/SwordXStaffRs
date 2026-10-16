@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b319485cb04c18f788fcef69c80f5168, type: 3}
+  m_Name: Query Item Count
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: e69141edf152a9a4e8ba00701010a35f, type: 2}
+  position: {x: 936, y: 88}
+  ports:
+    keys:
+    - ItemId
+    - Count
+    values:
+    - _fieldName: ItemId
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Count
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Int64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections:
+      - fieldName: Params 0
+        node: {fileID: 11400000, guid: 202d0d00c88b2bd428e4898449ab2a98, type: 2}
+        reroutePoints: []
+      - fieldName: Params 0
+        node: {fileID: 11400000, guid: 27fec0ffcbaf82246b9fcb1573c1e0d3, type: 2}
+        reroutePoints: []
+      - fieldName: OptionConfigs 0
+        node: {fileID: 11400000, guid: bd8bc2482c9c70842945bc97f881dae0, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 50
+  ItemId: 325
+  Count: 0

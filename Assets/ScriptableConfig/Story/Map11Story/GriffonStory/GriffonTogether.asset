@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: GriffonTogether
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: c8ae50a602035504eb01657736a2445e, type: 2}
+  - {fileID: 11400000, guid: f8f4cc02d31a46e4ba17543820c1399e, type: 2}
+  - {fileID: 11400000, guid: 2eb38e81a452db2438f71d7a9dcef06e, type: 2}
+  - {fileID: 11400000, guid: 28f5882998b4a6f4bbd0ddb08b17d91b, type: 2}
+  - {fileID: 11400000, guid: efa1b7d563b7f5148a870f85114e0239, type: 2}
+  - {fileID: 11400000, guid: 027e097bf58258a4c9c16db0954bc3c7, type: 2}
+  - {fileID: 11400000, guid: 9c43a152e4c59244b8c40d6d99cf0656, type: 2}
+  - {fileID: 11400000, guid: cf14e4be9dfa8434cb7b5edc795b428a, type: 2}
+  - {fileID: 11400000, guid: 4eadf864c3e54d24593c575b4e75a847, type: 2}
+  - {fileID: 11400000, guid: c5dd861cea8f04945b9910f7fd34f63c, type: 2}
+  - {fileID: 11400000, guid: f98dd142404bf3c4fb4d71960cb92a22, type: 2}
+  - {fileID: 11400000, guid: c5d4c895efc37664ba851d0a04e9b497, type: 2}
+  - {fileID: 11400000, guid: 98b94200188378543888e054e0d5458b, type: 2}
+  - {fileID: 11400000, guid: 2fb3a73f078d66743bafb6bc8536d801, type: 2}
+  - {fileID: 11400000, guid: 828903bdd00bb5745a9e72c988dc2f75, type: 2}
+  - {fileID: 11400000, guid: 2ab51ccc6650e01428927af29d98deca, type: 2}
+  - {fileID: 11400000, guid: 679073005f0c59949a7d407e088ed165, type: 2}
+  - {fileID: 11400000, guid: a3f221431d8397c41b9b68ceaad0baea, type: 2}
+  - {fileID: 11400000, guid: 30c9b119f3d471c43a32ae8dfd4f3ed4, type: 2}
+  NodeIdRecoder: 55

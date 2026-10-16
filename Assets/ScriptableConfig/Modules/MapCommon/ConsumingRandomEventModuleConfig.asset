@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fd37428d6d2021d3a159044ea6aa0d1, type: 3}
+  m_Name: ConsumingRandomEventModuleConfig
+  m_EditorClassIdentifier:
+  FocusDelay: 1.5
+  GuidePrefabAssetProxy:
+    mAssetGuid: 587b796a4d8f01340874ecda22045974
+  EntityExpiredTipKey:
+    mSerializeBuffer:
+    - Key: 5032
+      Value: WORLD_CONSUMING_RANDOM_ENTITY_TIME_OUT
+    - Key: 8012
+      Value: entity_interaction_err_8000_WORLD_CONSUMING_RANDOM_ENTITY_TIME_OUT
+    - Key: 8022
+      Value: entity_interaction_err_8000_WORLD_CONSUMING_RANDOM_ENTITY_TIME_OUT
+    - Key: 8027
+      Value: entity_interaction_err_8000_WORLD_CONSUMING_RANDOM_ENTITY_TIME_OUT

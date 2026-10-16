@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6726b7e8826871c3301b8fca77faacf0, type: 3}
+  m_Name: Play Playable
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 103440d344bde634e95101c6a58e0191, type: 2}
+  position: {x: 728, y: 296}
+  ports:
+    keys:
+    - SourceEntitys
+    - TargetEntitys
+    - Entry
+    - Exit
+    - SourceEntitys 0
+    - SourceEntitys 1
+    - SourceEntitys 2
+    values:
+    - _fieldName: SourceEntitys
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Collections.Generic.List`1[[MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 0
+    - _fieldName: TargetEntitys
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Collections.Generic.List`1[[MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 0553562672045d74f9a41388b4afbaf6, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 27a1a258ec4707c418426d88f31f03c8, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: SourceEntitys 0
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Result
+        node: {fileID: 11400000, guid: 65324218918a9ab46b122e7292bc4fda, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: SourceEntitys 1
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Result
+        node: {fileID: 11400000, guid: f3849c682b87c774e98017c901d71e86, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+    - _fieldName: SourceEntitys 2
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Result
+        node: {fileID: 11400000, guid: 9ab9ef180ad948947ab1fca05931d227, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 1
+      _dynamic: 1
+  NodeId: 77
+  Entry: {}
+  Exit: {}
+  SourceEntitys:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  TargetEntitys: []
+  PlayablesProxy:
+  - mAssetGuid: 861c890ded796394a82cc519daf31d5e
+  - mAssetGuid: 861c890ded796394a82cc519daf31d5e
+  - mAssetGuid: 861c890ded796394a82cc519daf31d5e
+  PlayableDura: -1
+  IsWaitPlayableStop: 0
+  IsRunWhenSkip: 0
+  IsStopAllPlayableWhenStoryFinish: 0
+  IsStopEntitesPlayableSupportBeforeNodeRun: 0
+  IsStartEntitiesPlayableSupportAfterNodeRun: 0

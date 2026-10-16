@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: LegionSteelStation
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 24d910ba116187a42b80e46078d53b92, type: 2}
+  - {fileID: 11400000, guid: f4bbce9ec62fb104f91939e80501b664, type: 2}
+  - {fileID: 11400000, guid: 79f4e0766abfd2b43812f5928b682cca, type: 2}
+  - {fileID: 11400000, guid: f91b3ece56c204e4493fb11090adeb63, type: 2}
+  - {fileID: 11400000, guid: 89990712596721147a50df85b02d7982, type: 2}
+  Type: 0
+  Scope: 0

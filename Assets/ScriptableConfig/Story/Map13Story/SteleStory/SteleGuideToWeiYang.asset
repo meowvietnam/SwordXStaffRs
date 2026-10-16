@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: SteleGuideToWeiYang
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: a060d0c00b6020c43ad5f6b0bc33b101, type: 2}
+  - {fileID: 11400000, guid: 0178d19828d1f2a479242ba674944829, type: 2}
+  - {fileID: 11400000, guid: 31f698c69f7b840429b688c36bed5d80, type: 2}
+  - {fileID: 11400000, guid: 2431ad3c87c1d0d4a85284ffe5195c6a, type: 2}
+  - {fileID: 11400000, guid: 1a34cfd3288c4304da79ca94f5ebdb57, type: 2}
+  - {fileID: 11400000, guid: dea311b9604c0b3448a78174213070b1, type: 2}
+  - {fileID: 11400000, guid: 5121a9216e1593b4caacf2d2c0d8c67b, type: 2}
+  - {fileID: 11400000, guid: 8dc8c1ba5ed612342add9a74c53cc9d2, type: 2}
+  - {fileID: 11400000, guid: 956f9191fd9bfa84c8a9998ee6485e8e, type: 2}
+  - {fileID: 11400000, guid: 67c1ffd63f687d54db153ee9b00110f8, type: 2}
+  - {fileID: 11400000, guid: 6b96f7a9ad7267246bda04761fbdbba7, type: 2}
+  - {fileID: 11400000, guid: 0b11955618e78164a9ce1d045446c1fe, type: 2}
+  - {fileID: 11400000, guid: c2591998293f5ea45a1370b3e26d43e2, type: 2}
+  NodeIdRecoder: 40

@@ -1,0 +1,2487 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c4d867ed77ca8b9e9b0677ee741a0be, type: 3}
+  m_Name: character_Female_1_TextureLoader_Low
+  m_EditorClassIdentifier:
+  atlasAsset: {fileID: 11400000, guid: 1522657738e516d4597e23549f2940a8, type: 2}
+  skeletonDataAsset: {fileID: 0}
+  maxPlaceholderSize: 128
+  unloadAfterSecondsUnused: 60
+  placeholderMap:
+  - placeholderTexture: {fileID: 2800000, guid: afe1235f3508b4044b835086055bc4a3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5fd431a3abfae7d42aea11a173bd2835
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 1dab83b7d34aeda43bf69c1ea72ac4a0
+  - placeholderTexture: {fileID: 2800000, guid: 025ff8375c3ea1f40bb0ec23930decf4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0c35d1b5fbaf66943998c1fd02c064fa
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: fa7396ede33c40347bbbec67b762c4d2
+  - placeholderTexture: {fileID: 2800000, guid: 4528929b68b29044c8418d4833ca6189, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: da24d7f66fc135e4bba77df1516105c7
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: dc15b9a7977d8fb4d998f82da08ad8ba
+  - placeholderTexture: {fileID: 2800000, guid: a550e229c102ce147b90560692873b0e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 963952be8ab7b4a4589a36972ac75a17
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 00c62cfae8c04c648980c34f9bbad254
+  - placeholderTexture: {fileID: 2800000, guid: 436ae8cb4473b0947b28c1b3ea96b9eb, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7f7a23e1379230c40a7d7a6de104c3b9
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 4cb66eaac92d1a045b2235435e2fdeef
+  - placeholderTexture: {fileID: 2800000, guid: 9c6304934eb0d06469533622b4e61145, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1c6ebf9cbe3ba1240b816299571ea16a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 30f0265199550704bab4472eef803519
+  - placeholderTexture: {fileID: 2800000, guid: a2106fd07cc82814b8962f75cf6fb85c, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 03e3599efc97d314fa6dafe310bd0c2f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 3fb11384dd32ff64bb8155eb3ec360a2
+  - placeholderTexture: {fileID: 2800000, guid: b92bdfa658a5ffb4280f1fa4cf11cd53, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 489b9247c6c371d4da9817ed0862253e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 37b33d33829226a4081254dd9e4546fd
+  - placeholderTexture: {fileID: 2800000, guid: 27e3581c7caf8144fb97f87af7b59819, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f46987860ccb3534bac6d75235c22db2
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 12f05dee3c778ab4a93258a72eba3ad9
+  - placeholderTexture: {fileID: 2800000, guid: 3476717ece5e48b4f9c5ff7ceef558c9, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1b27f6510608c4c49a99bd4d1f519672
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 8d533a130819d394bb14c8c86f47e8d0
+  - placeholderTexture: {fileID: 2800000, guid: ce21e52290590d14f91cbd918343a02a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4b8549330769c5445981bbfa089f7e35
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 096f6018b3f5db9468018edda3354a5d
+  - placeholderTexture: {fileID: 2800000, guid: 5cd79ebb11f21d948bf7bf97c9ea9a66, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f305779b03940d74bb19ddb0b5d4772a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: cfda86a7b7e6083449f407922fba4c1c
+  - placeholderTexture: {fileID: 2800000, guid: 590a726666e5f104fa719844f50b18eb, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f150516a7feaab04880f98efdb7e7112
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 97280bc4a6628574bae6203a052f08ff
+  - placeholderTexture: {fileID: 2800000, guid: 2837f078613c7b74a9c7d78bd9bb4576, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ddd826f10f5d32a4b97737440e1f127e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 20bf1edea94bb204bb162b9e3ce0fbf6
+  - placeholderTexture: {fileID: 2800000, guid: 097080f240e8dfd45bd5aa9488ea3399, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b58c7ed082fb21648a78ca5afdd3a5b2
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: c1f05e302079f274eb7422b791504c0e
+  - placeholderTexture: {fileID: 2800000, guid: e791669f5db288f4090f56310b438c32, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e1b1299cd2e26314c9d3accd77b970fd
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: b78882dff0ada344eac7e0a9d84c77dd
+  - placeholderTexture: {fileID: 2800000, guid: a94a9a7776d3de148b42eba21f6292e3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 45f770f5573964f48b702520d3a55c90
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 0f9b556dee043724287bcea1749310f3
+  - placeholderTexture: {fileID: 2800000, guid: c5a42713df183494380ec1f1b9a702ca, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5b9b1ecba214ab34a87fdd0a7dcd9336
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 9d4c134e95af0d640afe3a4ee71953a9
+  - placeholderTexture: {fileID: 2800000, guid: efe6208063ec4254f97302ed628f6385, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3bbb3b57a0a62134aa96401b6c781922
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 731e20c65a370714ca5f08be57e560b4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 6024cd1226e0da8408283b389bc82cd9
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: fd72c9bae0c5cb1459d2c5617518a46e
+  - placeholderTexture: {fileID: 2800000, guid: 0217a0b99c510e649a9252e7c9538608, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5d5b701b5eb6bac49bc9898f61bb57e2
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 277a1337f7ba97c4da9ee9b2e625a3df
+  - placeholderTexture: {fileID: 2800000, guid: 135991efec543a042a8d6adba637167d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a24ebfc81862b2a429d98fa1fab7c02f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 9276d5e8c0e49bd47a82033c5d7c9fb7
+  - placeholderTexture: {fileID: 2800000, guid: 2ca66ef5f9c777340844b491b96dbeae, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 66131d31be67f774abc267eb3825446d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 9bd64f8cfd818a34cb0708f03ec9906b
+  - placeholderTexture: {fileID: 2800000, guid: 1e2cd0b4503e9c24a8dc8aacb6073700, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d200117bafe1a6a4a97bf6f9b1269bc6
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 79c9fb6954a1f334dbc03dd486610cea
+  - placeholderTexture: {fileID: 2800000, guid: d4bb00909f7f43d4786673692c2c8eee, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e04e6afd28ca9644490090c198588a88
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 250406ac21eb13d49a144bff496c1a5b
+  - placeholderTexture: {fileID: 2800000, guid: ada5a9855d0c27e4195bbada146e1a8d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f4af345f1f7e943a8907505369b6dd33
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: fdb77d2332736422c934b5e6d69c3e4a
+  - placeholderTexture: {fileID: 2800000, guid: 398046cf1cd40f7489e8e5fc1bff4011, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ce8da68af6af44d269410ced46d9fc4a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 943d05c06b0eb4f1e8f0dbafdb48d6d1
+  - placeholderTexture: {fileID: 2800000, guid: 4d4bcb10fd6fbd34190bba1f36fcc247, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ae5d22d2756314a55b1fc2d7a390965a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: d752e19c6064d4a63ba5f1b4dbd08cb3
+  - placeholderTexture: {fileID: 2800000, guid: 333cbf67f3080b44ea249fb7932b3cca, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f5808c51bcd68426993d2afedb8798db
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: aa18f76d04adf473b8cd31a13bfc2147
+  - placeholderTexture: {fileID: 2800000, guid: 9651b8707737954479c2ecc608612246, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a08f60a30ff684340842caba560b2fb5
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 6d6dc3018e912417aa3e460e8419b8ea
+  - placeholderTexture: {fileID: 2800000, guid: 1946eeb57a9221e44ba205bb56c165f8, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7e92ac32f8a1642e4a4898a6d68d0707
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 560c787cd5af14f23ac12236871a5edf
+  - placeholderTexture: {fileID: 2800000, guid: dbb112f80803ae74b931886353c38620, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 397b72cacc44c4229814be9802c8b767
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 938e7a3c8b08e45d7bdd797a33b9c0d2
+  - placeholderTexture: {fileID: 2800000, guid: 70f6dec57ed25db46ba28ffc9e19dd79, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2a7c1135988494d3e9a02ee83b78aa59
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: f6c029dc87e354d34bc963057907ecde
+  - placeholderTexture: {fileID: 2800000, guid: 9b77ff5c12751454aa5bc651f8a374d3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: fb8b952e7ba224c559052675ea1394b9
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 8de5e2822b5e340dba47ab9154d7fdcd
+  - placeholderTexture: {fileID: 2800000, guid: c8642d6fd8844f84e816bf98f82e00a2, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3ed7a481e34544ce18654ae0438f5891
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: ce8716dc9d2ad4f928f8ea707d9db820
+  - placeholderTexture: {fileID: 2800000, guid: c79df0b731ce1844ab444ba44a7af9d2, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7c077d808b3b7184ab9ed01bb4249779
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 5ed09082b53f03d4fb03d637f898d2b1
+  - placeholderTexture: {fileID: 2800000, guid: b9da77041ce04984dacdaecff22d5e24, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 700eca788989b9d4a8725e13e4e0e0a1
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: e277bcc439996814096a7b9937d0701b
+  - placeholderTexture: {fileID: 2800000, guid: 4600c10f17dd87c45b07cb4c71a78575, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 44406ee263a62364982cd3237ed97a9d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 1727880afdeeec94ead212d6a698ff15
+  - placeholderTexture: {fileID: 2800000, guid: 408a092a0c8cb2141b766465add55ddf, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f24a3fd287b6a2e4dbcf634c291e5558
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 97611420efc8d8343b2096ab9eed144c
+  - placeholderTexture: {fileID: 2800000, guid: d91853b4624763740825f00e9fc3bfd2, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: dc65bc61bcd51514f800b690d9ac8219
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 8df480a2f072b084eba6b7fc7e6cf037
+  - placeholderTexture: {fileID: 2800000, guid: 6dd077b901bdcae488274c27ee03d0d2, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 85e762c47c1e11047a08e83792edd561
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 73defb686ee667a4f877eab1318d1fe9
+  - placeholderTexture: {fileID: 2800000, guid: 7f2cc77beed4a8c4d83ea89dd0d737c1, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b7e059c719b22794dbc6987d09482438
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: ae669e90ac2854848881eb984ab8b475
+  - placeholderTexture: {fileID: 2800000, guid: d8c262d1329273f4c8bc23f4ef37c3be, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 232f4d1c624460945961da05ae6e94a5
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 9c5acfa2b67e4984791488e7c0a1712b
+  - placeholderTexture: {fileID: 2800000, guid: b7eee61fdcd1a6242985948203ec23ba, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1f352c86deea245488a1a87740cfa5e1
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: ec9357ad44c5377419cdf30a2cba8f1e
+  - placeholderTexture: {fileID: 2800000, guid: 98ce4313a432e7e448799206b2fdf478, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 132bf3fd92a7f994d876f2bb73e10f3d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 4fd88d8d9e106404185f32c215a97a37
+  - placeholderTexture: {fileID: 2800000, guid: 8183366960c341949868e0eba73cbdad, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 83a319ce2a277ca41966cb5a772f76de
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: c682b32fcd7fbff4ead41b4fbd89456c
+  - placeholderTexture: {fileID: 2800000, guid: 15e3b07f29bab784cbbb31197af36313, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 89ea7f95a9fd1db4d802e5acc4295bcf
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 6eb35ebbd4dbf0546b46d69d8dc343c5
+  - placeholderTexture: {fileID: 2800000, guid: ba9a418adeae9484987b3f4acd5edf3e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5a74ad1d6e7064943a15eb37af10fb7a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 4b340d01953a3db4aa0fb79131617c0a
+  - placeholderTexture: {fileID: 2800000, guid: 14bc5f68c6a31f84898f6787ddfc1188, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 40c75845c8fcbba46b150e27832c9014
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 3bc3e0b1178a2804fa7a17bcb06e42fd
+  - placeholderTexture: {fileID: 2800000, guid: 0a04f30f4e937f14e97f47e0c117742b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a547e4ea1d8e7f94684d43b558620cf0
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 7506795b1ae17804ca3fb76a724ce30e
+  - placeholderTexture: {fileID: 2800000, guid: 0cbbc459e2dee1c43828c3d81d999f48, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 84068b7d7b514264fbf93aada38f0d46
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 1f70b28cf124d3c4f9bb2a6da57b8474
+  - placeholderTexture: {fileID: 2800000, guid: 0398aa332a30bae4b96c776d08497a02, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: bd8ac3858517b76439237e4de180d81f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 7ee1806764687d34e8cc353d42b85218
+  - placeholderTexture: {fileID: 2800000, guid: 08414cb4e9d9579419b96f7a3887b700, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8db71b5f9cbe3e84f814899ffe36ea9b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 381567b3706939e49ad892483f79320c
+  - placeholderTexture: {fileID: 2800000, guid: c5e1e49749d06a44480affb5a8c430dd, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 71f6b2b8124345646942e12d529d3832
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: cf38c56eb9baacd43a69196caf849594
+  - placeholderTexture: {fileID: 2800000, guid: 1fa21d740100c2443a7982d99bdfb7cc, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c53474d617ca8c54880c1799e037ebf5
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 3eed8a477d4d74e4fbccc23aeb0a2011
+  - placeholderTexture: {fileID: 2800000, guid: 57c2a340d597c1e48bdf22b555d06a42, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5fdb3a0d5ea8fc545864abba37b79f54
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: a2aafe4c92a6fa34a81772b576a713e8
+  - placeholderTexture: {fileID: 2800000, guid: dabb128c04bd75343971eb1390f64e62, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d20bf952be7db453a98e13f3f702b560
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 769a40651265ad944a82a28c9f99e2f4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c11d651014ac0440fb344a40217c0870
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 125dff12527e9469dacbd2675569594f
+  - placeholderTexture: {fileID: 2800000, guid: d1f7c0769501bf8479b660a87a9935b9, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: acf1819b882b440f0ac9c391d55869ab
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 899a43a8979d3433abed6a7649ba01b8
+  - placeholderTexture: {fileID: 2800000, guid: b3a2c35b6637d4b498951ab899af3b0c, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 25383abc40a9e4559af2ca537251c3ce
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: f94386a952d9246cd976331e04e9f3c4
+  - placeholderTexture: {fileID: 2800000, guid: 4e15753270e65b44cbc2efb384bda1bf, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: efcda96c610ff49f3a1eab835dc23e37
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 3ab8e03eeabb349f0809b36c6a13c885
+  - placeholderTexture: {fileID: 2800000, guid: cae456d6d38521240ae4dc074baff1a8, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1dba93cd9124fb34d91977efdde20735
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 90e691c43a45b374ca567e09eb052d57
+  - placeholderTexture: {fileID: 2800000, guid: 1974c9ae010219449be16cd2c85d438f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: eb4be36eeebd9674f9ccfa02b6e0965a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 17beef6fc6825ef49b7d4b1993020f39
+  - placeholderTexture: {fileID: 2800000, guid: e987f3a9bd9df35429adb360f9fef769, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a3680a8655f93704aaeb40dba30cd23e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 83ee9bbb29f6b1342bddff9ea00b62aa
+  - placeholderTexture: {fileID: 2800000, guid: 895886792628b9740a41857c9f673791, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 6a6d4a6cbffca2746947640f877bc657
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 6d488c1bcc4f3d9478e3d06f0827ac34
+  - placeholderTexture: {fileID: 2800000, guid: b4b2d21b233c206438793c957b24c779, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d6790d4fbcc6c214994898fbde77cf3c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: b6928d5e0025b9b48975601dd5b9a2ae
+  - placeholderTexture: {fileID: 2800000, guid: cc5ed57d57be00d4faa823f8fbcdd9a6, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 208549bd6221d8b4aac38ba51bccb809
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 11356d47990582348a197fd798e4fe5c, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 15f8d98158ffdc14ca9c671a8259eeef
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 8684f6aaa7eeb564ebdafe4d57ad1beb
+  - placeholderTexture: {fileID: 2800000, guid: 86fe94f2bad07cc449c635a236e63312, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f2a18725beef9af42801ca7ba13f91c4
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: f698ef704604f3c41b2480644c30f1f0
+  - placeholderTexture: {fileID: 2800000, guid: 3466d75c7a64d6b41af02003e119ee10, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f5c9b2256922144449de84fe979e32b3
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 9ed19d4136c9a4249a61e8aed37fbf78
+  - placeholderTexture: {fileID: 2800000, guid: 9e69be88f4331de48bfdb460dc780f63, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c7aa3998249b17b46853fbf53aa20b00
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 012ae9a6d587aed4ca197e8a912bd069
+  - placeholderTexture: {fileID: 2800000, guid: 0ed7461c77bd07e479722db95d1cc2f7, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 39ca10bf8d6b95a45872fd352b86ac16
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: f70517be31fa8a647a0722ddd8f3e4c6
+  - placeholderTexture: {fileID: 2800000, guid: 66c7e1be6391d6645b6dcfdd1d116046, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3ea2c0a6d3bcf1b47913af6a93bc4d3c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: d4dafd9446f8f7746997576d540ec592
+  - placeholderTexture: {fileID: 2800000, guid: 88efba7c9dbc86f46a8e01155c2c12d2, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9f40510dfce6fdc4db330351f90a6954
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 66fba20c0c7ec654fa089010f7728097
+  - placeholderTexture: {fileID: 2800000, guid: 61b47a1ed31027a44b4ba9092dbe35e8, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 6b4189a75d1436047afaf7dedda6362b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 79e732c1e5dd31b4ebe2495402ae0307
+  - placeholderTexture: {fileID: 2800000, guid: dd1d7b8105102ad44a832e9076d82367, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 608066137a40e21418970c842989b88b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 58874a1fa3065df4797c35c8e8324204, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c63b08ad3e6205543b42bce62345d0f8
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: a644fe580d95db24baf18b916b567fc4
+  - placeholderTexture: {fileID: 2800000, guid: 4063e94d8fc192f4ab353bdf518577ee, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a908166633f080a4f88752508ab983dd
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 6716372341f05ca41a601299c64d2e99
+  - placeholderTexture: {fileID: 2800000, guid: 0b9bcea734b25094bb911393eeaa1aeb, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9b6656f5f874ee64aa5d1ab151301688
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 4d028eb2a4d9f304692bbab38eb7988f
+  - placeholderTexture: {fileID: 2800000, guid: 525aee649b566224e90a3bfac46539d7, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: df194b4590666924a86cbcf71e5501ca
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 24ba1385b13ee8d4a9864fdd995e01cf
+  - placeholderTexture: {fileID: 2800000, guid: c9a2bee62181b1e46af9ca5dbd489c00, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 729d9551eb4091d49b401d8b48832f5c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 12cf728413f42fe478916b86c3c5ca9b
+  - placeholderTexture: {fileID: 2800000, guid: 92c798856bed9ea499401646084ed8fe, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1c6c68b8a4ee3cd4a95ea31a3f313a02
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: b09cdc0522990024eaa97a6df1733388, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9e68ccfafd9787b48ab7250fa3e99ede
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 286bf1924a9fae340afa339cb111bfe2, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b27176b6bdbb19547bd62ed8fb92cbd1
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 85171912a60f4d54aaae4f7952665925
+  - placeholderTexture: {fileID: 2800000, guid: 0c57f3e088854ee4a8f7e8c47a49526d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e606f50e5a3e2a14db03baae7db8ebbe
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 3f4dd7226ba06be4eb7712f85f8da418
+  - placeholderTexture: {fileID: 2800000, guid: 78e6de94eb480b84cb292ba0afa39773, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2fa642d96e3032045a80b5947b8037b0
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: e6bcfacd23a05fd4283774e4e21cb41c
+  - placeholderTexture: {fileID: 2800000, guid: c35d4e3de19bded45b7f2760c86d5fa6, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3851d802fb7c91649a7d9edf82bdd0f4
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 84757cbe821e1c941ae3879e7d083c7a
+  - placeholderTexture: {fileID: 2800000, guid: e465b1c06ac9022459feea4e55493552, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c552c91560dff9a4b8a02432f2f95896
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 250dbd1f374572c459b77f4ec77bbd54
+  - placeholderTexture: {fileID: 2800000, guid: a90dd66ea7c0b5f498443395ab74ef5f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2355a39d083783d458f698912aa9000e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 6697f88a4d14ce64f89a97f015460beb
+  - placeholderTexture: {fileID: 2800000, guid: cef8292f4a381764db2651f0298f6bb5, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e14367d52b501bf4abb445f2a52fd885
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: d605b4419827f3e4f851898a03b48fa0
+  - placeholderTexture: {fileID: 2800000, guid: 7b1c9f621c6803e45ab21b5d090b4c9d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 121bf5fe7a6c2224facc082e38b58948
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: fb2f62c1264f26b42be7f2fab3b4e312
+  - placeholderTexture: {fileID: 2800000, guid: d2ed6ca139c83ed468a2f4b30661e0cf, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: dd0fbca1d6830c74b83ac33881269251
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 123ba160fafe9cc43baf8df3559a43e8
+  - placeholderTexture: {fileID: 2800000, guid: e8bfc5a8892528f47b1ac08bea22df60, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: cb19a90766c67c744b02d8b4b01c3e77
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 37c03db737ddc7a45a691be2336e630a
+  - placeholderTexture: {fileID: 2800000, guid: 6b558b2b20517dd489b3181f7f634b29, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 12dd300e2e1c525479be9aef09c4cf22
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 3d8616326fb00ee4ca0c38c26c061b2b
+  - placeholderTexture: {fileID: 2800000, guid: 7700382cdaa10384a985b1d71cd21ea4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 49f1c67627abd2c45b1f18657b0e5178
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: f5c3703c2ad69d54ea5da31b846c6ea8
+  - placeholderTexture: {fileID: 2800000, guid: 04fdb16483538854b9a91e0eeeae0b15, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: eb349ab6f250f9f448749753843dfe10
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: bc3eedbd41e3b6b4b8335b07527e21bf
+  - placeholderTexture: {fileID: 2800000, guid: ee9f7f8c996e05841a5c2a3d9b89a23f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3c96ade9cf4c5ab4aaf92284e924f8c7
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: a3a3a80514a7b744ba97c18e69862dd0
+  - placeholderTexture: {fileID: 2800000, guid: d59ed8c1f1438564a9b9a512f60443b3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d6fe9109433de2740bfd961982339043
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 1365ea0c62c34154f9db9d5e06a592e7, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 63be50dc3f8e5b54c88fc8061ca64ed7
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: db1d1af7baca86d4980ddc71b4300a5f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d792072a6bd006847b49afc59760be01
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: ec74cd1aa9119a5429b20ba17e98e5ac, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1d3430553a48fdc4a8432e856b4938c1
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: ba8cb32f81b2b264baa669059f98087e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 40eef9de00fa20e4580485b2238dde2f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 076b0b8e923e3eb4dbd7015a647c1ba6, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 85199ce50af49ab4f90b20c46ce86c7b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 8d25d1c71ac585140b085093acac061d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e172da53130e15f48bb016cb0180ac13
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 5a36fc41472551d468120d6a0d413200
+  - placeholderTexture: {fileID: 2800000, guid: bed53d066d5b7414996bcf481c9d9808, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c785f836c3c1190438288ed8a989bbe9
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: d268eedf48515ac4caf1a96fcff3b294
+  - placeholderTexture: {fileID: 2800000, guid: a07d2ba134ce47f4580be4ade9d10869, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 03c47e6995a31ba4cbcff0ee44764ea0
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: b113d2b03a34bfa48b0681d59aae016e
+  - placeholderTexture: {fileID: 2800000, guid: 7049e7c7ad79e2f4f8ce277f7cf8de33, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8ddbb0a359085104ba242eb0ef482a4c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 1dece7576993b534a981f7eff51edfde
+  - placeholderTexture: {fileID: 2800000, guid: 71335e8f200bc6b4da3816150445dd76, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3ef45fb1f5c595b4bbd19d14437c15d8
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 2e6e1f3583e6a984eaed2a6ca81eb6f1
+  - placeholderTexture: {fileID: 2800000, guid: 298f96b576f2f014aabe596d9cc604c7, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: fee8761cf9ef7694e921b0b225ba748d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 75db8b55f00f2514098e48222585ec37
+  - placeholderTexture: {fileID: 2800000, guid: 13b36ca739d51e44e9fa1a25d7055dcc, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8667a017c3dc2de4cb6a47c8c4e30875
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: b2ac4ba22c01b4d46a4764596bdb4af3
+  - placeholderTexture: {fileID: 2800000, guid: a5a0a34551d6f4b428bfa400d7631532, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8f618b228bbde4349b421781562907f4
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 222a80992fef7a147ae8b9e50b9ce616
+  - placeholderTexture: {fileID: 2800000, guid: a84887a75ccfbfa47a9467b895ba526d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1b56edbe884be4eb194fc4a9f28ad325
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 341cddc4f755c07438931d522aabe330, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 482e2441ad6622941ba5922eeeba11fc
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c2f37f84148bae34aaedf792abe17723, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 44b2a9764dbf7c24981843da0b5fbab9
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 4c2d64b2b590a594aa7b905cd2da8541, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a213b9a272b31f248bf0d217ecaa0617
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 10dd4806b370892408ced2075a8220be, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b40d57857a64d314ab7b1dad09ee2cd4
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 44ffac1c744a7f44aa2d6379ba28eda1, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9e5ff948e6bb0e74fb9ea811b7fb56b6
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c948c9ab1fdab344b969126ad4f911c4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b44bfded813322a46b8e39136227440d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: cf2aa7e7854494d40a7254720064289a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8f08100bb6da4aa4cbd8f7d391b1187b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: eeccedc854c50b44db22d31e6031ea29, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1489c0fd9e998a44d894962bea0bb7df
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 2c56a2e82ff0b884d922ced45e6fda22, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9eb7ff1e8d800cf4cbeec9bcddde5f2d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 13d86351f4704bc4e9edf477bdf83953, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: dd9774396af6cae4da76017acefb6545
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e29b0f57b6864d64393ee35d0c842554, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d3ac58f1658f741f5b1ff39f7b43df86
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: ec5d5bfc00d54ab4cba618538dc73d8e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4af9c6e8e5979464cbc03a028418c659
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: bfbd442da2a74f34eb267422b0c273f6, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 53dc9b44cec4503419b17bed580c5714
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 4d47f7d67e9171b42baf7dd36573e5dc, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 018f12aea96106c45bdc960fb593290b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 3d52482eee6fee247a9273d4c046189d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7bc6a5b58c7de414dadf7adfafd9c79b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 4c3475787af65d44189ec319f9320536, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 06b84068b62aa904080fdae89d3c517d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 79f7812991f562e4c9b09c1f2ec8fb94, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0b0df0fc7b74943e8a59988536b9b208
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: f0c9abc80300933469f26034820d7650, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 234886191eb1db142a9eeef2e534b337
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c51d7c82115a56a43a15ee11f9f41aa8, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: def388b174131604a938b7549f2c1d9f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: f1252acccbdd21e478b9e3b76ef996ec, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a66c698d54468664d8a1f33ae6ebb9d0
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 03e78a91ef9a73c43a604b01dc9f538f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ae29b54416f815c45a137698708c413a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 393a417eb3bfc184d907e7e7d665540e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4fbd0cd7542ac3b43a79f2436a596bbc
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c05cace60aafcb04aa896b30ed718809, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 849ac81a40c42c84b94d65b329205c08
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: fadc4fb3f4fdf1740b61199fe489223f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3fad2ab538ed9c243930e912473a79a7
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 388e8db8c8399c84bae30fbb08ffb0c4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4e1565826e95cf3478d78bbbf2abb8a7
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c50d2353bbc318e4f947d351f2cce40d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9473e53510895a14aafc8406e4d5ba2e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a5f972a0755f33740be96065f949ff66, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: bb4290a8efb6c7a4c9a2f6dc778bfe8f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d3937b897275796409213ff604187213, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b558733d6f7c3ac4a9674740712de504
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 2411ee16ded320e43ae5bbcf482eb9c1, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 27290c2d86ae5c34a90042a6191af6b1
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: b4d1ae40927efb542bd4f12811ec4edf, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5495cd9b9e7a34a4d93501f7a8abf7d1
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: ef07e1479ff27af49b02b2601a118009, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f2a3d94a2a495424fb94fedd371b5b0f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 10c91321e4c43f0488f7137aa5543ab0, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 901b747ff3b31cb47aa8a17d51550957
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d3512738da5f7b5408258426f01ef304, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5349474fa1c931a44885ba0f51121e7b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a6fd1937298edd741b49560565d41a16, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4d61c4678950cd747a52c24cf6b5863f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: b409c45771466f04ab967b52e0098b3a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ff280fd41d3a5d84ba8beb1d3f60037e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 65dc400ec8845f943b6a84eeee9ea68b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2403cc57214db7b44940078e2e5e6c4f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c9db9be1f0870b44d860cf380b0be87a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e1f216b940bf928439b0b903763235ba
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 127227df453077042b011d6f1287bd01, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9ea564cdfbf64554a9b9ff5eef0c9d15
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 69ac4dd1b4fd50544806ee062a98d035, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 24ae28ae47b1ed34f97eaf06756789c3
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 489821f60dc6ddf4aba1f9439a960138, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 64e2716c7fb09294884f13ee75d6bc9e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 7b009c09d19f7cc4d9240705a459071b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 32b66e227dd5c204daee8d900b629507
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 73ea734410141264fb2d20e74610a32e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: fd5cdd34fd2678547b356158811ce3ae
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: db68c8aa15edf384f8b83968674be353, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 610460604e3431b4a8552c888145fa56
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 5c7ecda1c5001fa4f869f7a7cf2747da, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9440257972472ca489a33b7726e5cc5e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: df8174c23645c0d4982a805b72e4a53a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 48e156b6e6d860140a470c2854d2ee49
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: ff6dc6154e1951e4da67e221705894f3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 68fa85a0c96daa64f84d43eeb4944cad
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: ff491e1206a84b44f8a6c7f9242b36f4
+  - placeholderTexture: {fileID: 2800000, guid: 9d88bc016952c8146979584f00c62315, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3d4161afaa49f9546a1a25baa6405749
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 206ecadee53ce964d97555affbe159db
+  - placeholderTexture: {fileID: 2800000, guid: aae0cdcf387c88542b9bbb235957d4fe, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7a0b1841d26fcbd4e8db70ec302e6a08
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 7de09ec6734694442923e4cb44bf3854
+  - placeholderTexture: {fileID: 2800000, guid: 2c85ecf0bb7b54544b67da657df8230f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: cd66fed7fa8551146ab17b62c92664ee
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: ec05d2173fc48f943b9f3e710e4b1a8b
+  - placeholderTexture: {fileID: 2800000, guid: 04cfee16e1f8dae4ea629df4b9c98466, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9ef3ab700979c1846a036b878efab9e5
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 76ea389ef08db92449f6986260220d64
+  - placeholderTexture: {fileID: 2800000, guid: d538bb646788eb84e86cad96032cbfb1, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5884a47d0fc3b804289cbccc08396784
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 204b6babede5989459cde6af88dd3041
+  - placeholderTexture: {fileID: 2800000, guid: a98d6578dfb52fb45b20f1a8b91af80e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a5a5be1f78ecb6246b818d3f7d7408cc
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 0f5da372b4b89a747bdc817ad87d6e47
+  - placeholderTexture: {fileID: 2800000, guid: c55ca2ba05fcd3d47b1ed989d591f45b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: fb4c57a2a09436248bcc972ed5d61980
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 5ce95fbe39788744bbc7f5aa78f31db7
+  - placeholderTexture: {fileID: 2800000, guid: 794597ede387b0b41968ed5094baa9bc, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c0a734b7c2ce69e4f95df30a75d5af8e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 326098a0475424542becc2f2a98f6ebf
+  - placeholderTexture: {fileID: 2800000, guid: 2de51f25cb202284c85fbbb7772d514a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0ba0138111f465a488e0643e2a0e7b26
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 861084619e97bed4898f56d9769b0662
+  - placeholderTexture: {fileID: 2800000, guid: 71579d52e29c5794aa8110a91d1a5668, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 662685cc2e44c0649b317d0a3e39fc31
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: bf70ff32c6d28504fbc50448dbf23cfc
+  - placeholderTexture: {fileID: 2800000, guid: 19fed6fdd0a8b124fadc25f5ab7b7508, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c38b99140626caf49a5362df39989283
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 6d1b0d2a723b1b446b20da1b9fc39bbc
+  - placeholderTexture: {fileID: 2800000, guid: 773ebf4797263484c8d38484deb15660, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: edabd40a353d4154d9db4a4a321efcdd
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 4ebe7d895a7145e49a35d6416e6f9599
+  - placeholderTexture: {fileID: 2800000, guid: 5aef4d0eb2f48da4b81b76a5471d10b0, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 16186097b15069543b35fc0311c78417
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 62235d43ce8c0c44c8c26629e66a380d
+  - placeholderTexture: {fileID: 2800000, guid: 77c93f3cdc26ac1468cf9ca9ce965d20, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b260b6b01889ceb4298332f3e450a7aa
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e0bc747f63db0f84cbcc2583d6f9dc8f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7fe29e9afd2b1f94b96bb6e636cabfdd
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 1f4ec3200357a4d4e909945755ad6b10
+  - placeholderTexture: {fileID: 2800000, guid: c234878840e94844faa481a3543f2aa3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f1318a9cc5e31084ba2eb57c8f8e1521
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c5526043ee5398f44995d1b84acb9216, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2e71019ebd9a00b4b97482ae2a500d90
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c2dedb406789cd84791553a67559a4ab, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c0e691db4379083469ccfebb80833907
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c6d5876ff6e85974e9951904e5f453d9, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: eb3ca91232090ba4a85a391430f1ee6b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 0e94beea879da264d9f4e6fcd22ed485, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2863c89feab2b2f44b7701164dbb3296
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 84ba1c1d04b87d249b1519baad74f765, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e1c7faad52f48e544b1b1a5b6a41d99d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: b57fca454bdc42c448e4c8e466371682, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4e0b9a2563546214f9b731fed24b1078
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 05270f3c600a0ae4c8ff237f9b901ea2, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7229b3a8325de5f49923a433c9415097
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: df183e3c147cf5d46b9e6a8054afe434, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: bb0ffbeaccd4eeb49b528ed689cd2984
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 7848dfb79b4dc424f9fddd273ea2073f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0ef27b5166845954d836e33a9cef156a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 91037a029f651b742b6d824b41530ed2, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: fee2696305ca52e4181419cef4b00d64
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 46661f3f992de5a48907852d56538cf2
+  - placeholderTexture: {fileID: 2800000, guid: 665477a655379ef4db286f28b26acc81, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1f7b41dd7f602584498b70de35fd8f65
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 54785ea90045e9a44b6f86922561865b
+  - placeholderTexture: {fileID: 2800000, guid: 45632aeb9fd77c449bc17ef3e9560edd, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 77916b8220b51a0479d8fc4ae03828f9
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 6447691f489946545b8e208705674a8d
+  - placeholderTexture: {fileID: 2800000, guid: 0351608489be6b3478832fbcffb6e94e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8d022cd8a7b75354cbe0fbcde6ded0be
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: c8c23d3eefb02164aa50401275d8462e
+  - placeholderTexture: {fileID: 2800000, guid: fe26189201cc34a4aae053f58b6d5055, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d33f0722de2889745ae61cec771859c0
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 3333672e1f2c1984bba9ffd985e24dce
+  - placeholderTexture: {fileID: 2800000, guid: 31129a44c744f9e4ba44176e5ac254ea, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0d1b848dbf14cc64fb97fb3f3da29c3c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: fe253072bbf337449b8942c355178130
+  - placeholderTexture: {fileID: 2800000, guid: e98d9e6efda04a246a2b8ae61e2cae7e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 409e70a5fd26733418518176d37c10d3
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 14e0078b5a322224f9d3ec19f8174379
+  - placeholderTexture: {fileID: 2800000, guid: 7a3a8689535324946ab922ec858d4436, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 11fd467daeb9b9443876ef4b496b78e0
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 706e18183b035d7449896bc57c9187be
+  - placeholderTexture: {fileID: 2800000, guid: e97f36b4361b4a34b9c8d6319739bb96, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0eda796e4cefa1d4a9efaf8c79063deb
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: e4c290f83603223428f7eafef47a26b1
+  - placeholderTexture: {fileID: 2800000, guid: 56b85c17bbca0624abd1f2ec2d1f8101, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9def0e76507b03b4ca9d696f69092aae
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: c12d0fc8a0890e24e90752fcee278413
+  - placeholderTexture: {fileID: 2800000, guid: abe930f8c32d7a2488dee317a0d0b4b4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 97ecb2927e7f19f40ad786cee2acfccc
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 6a02f09cb239fdc47aa5906549eebcfa, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 96461ed18c345834aa0e22b03f1782ec
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a9b8891484cfc394cb1db01a62db8877, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9802c43a932b5d74399e5e27458ab194
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e371655fd630ac54495ad5e959c5cd24, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 86c73df2f0e4ef34eb00f94060d7382b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d3d690f76662ba348b3bba79163cf562, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 00e343628b0594276bbe72c73ae0a65b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 70206c9ae5b002e4cac22fce5f4cf0bb, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3afaeaa1ce08642b9abdbb23c74cdb9f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 2d2af51bff9390440a46146dd1e0866a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ee9a4dcf29ef44d158d84ddbd8bece6e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 20dc973df4c6c2b4fbcbf1f7207c0ca9, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e407d1ef766434de0a64715c4fb0dadf
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 5c46a16c1a182eb40a2d02fe8bafa368, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a511e980447584006bc97471cb6f189a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a6f6f587bf9eec74cab2f74249483be7, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 238083181ebdc4f369777d3954005578
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 09bcb52bd1d23754bb2676e40f5c31b3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: cdc9dac716901413c8b3b70920ac4366
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 4fa7e7f9a991cf144b3737187c7352be, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 57793582195d4478b8a76f5f1562cea1
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 0fdd844c656afe642b8fe5eab91627ee, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9f01f49535c244b87b93c32ba454659f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: ea6d46225dff60348a54682b0dec856b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 51ddaf8f8c77645aa9254bbc6e48f266
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: f2634368285ca5e44a252191d3e52a44, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 424f48ee284b84341a03d647da7a8e67
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a6e278c9d39aaf14e92bd4dda93587e1, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2b204b96ff8587b48ab1e03f1e5537c2
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 4838c15b9ece3884a9d604c32912b164, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: be2e8f11c7643d243bb9fcc5eb39a921
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 7b54cb468e18ee047956139d4d841b0f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 26aba97c8c20d2646be0b4fe5e72e366
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c7e7a9bcd5cee164495529a347c77c2a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4a2eaf7a192e07e4bbb4db85bfd1cf30
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 1965f130ec6f14f4f98d1339654827da, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4847153d02f38004da1e38f7c45e5062
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 5c52435ba32ca0049b02661d3e7d1e9a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: cf2caf7ef2740094ab88f91a5d66480c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 6015a78f2a8569847b64cb05fc35d12b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 83808fe373b846c46aac6b228ffce2bf
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 97f2af1196f3eef4bb2b745c39db6fa0, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2a610a22b4654404a8d213143541c0f7
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 9190dc7eda0360c4e9f12a0c2e18ea40, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: cbede57e7ce708d40becf50eef8db0ae
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: aaa93bc3e2a61fc4580d2383d0e71307, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1cbb126b63da81e4abfa29f14b306d80
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: bc4ac813a7c252d438bb483e374b8512, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 46ccd8e616507874192da002963d972e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: aad3d6e176a6d4c469cc226fd82c1be7, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 6552382e2dfe4554f86c988b0434141c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 3c54e6b84b37b5047ab3ec36fd071f87, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2ef3cb537537c0643ba0782d4168e178
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 9bb2cfe9808494345a03660164467ccc
+  - placeholderTexture: {fileID: 2800000, guid: 89335d94ef00e8f45a41b1f37506ae6f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4f89258dae200714c8057bd1897f7a56
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: 3b379660234745d43b8598b33ed1c3be
+  - placeholderTexture: {fileID: 2800000, guid: 06222fffa60feaf4597797a5be9dc3d6, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1a7e4c745fd449643b5a3a02be6c7deb
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 448b81fbcd69b33418a82728b50c5dfa, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8aa0bd5fe8435234e9a74655767448d0
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c1aff35c099cac449822e838b50e9abe, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 88a9d3445e2e75c488219062a07e31b5
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: f55b659153e4f2d4881fb5fed089ff68, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 03d528e2b044e494682e1eb0173f2cf7
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 4c1cce2025888b449820e185c80d97c1, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 6e89f4d07167b7a41890b419a8dc15a5
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: de1cc65d4d1e5a641afe60be0cf02335, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f17815d90cb7fdf4586fac72b5c240b9
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a7e3e7e2241e0064cb06e520c4a75f5b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b8cd27ea2d522f64fbde0a766be9cf39
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: ae5a70a28bb636f409b50e874a9ae2a8, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: cf1f15247a57b814792c9fa38bc64686
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: bdf60dfe18a578543b45eb600c999f97, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2ff6ae16ddb697042b5f04c076cc6419
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 959593e6bf508fe46b6882112d8a8035, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ab87b1d64c428449cafc7ffc38cc33d3
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c274af89e683a774f9b56f86e93cb415, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4fd8650c37a3146ed9a05bc203968c16
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 0b5148a81e86d7f468cb1b9370482eb5, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0a4672bd70b20402fb486389aaea2bb5
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: aa5d70255f1abe348968c6c7bd66d2d3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 788e15bbfb2108c488427c680bd19f0b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: fb7298a9e6b0c894f8316fcdec7a27ba, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d3161f5f40c05074d83226601a26b142
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 65026d2d4b0331d4bb2f333e37321e64, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: fc66c0ffccd66ce4f92a1c390ec21a8d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a5dfdaebbbcf77242bb575f93121019e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5b535189e4c514b4bb347f992493f677
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 7d52a66874bbb834fa0eb60e16621b74, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 352e8a0b47f7a694c9a7589fba99729d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: b36350687d59a8440a38695ed49b6687, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5d6d26a1dd8f5c54586f9a4853519e48
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: de3e2590c315117448974c9a5f7e1380, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: db9ec92c970edc44180271bfe96304ef
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 4b7713b06f0486b4586a252a3db9a6d5, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b63a9d89b28fd14458dd438bd5906d86
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 759ab03c46b081440ad59b7d43ea71bc, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 356082bfbf267436399089df28c4b6fb
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 1a7ae8ae209e0994ca947b9c4fe0eaa4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9b3c0d5ae280b45d1931d403067ba09d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 8374b0fbea0c3b343bd9979818848d58, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 19ef72b32e8134167b1d25db44c72153
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 3ba74598ad79dec48a92a5d36b09cf93, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 888f7180bcaab58489209f97601c1a3b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 29bf0f64308ef584a9d955d341b1ecba, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7bdbb70d25df9264aaa46aff6b05a74d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 2073dfec19bad8e458f095bb42471bca, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: cebc284318b9bdc4996246bcba5c1a2d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e3816d3b8417d2a45a4f43c31e39734a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 33c42367504d9b74e8b8481c65ba6768
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 6dde41866c77b7444ba89d2fb3dae263, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ab28094aca67fc34cbb25874650b3cc1
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 65b6a891a75c0544f87f6f33cc9d56d1, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f36deedd4abcf174faa821a769d36b50
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: f5ee67a9e6920254785d84e292fd5b4c, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 089617fe558301044a28928f6e559a0d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 81f111c1c5c700042a267fce17669d37, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8b7bfdc300b9eae488f7de11fd863ecf
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e470b38f25a6157469ac34e34f49534e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 83fc38a96b7501f4086872a51f0e8548
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 75b4543173b787c4fa31d4e152b999e5, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9d58fbdc50ec6d842a96ea059e248304
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d2bdeab6f21827647a5aaa898118a850, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4e893ddd74eb54aa784c14686dcff698
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 95651ad2d5668534ab802e2d63324c01, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 60869b0c9cd4a4950996699a2682046f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d6c95ebab11f4744f894b317f477e870, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ab4b47a723708bc42abdbb579269c412
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 1b9343b944e103143ada5b6ca581eaf9, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 341a879d73efd294c827e97170b97746
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: bf89733006bc0454caacbdda2376abd9, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a5d941272c3fb254cb405d050b14fae8
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 357fe6e26edd7f64d83aa5549be0fb11, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 95f3d6af8dcdf49d989dcab5482ce721
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 11826a32198ea2e42bb5aaa7e669d329, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 044901fcd572e41128fbce6c00ee2a67
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: df54e6b91c069454993c6f2480a07b71, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ba98857bfeb6c43889a23533424198ab
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 335ba946579ec98408718f5acc13613b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: fa5ca0b17052b48888196dc1d99ab171
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 5c1416401d2262640adc334812a7db13, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a376453ac84dde745950d7d23626db1c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 4a71cf2c69c6ffa45b65216072c39101, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 6ab0f9ea39a72e34aa18a373b146e651
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e95062230b332794b975cc739a4b09f1, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f28a00cc0c809194a92b8900108a9d90
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: ef419757f0c4ed340a26b241e1a87e84, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0fd9b703174b7ef44b0d59b24fd5ff19
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c834c87e2b09bdf418c6db022ee29a8f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e2cf830035cd54c4cb7de155e2eaca88
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 5a2cfd810e624764d88caaaf88da4b42, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d1ff5f4340278ae4b9e67d69d06c895d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 8944826a6c1c2644680608c56fa2f22e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3a13ebcf6d64b644ab4b9186ed51eca0
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 586f12eaf3c4b224cb7eabe06f83d9a2, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: df58893f80b516744b2ca9209095fc75
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: fed2a3a8b013e914981b3e765bf1e848, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 6b48fc6ccf0b20d4fa8e149a5ef5a767
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c591e60cab2101141975787aa2040436, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d4b651961ec3fcf4783845949d87b7bb
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: cfc6b7d559f57c442847efbf2cd8bf95, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5fd30a28fd07ca345a00f6fedc45058d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 9328be60a93cc6c47bd30f5d0edcc3c7, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 454a7930c8b652748a9014355a6e739d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 4d09d7f9a3dd49b4287d2b236a4e626d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c63b9d1a5482a1f47b0ff44ffcb3eae6
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 04c220ce048731346ab240d42e4b961c, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 662cc95f767b54543b1aa1ad8e53b5af
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d8e2734fa99858b4ba702cb5676aec27, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8afbc05b189b52a4c8ab43c2ad240c2b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: fc18d94484e26d343b5160f6050658e5, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: aa2cb21ee1f530b4081c1118c93b7823
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 3ded01fd14eb916448028257faa424cf, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0b91202141bbde54c80569b49e4f9306
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e1bd0171b77b02a4e846d318077b8132, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e9c56ecdd45ff9946a20c48d95bc35d0
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 6a2d4ebe642f8fe468118a500952db12, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 57664353fabf6f146a5758310a7af41e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 0b2457b1d12b5b044bd9c8afcab2b4ac, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 559b3de83661ca34c99ac17e23efcf60
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: da03fc9152d13e643adb445cc5078795, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4c4fc946262ce524a967738338b2d383
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e7c4b1b868f9e84469427fbbdc5cc34e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b1a328ce57cebe94eac5b70505d33cf4
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 845092daaa381c3499a51ef85468bb0c, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c90193c0b6066f54791d780599f8a1a2
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 13e808eafb70c5c46b0ea5c24ea4c27d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7fae47cfd0fc78c4a83259e8196a48d7
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 1cbacdd0cf1e692429838d7a40d7512d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 599172332cb24594aa2d3d5478a9c083
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: fa8a3bbcd54e8254088a75218c600ed3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 52afc55a441357449bbd638680077b90
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e9e89e23f73eeff4786bb049e219cc8d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8951e431899cfeb4ca0f5ee2b3c7f00a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 68b9a6f9babbb8b46a89943070d751fa, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d21e56fca4e51244daffa39a3fbd1078
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a9d4de87b97923f4a9d9747c1c706b58, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9a2574ecdce35ca4d9c280a4e5868a87
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 40b83c7b9883dc3469bbdb0f9e2149ec, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: bc0f5b2af72b0c945ae7c507b7de3716
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 0d919281243c96349b91f24b5d4d6b81, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 58238206e9a08244ea41e2b468a33620
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 3592ae9c0d4a1e342a7adda9183a6f51, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: fde7c25c66b3f8a449676ec473f46a2a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 9879c4b4a9f11ca4b9d9d4ca97c102ad, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 29b3d1cac66403f42bd2cebfc6746bf3
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: fdcb6e3443c794444bffa75b1cd883f9, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7a99ea76077affb4899db940ca908195
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: cdf234dab221c754397f2c796501b0f1, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7cc1414fdba4bf84383f2c86dcf01e11
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 03edea6d5bb9dd94db052f84aa51e4af, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 04d9cca712d6bc74d95b7acc4ddfa9a5
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e7371cdfed1cbf849852218a2a19eb9f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8acc6f1fd2a4f9949af605878fcdcbb2
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 8df35e961488cb74fa6c6a4e4b10709d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 8df7e37ace3d9b949a85da32f2a70082
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 993b002aea6b5484a8e513ce4fd6683b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 6dacb36f24c29e949814e830a7022136
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 88111c0b741cab349b2cf79bf32f9dc5, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 890c4222bf9e5b6419b43339873faee3
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 26c20a30871945949a1d87b2c6341551, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 97b2497a815b85a409c767271581e517
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: cc6eb112357bc9a4283c98a3c42d5808, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 7be69dbda4f64f14db262f8f7b8e15a4
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: cea92ba4bde233e458038b8d078560a8, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b469799819d5dfa42a26277245bd6779
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: bf3015c2a64c7fe42af2f4e5dbd0b761, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b19c27e6d911c0441bfd72b17d50eea4
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 22ec650c6f1d07a419d2b46608413345, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f7d8484615a00c74aa47b76a5677978d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 6e4ea555d2bb6f34f94ca27e8e96dd37, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 6186e4d7ea7429f4aa2a318b95d0de1b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e3144d791b1571443a935c37e090dc6d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 37b552404b28b6a4686d922b4123326d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 13be87e5ba50dc149b68f4a88d0f10d5, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c3b878c524a9d8f4992fbdd1cdbd4566
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 44a32bda8c010e44e9d5dea72a197b47, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 6a0387787be46104abe8cf091fa62b8c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: ad4d3685ded8c584299cfaf8013e946e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: a6c9aeada59a53c4a9726ae8a8df2cc8
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: b5980ffbfc5c0234a9411ae49aec0cea, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 281080c989724654a8fcffd85faf614b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: fbae2e34725a2c54d9182dabb0a29c26, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 90edc1df95ed52948ac6ecdff4a7f99a
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c7d75f350f4b8914ea58aee23082d6fc, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d7183e13fa69bd345a1f69eab77af4b9
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c8dcdc90b5f9a1547bdf55b8319f1971, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ef64603e7df86ca4db86df6841442951
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d49d02ec3e0cded40946ae6cbc4510d5, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e468d414dae9f48bfbbce5d7032c284e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d4273fdcc5bcb9043b66117af6b6e8a6, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f92c707641cd443d8ad2b33a79382d0c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: e18541b6e7d26d2478b09963b766723f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b537a25c770214cf6bea1b188677e9c6
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 11eeef135d1aa73418a649cdaabd2914, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ab55497cb710f4af19feb97b3f87175e
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 0ef9adebb463c8c46a816f4f470fc441, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: bf025f594528e4239b1d6a377f2fd714
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 0ef1dfd92c434ad4ca93442e754ae2b9, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3604c025f6a5246f49198c6b9e63bdaa
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: b1908a2d4558bf74f9782c25be686d2e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: bf154efa26e6045239d689a7c436ae80
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 33aa084085827a54483c8ca63671babb, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f22d1ab305458449cb30517ffd3222cb
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 6f23320e0cfeb65438b4f3be4efef765, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5e785645d1eb346ec98394530e9b98ec
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: fb06ec4f37bf7ba4faa1361ab42e708e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ee4e6e8066c3e4f90ad1823b3d47f48b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 597c8635038224243a23e342975d5dd4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2ad07331f1f5a4f4ca3ab181f69ddfac
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 39ca71c4cba31264bbc5bce69c13c50e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 766e91cc9b5dca7479f0afb5d0b0fe8c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a35974fcd7000594c8cc80cb3dbd813a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 3989ea7430a4f524b860be591b88dada
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 48f229c091470c2478cf9bbc9e40da7f, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: f8b23f8ead4d98a43848b92e43989634
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 134a2b21b1825564c8053efc182de18d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1054bbb344ab1f442a802b95c2b1aff9
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: f28c2fd3f9c9e6841b7bc0b60fcfd23b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 490896ffb1616a647b131fccd713ad21
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 643548c933d6fae4897d6e992a00d394, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: be309edc88655ca4d8c9f19e111a6bef
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a06dd99db9dd0be4a9a7756fc718f91b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 4207ea4f5f779b642b1e1775a1a42e2b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: b62961a2947ffd14fba7b10a8124132d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2a116227983804e4abecaf901186ab05
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c5ea9adf1a3f9cf46846f440acf9889a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 45a74538b303b9c46bac7e3f8867c66d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 9cd6e92707363e24b9142b202dfe71e8, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9f4edc2cc2ee6ac4b9696a1500678574
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 1ae68e037ab813846b602f1285d0c122, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: abda375e2b176e84288a76e76b9bf1cd
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 4f6e4bbff5ae8294b9879b29faebb791, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: d366e973de55e764dbb8eb14efa0c657
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: b37ae9ef3e3c5bd4fbcf54f606ca8f17, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0aa65ed576d832743be269c36276d7a7
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 6ff586963a4464d4b81bd045c18e15ff, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c2bac033e3fc4a54181df53d2a522802
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 045bd77e36606f04db884cc84590f392, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 860ce1cb3b539d44bb2e28afc265d246
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 96342c5032b46b741b192d48fd0daad3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0c1daa3e644596e4097ce267708acc29
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 526df83f47aff9448944c165637b298c, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: cc7e8cd19cfff424b8497be46668697c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 0c16a3330ba57fd46a4ff3dce3f525f1, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 260aefa2ff5f61c40b409b82e845700c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c3c850428a153c44abf5b64371016c81, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0aa263a5af73ffb479481117ddcb38da
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 83f08045a874e614db72abeb252947b6, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 1508b940b9b046c4cbee18694dc74b6d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 548ecc4dc20232f41b74fc299b6e9b0a, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: ecf8b0476c6f4344fab38004ae50df73
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d1ea201a4563f5542940df96954e7567, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 0ab238c340d98da43acd924d2fa7e36c
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid: fa3aa9022e91b1744bb82b60ddbc2852
+  - placeholderTexture: {fileID: 2800000, guid: aba41110a8884a2448689d923bd6b13e, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: c1fc8f23679dd9548818c61897da2a57
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  LevelOfResolution: 1
+  PlaceholderPath: Atlas/Placeholder
+  TargetTexturePath: Atlas/Low
+  DyeTexturePath: ColorMap/Low

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: UnlockLegion
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: a5db3c14dab284d4ab7cdaa837bb33ef, type: 2}
+  - {fileID: 11400000, guid: 76aaca7dafbea9f479533573f9ddbfe6, type: 2}
+  - {fileID: 11400000, guid: 0a802008f188a7d4099e3c26a2b87aa3, type: 2}
+  - {fileID: 11400000, guid: 03dc0de08ecba09408252d50eb324569, type: 2}
+  - {fileID: 11400000, guid: 62c4ea7cdca420b4baf7e9f70920fbb8, type: 2}
+  - {fileID: 11400000, guid: 735453962285323469c94232a81915d4, type: 2}
+  - {fileID: 11400000, guid: 1c6f2399834662442b631e1554de3177, type: 2}
+  - {fileID: 11400000, guid: 4240821358d5dac449b48feedf13ff79, type: 2}
+  - {fileID: 11400000, guid: 7673468b19d09c04a8aec50af64559a2, type: 2}
+  - {fileID: 11400000, guid: d04010c6553b6f24fbfdda5218357d60, type: 2}
+  - {fileID: 11400000, guid: 8813d95fe5f3b4c4ab9d54eb627ad8a5, type: 2}
+  - {fileID: 11400000, guid: f5dd1ef80129db24e95927d38f6d3fa1, type: 2}
+  - {fileID: 11400000, guid: a7514c999d354d549b2eb935a52810c2, type: 2}
+  - {fileID: 11400000, guid: 5f4d52df12bb586458ee3ff5205484f5, type: 2}
+  NodeIdRecoder: 50

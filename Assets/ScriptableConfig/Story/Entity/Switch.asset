@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b09e9eb2daf7e41d7c3433bc9b88040, type: 3}
+  m_Name: Switch
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: f56c972076a13414192ef80bbfc17f35, type: 2}
+  position: {x: -728, y: -72}
+  ports:
+    keys:
+    - Input
+    - OutputList
+    - Entry
+    - Exit
+    - OutputList 0
+    values:
+    - _fieldName: Input
+      _node: {fileID: 11400000}
+      _typeQualifiedName: SerializableObj, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: ActiveCount
+        node: {fileID: 11400000, guid: 06ec916e33c3ff54db90dce4603ad7c9, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: OutputList
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Collections.Generic.List`1[[SerializableObj, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 06ec916e33c3ff54db90dce4603ad7c9, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 10637efb9561e874090824a05ab329c2, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: OutputList 0
+      _node: {fileID: 11400000}
+      _typeQualifiedName: SerializableObj, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 19053dfe53c160c448823d881b52fc8b, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 1
+  NodeId: 33
+  Entry: {}
+  Exit: {}
+  Input:
+    mInt: 0
+    mLong: 0
+    mFloat: 0
+    mDouble: 0
+    mBool: 0
+    mString:
+    mEnum: 0
+    mEnumInfo:
+    mVector2: {x: 0, y: 0}
+    mVector3: {x: 0, y: 0, z: 0}
+    mValueType: 0
+  OutputList:
+  - mInt: 1
+    mLong: 0
+    mFloat: 0
+    mDouble: 0
+    mBool: 0
+    mString:
+    mEnum: 0
+    mEnumInfo:
+    mVector2: {x: 0, y: 0}
+    mVector3: {x: 0, y: 0, z: 0}
+    mValueType: 0

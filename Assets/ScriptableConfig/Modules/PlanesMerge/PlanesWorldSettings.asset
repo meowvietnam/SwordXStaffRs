@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78098087d350b4c4b19f12e03e09bcb1, type: 3}
+  m_Name: PlanesWorldSettings
+  m_EditorClassIdentifier:
+  WorldUIRoot: {fileID: 1709254077376921, guid: d550e4edb5182b34f88578561fbc00f4, type: 2}
+  CameraProfiler:
+    position: {x: 1000, y: 1000, z: -35}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    fieldOfView: 60
+    orthographicSize: 5
+    nearClipPlane: 0.3
+    farClipPlane: 1000
+    backgroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+    clearFlags: 2
+    orthographic: 0
+  DefaultCameraFocusData:
+    LocalPos: {x: 0, y: 0, z: 0}
+    LocalRotation: {x: 0, y: 0, z: 0, w: 0}
+  EditCameraFocusData:
+    LocalPos: {x: 1.6, y: -11.1, z: 25}
+    LocalRotation: {x: 0, y: 0, z: 0, w: 0}
+  EditCameraFocusOffsetData:
+    LocalPos: {x: 0.43, y: -7.3, z: 23.32}
+    LocalRotation: {x: 0, y: 0, z: 0, w: 0}
+  EditFocusDuration: 0.1
+  ScrollSpeed: 5
+  MaxBoundary: {x: 3, y: -5}
+  MinBoundary: {x: -3, y: -25}
+  PhotoTargetPrefab: {fileID: 1709254077376921, guid: c170327377061884ba02d10180036eb4, type: 2}
+  PhotoWidth: 100
+  PhotoHeight: 100
+  PhotoOrthoSize: 3.2
+  PhotoPos: {x: -1000, y: -1000, z: 0}

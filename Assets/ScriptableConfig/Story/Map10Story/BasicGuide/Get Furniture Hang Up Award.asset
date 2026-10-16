@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6674855f99bcbc0508bb1fc4a4a56ac, type: 3}
+  m_Name: Get Furniture Hang Up Award
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 49a5898571bb126448cafca0fb415147, type: 2}
+  position: {x: -744, y: 136}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: f692c89b31aa15941ba85da15633f490, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 95adf3b8a93349c4785d3c08fe2386fe, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 25
+  Entry: {}
+  Exit: {}
+  IsForbidDragCam: 1
+  Furniture: 0
+  FurnitureMaskSet:
+    Offset: {x: 0, y: 0.3, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0
+  HangUpRewardBtnMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0

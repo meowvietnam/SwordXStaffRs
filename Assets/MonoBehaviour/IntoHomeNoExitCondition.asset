@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 982e83cfe1e00b846f720fd5fb4c6655, type: 3}
+  m_Name: IntoHomeNoExitCondition
+  m_EditorClassIdentifier:
+  Operation: 0
+  MotionCompareDatas:
+  - Compare: 2
+    Timing: 2
+    Behaviour: 1010

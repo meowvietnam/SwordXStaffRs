@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: WaterShrineDungeonActive
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 1df4892413a1aa242b43942734388a2f, type: 2}
+  - {fileID: 11400000, guid: 0416e419bbd7c444b90b8d8c0fdab0c8, type: 2}
+  - {fileID: 11400000, guid: f40afdd0dabc0f94f9ecadfe60a4b382, type: 2}
+  - {fileID: 11400000, guid: 88c7971545211104984cb37cd2cbe865, type: 2}
+  - {fileID: 11400000, guid: 59d91919fd4b40d4fbd8718271dacb45, type: 2}
+  - {fileID: 11400000, guid: f80017de7be984b4b8fe2273c06958ee, type: 2}
+  - {fileID: 11400000, guid: 55655def4a0c8c74eb00e4362d7a7474, type: 2}
+  - {fileID: 11400000, guid: 35f645f762eeb354984c5bb66e7ae7f9, type: 2}
+  - {fileID: 11400000, guid: d4d2374d12a160043bead95d83f9c51b, type: 2}
+  - {fileID: 11400000, guid: e20117770cfc2d6468c8ab75e9dc895b, type: 2}
+  NodeIdRecoder: 102

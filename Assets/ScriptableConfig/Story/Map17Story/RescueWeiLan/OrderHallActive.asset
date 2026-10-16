@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: OrderHallActive
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 977a98e07b37fd54582cb7d719addf7d, type: 2}
+  - {fileID: 11400000, guid: 4a7a082b69ff34b40a195ac288a37fe0, type: 2}
+  - {fileID: 11400000, guid: 3b45b8a423774e445b1d1ccef156361b, type: 2}
+  - {fileID: 11400000, guid: 02e5e0c4d0f8b2b468a3985eaf6eb30c, type: 2}
+  - {fileID: 11400000, guid: ebcc5b6839067a849870cb2f4c26b5b8, type: 2}
+  - {fileID: 11400000, guid: b2a91b0cef8f8fe4395ed2c523ca50a5, type: 2}
+  - {fileID: 11400000, guid: a3b0f54a2841cc8418607e912d0db0a8, type: 2}
+  - {fileID: 11400000, guid: 58a8eecb16afaa04aa34c452422717ba, type: 2}
+  - {fileID: 11400000, guid: cb71091630b39d04c8625d286b8aad5a, type: 2}
+  - {fileID: 11400000, guid: 73f9a866307779345831be93702d688b, type: 2}
+  - {fileID: 11400000, guid: 77283b34a71e60548b43db5c899c26a0, type: 2}
+  - {fileID: 11400000, guid: 5ea697600790f3e408815f7704259b6c, type: 2}
+  NodeIdRecoder: 62

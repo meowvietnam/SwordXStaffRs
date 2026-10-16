@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17ab7390c0c264b77a52a0eb623246af, type: 3}
+  m_Name: String Format
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: e69141edf152a9a4e8ba00701010a35f, type: 2}
+  position: {x: 1240, y: 360}
+  ports:
+    keys:
+    - Params
+    - Result
+    - Params 0
+    values:
+    - _fieldName: Params
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Collections.Generic.List`1[[SerializableObj, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Result
+      _node: {fileID: 11400000}
+      _typeQualifiedName: NodeStringFormatArgs, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: OptionParams 0
+        node: {fileID: 11400000, guid: e13fc4477710c6e468943ac93c8f9cad, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Params 0
+      _node: {fileID: 11400000}
+      _typeQualifiedName: SerializableObj, Console, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Count
+        node: {fileID: 11400000, guid: 1c64d2316c67c454f8cfe0e85c89ba86, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 1
+  NodeId: 58
+  Params:
+  - mInt: 0
+    mLong: 0
+    mFloat: 0
+    mDouble: 0
+    mBool: 0
+    mString:
+    mEnum: 0
+    mEnumInfo:
+    mVector2: {x: 0, y: 0}
+    mVector3: {x: 0, y: 0, z: 0}
+    mValueType: 0
+  Result:
+    Params: []

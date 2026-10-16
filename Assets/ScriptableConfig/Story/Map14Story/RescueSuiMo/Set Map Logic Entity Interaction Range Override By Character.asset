@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b7f9f5e86d427c77731a828c28bf3ae, type: 3}
+  m_Name: Set Map Logic Entity Interaction Range Override By Character
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 1367bf42ccc780642939886dfd68e66c, type: 2}
+  position: {x: 2312, y: 520}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: False
+        node: {fileID: 11400000, guid: 88713c1f8ff89bd4080b3f5607554adc, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: bd86641c4e2f6d8469cfdf9f6dafe79f, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: afab4276ea797a94eb508ea9233e6257, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 22
+  Entry: {}
+  Exit: {}
+  LoEntityTag: 混沌群落_解救惠
+  MapClassId: 14
+  LoEntityId: 0
+  IsRevert: 0

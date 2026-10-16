@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53a99a415498f190baa7f97972606dfa, type: 3}
+  m_Name: Dialog
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 2d532adb480225445aceff34c9705a0f, type: 2}
+  position: {x: 2296, y: 312}
+  ports:
+    keys:
+    - DialogId
+    - DialogItems
+    - Immediately
+    - Entry
+    - Exit
+    values:
+    - _fieldName: DialogId
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: DialogItems
+      _node: {fileID: 11400000}
+      _typeQualifiedName: DialogItem[], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Immediately
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 9576ee0a16da64d41bbfaa0c9552c6eb, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: b28de3d9d06fdc04881fd04b9da5e089, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 7f945c11d93a40547bec3b06a50b9017, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 63
+  Entry: {}
+  Exit: {}
+  DialogId: 5
+  DialogItems: []
+  AutoCloseDialog: 1
+  AutoPlayConfig:
+    IsAutoPlay: 0
+    AutoPlayWaitTime: 0
+    AutoPlayDura: 0
+  IsHideOtherUI: 1
+  IsNeedMoveCamera: 1
+  DialogVariantType: 0
+  Immediately: 0

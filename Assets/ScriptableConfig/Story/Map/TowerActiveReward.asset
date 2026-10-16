@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: TowerActiveReward
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: ced71728356977345bdc72ee0b049567, type: 2}
+  - {fileID: 11400000, guid: 5aee6c2a3267cb4469be2d78b438f48b, type: 2}
+  - {fileID: 11400000, guid: d7b6b86b125be454d95b411c16d6ebdf, type: 2}
+  - {fileID: 11400000, guid: 51e3af6528606c64893bc8529f5e8310, type: 2}
+  - {fileID: 11400000, guid: d8e14d30f68b7cf4c978208fe5adec7e, type: 2}
+  - {fileID: 11400000, guid: 047f9c7b20b73264a8a266568c25acb3, type: 2}
+  - {fileID: 11400000, guid: 0ec10652889aa1b479c05e0c326898e4, type: 2}
+  - {fileID: 11400000, guid: 6a2d8a0e5056a444796d5d3ddea634e4, type: 2}
+  - {fileID: 11400000, guid: 8e671295a10a90d43a7ff5ab04e04957, type: 2}
+  - {fileID: 11400000, guid: fd9d8d6f10d2c6f4cb38a9ef0b3b4e7a, type: 2}
+  NodeIdRecoder: 44

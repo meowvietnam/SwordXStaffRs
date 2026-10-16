@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: ActivityMatch3Game
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 9b8ed123bfcc3fe46a4a7a08c5cbcb07, type: 2}
+  - {fileID: 11400000, guid: e83e854ffd6d4d74c973302210566949, type: 2}
+  - {fileID: 11400000, guid: 8a3b716b717663e408cc44c5c14bcaa0, type: 2}
+  Type: 0
+  Scope: 0

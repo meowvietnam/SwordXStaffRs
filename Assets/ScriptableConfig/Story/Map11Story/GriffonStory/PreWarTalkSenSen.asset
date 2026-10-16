@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: PreWarTalkSenSen
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 27fb308edc6ef944d8b179a4b2656c04, type: 2}
+  - {fileID: 11400000, guid: 481a8a34125d5984b9b658fd0f223ae6, type: 2}
+  - {fileID: 11400000, guid: 22fbfa800e5b2d64f82ade1021d46ba3, type: 2}
+  - {fileID: 11400000, guid: 224dae7925201bf409a301dcd125d4a8, type: 2}
+  - {fileID: 11400000, guid: 8001aaac6226fb647bffee57860b0f21, type: 2}
+  - {fileID: 11400000, guid: 1346b18fa9c6db64185e9ec2462c7bf4, type: 2}
+  - {fileID: 11400000, guid: 7886c2ae61dfbb54a8efb565ab64b550, type: 2}
+  - {fileID: 11400000, guid: e9f818da39195f746bc80fe497775821, type: 2}
+  - {fileID: 11400000, guid: 837514b30084ca44b8defb713802fcd8, type: 2}
+  NodeIdRecoder: 32

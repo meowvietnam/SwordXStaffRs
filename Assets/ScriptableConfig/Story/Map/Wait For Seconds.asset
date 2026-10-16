@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b23decada39d5e54afdcaabc5dab8d6a, type: 3}
+  m_Name: Wait For Seconds
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: fe6866c36eff3da44bc9efc11b561e73, type: 2}
+  position: {x: 696, y: 232}
+  ports:
+    keys:
+    - Seconds
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Seconds
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Outs 1
+        node: {fileID: 11400000, guid: 54b97501ad573514aa98d4bb6a4ce13d, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 00b32baa9b7bd57419e4d9f88b97427c, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 38
+  Entry: {}
+  Exit: {}
+  Seconds: 10
+  NeedMask: 1

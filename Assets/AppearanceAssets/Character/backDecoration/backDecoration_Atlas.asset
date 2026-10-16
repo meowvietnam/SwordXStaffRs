@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1497261852, guid: ebe353a9e51fc6708625f16edcb81e06, type: 3}
+  m_Name: backDecoration_Atlas
+  m_EditorClassIdentifier:
+  textureLoadingMode: 0
+  onDemandTextureLoader: {fileID: 0}
+  atlasFile: {fileID: 4900000, guid: 0832bfdecddc1004cb8100d7d370d647, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 7dcf3404f859270459449e7c83c21d97, type: 2}
+  - {fileID: 2100000, guid: 831befa987fa64043b3232cf9f9304dd, type: 2}
+  - {fileID: 2100000, guid: 17c3a93f975e0484283ce4cc6d3b6ec0, type: 2}
+  - {fileID: 2100000, guid: b5c94dd7151782148ad01158c601887e, type: 2}
+  - {fileID: 2100000, guid: c611db23e02c3ba4ca01f30da7f57fcc, type: 2}
+  - {fileID: 2100000, guid: 1b0b268e30594eb45a01b9262afc058e, type: 2}
+  - {fileID: 2100000, guid: 42ab8aa19dfab7e4bbcb7b7945afb739, type: 2}
+  - {fileID: 2100000, guid: b6f0d1523050ebd42b9c2951324a1974, type: 2}
+  - {fileID: 2100000, guid: a6dbcf06c336e1f45b6409029b32970d, type: 2}
+  - {fileID: 2100000, guid: 58e05eee85979084f8a1ffa7b09d341a, type: 2}
+  - {fileID: 2100000, guid: 8fe45a8a833edf147928c10e7d976277, type: 2}
+  - {fileID: 2100000, guid: ded0d40c525c11a49b2f08924973e1c6, type: 2}
+  - {fileID: 2100000, guid: fca8166e631322e4ebcdb2f271e3af6e, type: 2}
+  - {fileID: 2100000, guid: 916e841ca8f07374883a3783f28eda82, type: 2}

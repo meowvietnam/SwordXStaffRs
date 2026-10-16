@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ba8597abbc00715436d4e1f2b93a5b4, type: 3}
+  m_Name: Check Map Entity State
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: a68a6dffb1fa0a049a5ceec7f7c0df21, type: 2}
+  position: {x: -319.75165, y: 634.3076}
+  ports:
+    keys:
+    - Result
+    values:
+    - _fieldName: Result
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections:
+      - fieldName: Input
+        node: {fileID: 11400000, guid: 855902a1a7c0a1e4d8cfee841ace512f, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 30
+  LoEntityTag: 狮鹫_私区
+  LoEntityId: 4313
+  State: 1
+  Result: 0

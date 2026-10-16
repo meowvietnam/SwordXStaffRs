@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: WorldTreeGuideToNPC
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 93b41113822a60a47a5f7393c1d2c530, type: 2}
+  - {fileID: 11400000, guid: c73e89e099407e847b9ad3b6974ffa3c, type: 2}
+  - {fileID: 11400000, guid: cb49c2a0563b1ad4a9f49c7890135155, type: 2}
+  - {fileID: 11400000, guid: abd96fa0150ced24a9753797d326dd3c, type: 2}
+  - {fileID: 11400000, guid: b8e74077d7331974baaf3f2e0c3bcaca, type: 2}
+  - {fileID: 11400000, guid: 205d3a4b2b27d584ba31d149e564f6b7, type: 2}
+  - {fileID: 11400000, guid: f7315d06617ed7e429648d9439ccaf9d, type: 2}
+  - {fileID: 11400000, guid: 8e45a87d3b7c2f04fb20e4e464417427, type: 2}
+  - {fileID: 11400000, guid: 1dd0b28e1eeab994cb943a13f4423d8c, type: 2}
+  - {fileID: 11400000, guid: 1634a28bcdd3641438bbf1cdf9ece13f, type: 2}
+  - {fileID: 11400000, guid: 8f63f09bcfdb8e04c84ee566eccd640a, type: 2}
+  - {fileID: 11400000, guid: e97129aafdf8a4c4592d16ec182f70be, type: 2}
+  - {fileID: 11400000, guid: dd7802342d0510e4883fc8d737b7d59b, type: 2}
+  - {fileID: 11400000, guid: 189576facb61093458570e6af3911675, type: 2}
+  NodeIdRecoder: 23

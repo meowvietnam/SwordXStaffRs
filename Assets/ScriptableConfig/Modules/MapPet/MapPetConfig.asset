@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae60e5da8a1f70f0309d7e97f6dbd77a, type: 3}
+  m_Name: MapPetConfig
+  m_EditorClassIdentifier:
+  EvolutionEmotePetPlayable: {fileID: 1709254077376921, guid: 48a21bb9aed49ae4b8389a72d38126bf, type: 2}
+  EvolutionEmoteImmediatlyEndPlayable: {fileID: 1709254077376921, guid: c6b8a9b1583817343ae90d91a7a50d7c, type: 2}
+  EvolutionEmotePlayerPlayable: {fileID: 1709254077376921, guid: ed8d5c09f8434fd499f4dc92e6a6a93c, type: 2}
+  TransportPlayable: {fileID: 1709254077376921, guid: ab648bbebbf56a044863e5ef0a6fe7c0, type: 2}
+  EvolutionEmoteFadeIn: 0.43
+  EvolutionEmoteDuration: 99

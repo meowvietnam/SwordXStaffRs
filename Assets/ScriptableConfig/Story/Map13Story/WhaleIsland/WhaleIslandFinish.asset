@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: WhaleIslandFinish
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 87f5f3c6e4a87b5459881a1241155d90, type: 2}
+  - {fileID: 11400000, guid: 339c95ca9ac08f245a8d283f425fcccc, type: 2}
+  - {fileID: 11400000, guid: 61f4610aa52dbde449aa9cea32d19f0c, type: 2}
+  - {fileID: 11400000, guid: 303ce5163b3ac49499a5bc0d9fef25e7, type: 2}
+  - {fileID: 11400000, guid: 169bfbc6003de5b4095f23eb5a316274, type: 2}
+  - {fileID: 11400000, guid: 8a666d52f9cc90242a249ef9b1736730, type: 2}
+  - {fileID: 11400000, guid: 7554823b1b143df4aa9a75144a1bd761, type: 2}
+  - {fileID: 11400000, guid: e033359703ed74d4abd38d537ab13246, type: 2}
+  - {fileID: 11400000, guid: a21e28043009b4d41aebc47e0f404f65, type: 2}
+  - {fileID: 11400000, guid: 6a5b6988dd3204c41aa2d13f4ffc20ed, type: 2}
+  - {fileID: 11400000, guid: 6e55b7b70b0bb4443a4a955e20be4b9a, type: 2}
+  - {fileID: 11400000, guid: fc390cc6f198e9240a4e346a268adcb0, type: 2}
+  - {fileID: 11400000, guid: 42aad2d0fac37d24aad29e6ce985586d, type: 2}
+  - {fileID: 11400000, guid: 7d897d5db8f65454c967cef17189ab5d, type: 2}
+  - {fileID: 11400000, guid: 876903c7d2a80d74aaa4d3f8a6b48f47, type: 2}
+  - {fileID: 11400000, guid: 31ab27c0db1c26943bb196b2edea2ca3, type: 2}
+  - {fileID: 11400000, guid: 4bd6cb2ad63567944b0236618c963133, type: 2}
+  - {fileID: 11400000, guid: 9686a1d3b32bdb447bb3e90706d4284d, type: 2}
+  - {fileID: 11400000, guid: e84d50b610aba104c96d6dd761ddf130, type: 2}
+  - {fileID: 11400000, guid: 9c79c68d4ef3f8743a05907ed90623c3, type: 2}
+  - {fileID: 11400000, guid: d39626d2cd885cf459c97882947a40ec, type: 2}
+  - {fileID: 11400000, guid: 27346d5c71f0d364a9b2f972eac989cb, type: 2}
+  NodeIdRecoder: 61

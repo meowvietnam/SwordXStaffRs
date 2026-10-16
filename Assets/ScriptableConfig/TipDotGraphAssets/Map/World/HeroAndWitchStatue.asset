@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: HeroAndWitchStatue
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: c9142860ddc02714182d36eccd802119, type: 2}
+  - {fileID: 11400000, guid: e7ec357bb436dc14aabc3980ea44fa8c, type: 2}
+  - {fileID: 11400000, guid: 27718a5f0a7511942ad755b278e93b24, type: 2}
+  - {fileID: 11400000, guid: ba2b207de71b5d74d8f02d1ff11e4102, type: 2}
+  - {fileID: 11400000, guid: 4f268633fd9407c4e8524ad86390257b, type: 2}
+  - {fileID: 11400000, guid: 88c99f924567270458110a1b8dba4e87, type: 2}
+  Type: 1
+  Scope: 2

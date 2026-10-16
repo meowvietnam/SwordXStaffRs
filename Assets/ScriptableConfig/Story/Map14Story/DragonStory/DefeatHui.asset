@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: DefeatHui
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 6e970850c082f6e418e1f312e7f3f982, type: 2}
+  - {fileID: 11400000, guid: 21fc8c6fe2d2277489d8b01b31f618a2, type: 2}
+  - {fileID: 11400000, guid: 5875a6c75482b44459e57c0a2243a5d7, type: 2}
+  - {fileID: 11400000, guid: 173c03f8e58eb114991d71ca734039c9, type: 2}
+  - {fileID: 11400000, guid: 9439bcfe28dfda74892b193d4b4fd970, type: 2}
+  - {fileID: 11400000, guid: 0b6e140545ae58146b410387e949ef15, type: 2}
+  - {fileID: 11400000, guid: 9b5eeff65d6727443ad5d9f04ce24783, type: 2}
+  - {fileID: 11400000, guid: f75d32ffc578d884f83978b397125812, type: 2}
+  - {fileID: 11400000, guid: 3d9ae6ab522ef6943b3387e0a6d0d3f1, type: 2}
+  - {fileID: 11400000, guid: 5231b4d67273e904c92f3124e7c80309, type: 2}
+  - {fileID: 11400000, guid: 6755e6f7ec0d4944989273a9859b07fe, type: 2}
+  - {fileID: 11400000, guid: 9c5b0255037d0024385f754279d8d3fe, type: 2}
+  - {fileID: 11400000, guid: 0260390d1d1354a49afc45bf3ab81a68, type: 2}
+  - {fileID: 11400000, guid: cc080e5b3428a3640ae7f170481a7c3a, type: 2}
+  - {fileID: 11400000, guid: 949ec24a091b5304ca2f931de286e369, type: 2}
+  - {fileID: 11400000, guid: 092b3ef128d111644bbf9d06bd8d2544, type: 2}
+  - {fileID: 11400000, guid: afd307af19e0f75428c00a1421541d29, type: 2}
+  - {fileID: 11400000, guid: 4210afd8503ab624bbd50f332ce07e6c, type: 2}
+  - {fileID: 11400000, guid: 6054800601b1c9b4e970585ec703315e, type: 2}
+  NodeIdRecoder: 33

@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e98b48cc7896c94caa850e2397ac2f81, type: 3}
+  m_Name: Finish Story
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 10776b3d95c031140a6f4442754e1c28, type: 2}
+  position: {x: 1976, y: -120}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName:
+        node: {fileID: 0}
+        reroutePoints: []
+      - fieldName:
+        node: {fileID: 0}
+        reroutePoints: []
+      - fieldName:
+        node: {fileID: 0}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: aa2dae70f9461044aa5bf38821dc8b76, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: c6a1dcc37fe126d4992ce965ea7096e0, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 5caa114a495c2de439602d92236ee11d, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 185f4bcbe7ee9a340a4c1e4d46bbf584, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 5c30de1cb356fb14aa7c28d9f6fc2961, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 65e0abfe06519ca449c71f848aea508c, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: e6b6033dcce7c45488241da0cc017657, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 784362849059d824d853c4c2cf84ad05, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: f5d961840a9bfff4c815d489f0995980, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: e503ea482d29f6a4286f18999806ac96, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 9a2816e98d2aaaa48bdfebefff488dcb, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 3
+  Entry: {}
+  Exit: {}

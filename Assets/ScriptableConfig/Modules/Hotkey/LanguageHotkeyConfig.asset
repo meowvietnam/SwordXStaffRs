@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9eb908b315c6c4ba2b538aed1217a255, type: 3}
+  m_Name: LanguageHotkeyConfig
+  m_EditorClassIdentifier:
+  LanguageHotKeyMappingDict:
+    mSerializeBuffer:
+    - Key: 0
+      Value: 49
+    - Key: 1
+      Value: 50
+    - Key: 2
+      Value: 51
+    - Key: 3
+      Value: 52
+    - Key: 4
+      Value: 53
+    - Key: 5
+      Value: 54
+    - Key: 6
+      Value: 55
+    - Key: 7
+      Value: 56
+    - Key: 8
+      Value: 57
+    - Key: 9
+      Value: 48
+  ShowKeyHotKey: 282

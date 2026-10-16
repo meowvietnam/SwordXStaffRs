@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 51370403, guid: fdf006957f0f071b960b15b4c9e68d1a, type: 3}
+  m_Name: LogoLanguageConfig
+  m_EditorClassIdentifier:
+  mDefaultRegion: 0
+  mDefaultLanguage: 0
+  mImageDict:
+    Pairs:
+    - Key: 0
+      Value:
+        Pairs:
+        - Key: 0
+          Value: {fileID: 21300000, guid: 90e37c38b7e731a40bb9b17fe246a87e, type: 2}
+    - Key: 6
+      Value:
+        Pairs:
+        - Key: 0
+          Value: {fileID: 21300000, guid: fa2cb1c90c048424ab102a0418efa726, type: 2}
+        - Key: 1
+          Value: {fileID: 21300000, guid: 02c4d05c916421b4880c2651a6eea2ed, type: 2}
+    - Key: 4
+      Value:
+        Pairs:
+        - Key: 3
+          Value: {fileID: 21300000, guid: ad3d7a6dc4c5e5a468fca11bf7ea33b1, type: 2}
+    - Key: 7
+      Value:
+        Pairs:
+        - Key: 0
+          Value: {fileID: 21300000, guid: 90e37c38b7e731a40bb9b17fe246a87e, type: 2}
+        - Key: 2
+          Value: {fileID: 21300000, guid: 9b7849401ea49304588f290dc13be788, type: 2}
+        - Key: 5
+          Value: {fileID: 21300000, guid: 9b7849401ea49304588f290dc13be788, type: 2}
+        - Key: 6
+          Value: {fileID: 21300000, guid: 9b7849401ea49304588f290dc13be788, type: 2}
+        - Key: 7
+          Value: {fileID: 21300000, guid: 9b7849401ea49304588f290dc13be788, type: 2}
+        - Key: 8
+          Value: {fileID: 21300000, guid: 9b7849401ea49304588f290dc13be788, type: 2}
+        - Key: 9
+          Value: {fileID: 21300000, guid: 9b7849401ea49304588f290dc13be788, type: 2}

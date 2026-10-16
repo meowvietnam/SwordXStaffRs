@@ -1,0 +1,251 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  m_Layer: 0
+  m_Name: 19791
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a09bba1a531cae571bfe36ac392c6a3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  myContainer: {fileID: 0}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c248b1400dede1609276ace91770610, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    BodyRangeInfos:
+    - Pos:
+        X: 0
+        Y: 0
+      GroundType: 0
+      IgnoreClick: 0
+      OverrideGroundType: 0
+    BodyCrossBlockedInfos: []
+    UnlockWholeRequestCount: 1
+    RealCenter: {x: 0, y: 0}
+    IsRigidBody: 1
+  UpdatePosImmediately: 0
+  mSetZ: 0
+  mOffsetZ: 0
+  mFlipTransform: {fileID: 0}
+  ClientOverrideEntityDimensionBounds: []
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18bcaddf6b6acac9d6383eac6c4f7e92, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  mSetZ: 0
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69ca76aab379804ad1875799e00fc59f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    DamageId: 10034
+    DamageType: 1
+    DamageBasicProp: 1
+    DamageProp: 200
+    FixedDamageProp: 190
+    DamageParam: 0
+    DamageActionType: 4
+    DelayDistFactor: 0
+    Offset: {x: 0, y: 0, z: 0}
+    TargetOffset: {x: 0, y: 0, z: 0}
+    IsUseCenterRotation: 0
+    RotateCenterOffset: {x: 0, y: 0, z: 0}
+    UseDamageFactor: 0
+    DamageIgnoreShield: 0
+    IsTrueDamage: 0
+    AirCombo:
+      AirComboStatusId: 0
+      BasePercent: 0
+      AffectedByProp: 0
+    DestroyDelay: 0.8
+    IsBreakResilience: 0
+    Scope:
+    - Pos:
+        X: 0
+        Y: 0
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: -1
+        Y: 0
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: 0
+        Y: -1
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: 0
+        Y: 1
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: 1
+        Y: 0
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: -2
+        Y: 0
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: -1
+        Y: -1
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: -1
+        Y: 1
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: 0
+        Y: -2
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: 0
+        Y: 2
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: 1
+        Y: -1
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: 1
+        Y: 1
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+    - Pos:
+        X: 2
+        Y: 0
+      Delay: 0
+      DamageOffset: {x: 0, y: 0, z: 0}
+      DamageRotation: {x: 0, y: 0, z: 0, w: 1}
+      DamageRotZOffset: 0
+      FlipBySourceX: 1
+      FlipByTargetY: 1
+  myPlayable: {fileID: 0}
+  myScopePlayable: {fileID: 0}
+  ScopePlayableFollowDelay: 1
+  ScopeZFollowHitZ: 0
+  SourceToMePlayable: {fileID: 0}
+  IsApplyOffsetToPlayable: 0
+  DelayOverrideInfoIndex: 0

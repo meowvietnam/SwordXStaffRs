@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: WaterShrineForbid
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: a8972a20bfba913448a7658cf35f8b38, type: 2}
+  - {fileID: 11400000, guid: 0753acbd51b065f4ead657367c1e4488, type: 2}
+  - {fileID: 11400000, guid: be04c6c22b4936f46880e9c7e89fb116, type: 2}
+  - {fileID: 11400000, guid: f725cb6500136604f9ef4e290691e52c, type: 2}
+  - {fileID: 11400000, guid: 8a7506f1592e539459ade15d5dff5757, type: 2}
+  NodeIdRecoder: 5

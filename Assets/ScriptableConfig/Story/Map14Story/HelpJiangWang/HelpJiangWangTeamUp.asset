@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: HelpJiangWangTeamUp
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 6258f0ccd87584a478194c8dcef48933, type: 2}
+  - {fileID: 11400000, guid: 642f7c537663f9e4bb33fba8a26e9e12, type: 2}
+  - {fileID: 11400000, guid: 9c7dc46cd1594c54895650bea23c3431, type: 2}
+  - {fileID: 11400000, guid: c33676e395e242c4baa4ec90858f8113, type: 2}
+  - {fileID: 11400000, guid: 43d3f3b45e1ac8f4a903a5c6e068d255, type: 2}
+  NodeIdRecoder: 75

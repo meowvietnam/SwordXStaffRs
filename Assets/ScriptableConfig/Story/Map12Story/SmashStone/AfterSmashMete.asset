@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: AfterSmashMete
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: a839106b656e8094baba7a570b1b2087, type: 2}
+  - {fileID: 11400000, guid: 2769c02f09beddc47b5c09ed85a55f04, type: 2}
+  - {fileID: 11400000, guid: 40b0ffdd322e7824bbdfc70de103fad1, type: 2}
+  - {fileID: 11400000, guid: 5daf49d532a1b1043a36b53654de75d2, type: 2}
+  - {fileID: 11400000, guid: 4471f849d8a4b184f9e69747bdcfe388, type: 2}
+  - {fileID: 11400000, guid: f05552b009313dd419b09fb5449bd243, type: 2}
+  - {fileID: 11400000, guid: a2fa196a520bd4c43b47c2cc7432eaec, type: 2}
+  - {fileID: 11400000, guid: 391e8ce4e3bb8b747ac60936b407a626, type: 2}
+  - {fileID: 11400000, guid: ad7c43ac03be4dd4d859a0d4d097211a, type: 2}
+  - {fileID: 11400000, guid: ccfd618e39b6c8c458c47d5b7a34d63e, type: 2}
+  NodeIdRecoder: 58

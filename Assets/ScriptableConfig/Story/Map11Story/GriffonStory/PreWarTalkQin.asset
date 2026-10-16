@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: PreWarTalkQin
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 3861d906cc071b0409fd95ec53425c67, type: 2}
+  - {fileID: 11400000, guid: 124da0a344835b64ca447bec85f1116b, type: 2}
+  - {fileID: 11400000, guid: df458bfc7d96f4e4b831896aeeda0ca7, type: 2}
+  - {fileID: 11400000, guid: dba5041e541e6d3409d1c6b06c44f0f4, type: 2}
+  - {fileID: 11400000, guid: 6e229ff585bae6d47b8bd07d5887be40, type: 2}
+  - {fileID: 11400000, guid: e7e8b7422484686418aa683c1c1f9f14, type: 2}
+  - {fileID: 11400000, guid: 1e049a49652e32d4eaf88498dac99d09, type: 2}
+  - {fileID: 11400000, guid: acf09e3413a29bb4e96bff569da6b481, type: 2}
+  - {fileID: 11400000, guid: d1f5c58df4d70454fbc59d3e5ae8f93c, type: 2}
+  NodeIdRecoder: 32

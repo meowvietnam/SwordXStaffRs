@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: AfterArmageddon-Freya
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 853c709dc7b24b44bb5b127a309fead5, type: 2}
+  - {fileID: 11400000, guid: 0c665d672c4362646b93e935ddba1a45, type: 2}
+  - {fileID: 11400000, guid: 58333d3616ef6e8469a0704aec80defa, type: 2}
+  - {fileID: 11400000, guid: b70d647ec992522449855dcce16945be, type: 2}
+  - {fileID: 11400000, guid: 112e6e1c02e6823419657137eec8a9db, type: 2}
+  - {fileID: 11400000, guid: 75f72a2b2f9033040b8d2dafb2c4d6a7, type: 2}
+  - {fileID: 11400000, guid: 44925ff8a84df1b409925ff3cd649453, type: 2}
+  - {fileID: 11400000, guid: a4ee73235fcf03e429d6e05db7bddd73, type: 2}
+  - {fileID: 11400000, guid: f0bd60895a66dd74bafb6fa40881e459, type: 2}
+  - {fileID: 11400000, guid: a9ea9d59f0976a444a8949dd8104f594, type: 2}
+  - {fileID: 11400000, guid: c8394ada2308b1d40aca39292677e0e7, type: 2}
+  - {fileID: 11400000, guid: 705f248b5f11c5f41a9bf94168c79a9b, type: 2}
+  - {fileID: 11400000, guid: 596c8163b85298541b611f11ec73e6c0, type: 2}
+  - {fileID: 11400000, guid: 70112f1627b545d44a5a65b484d15330, type: 2}
+  - {fileID: 11400000, guid: ab9557366b918a24e9543610f6f90230, type: 2}
+  - {fileID: 11400000, guid: 58f85c20cf90fd44fa899cb00064134d, type: 2}
+  NodeIdRecoder: 25

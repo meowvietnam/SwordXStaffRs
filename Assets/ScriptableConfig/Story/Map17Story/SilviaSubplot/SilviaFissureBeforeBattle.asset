@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: SilviaFissureBeforeBattle
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 25dc7a8d27e014040987f1c5f6b856de, type: 2}
+  - {fileID: 11400000, guid: 7d0ec5ddd0c949c42889edb76060cf00, type: 2}
+  - {fileID: 11400000, guid: 8c67ffba1c4a96e4d85926b574852340, type: 2}
+  - {fileID: 11400000, guid: 2ffde402be4947c4591af0e22a439141, type: 2}
+  - {fileID: 11400000, guid: 8c8fe47dd1a62234d9fb3c82448632d7, type: 2}
+  - {fileID: 11400000, guid: 6565bac0e80cd7944956cda74e0cc1c9, type: 2}
+  - {fileID: 11400000, guid: e5e0ec631d9737e458353354db95a76b, type: 2}
+  - {fileID: 11400000, guid: e2c8a36437d08ea41bdf985377bab311, type: 2}
+  - {fileID: 11400000, guid: 18ba845830870344cb9cfc7163c3446f, type: 2}
+  - {fileID: 11400000, guid: df69c3e8a15f4e343bf7d218389442d0, type: 2}
+  - {fileID: 11400000, guid: 70ce3e68b59d38f479145d18119aff4e, type: 2}
+  - {fileID: 11400000, guid: b72caf23d35dab143b8d5fa41f81596e, type: 2}
+  - {fileID: 11400000, guid: 35b8cd28093b4be4e959b1a002f1d132, type: 2}
+  - {fileID: 11400000, guid: 5ec294a109ebec347ac57714d9401b25, type: 2}
+  - {fileID: 11400000, guid: 823d0fd28143f9e40ae04c4c6dd625ae, type: 2}
+  - {fileID: 11400000, guid: dd55a6fb78375b9429bf9ac10021c3ed, type: 2}
+  - {fileID: 11400000, guid: 39bf4b29c52794843ab08cdd921b54dc, type: 2}
+  - {fileID: 11400000, guid: e8a6f9ced4756504585362df5d363ea8, type: 2}
+  - {fileID: 11400000, guid: 81c7bdcf8b496e4408d8ed858b26e10d, type: 2}
+  NodeIdRecoder: 60

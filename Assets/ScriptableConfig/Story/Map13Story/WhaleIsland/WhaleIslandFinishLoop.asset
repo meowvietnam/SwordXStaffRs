@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: WhaleIslandFinishLoop
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 0809fba295c703341b077d43046c6bd0, type: 2}
+  - {fileID: 11400000, guid: 4f7eeed6eeadf8f4db87060e3375e2ee, type: 2}
+  - {fileID: 11400000, guid: 5574f2ff20c69a2429c40e1dd1dbc418, type: 2}
+  - {fileID: 11400000, guid: 44c683b5637a0de44971240cc3e32d98, type: 2}
+  - {fileID: 11400000, guid: d880385b6aee8cf409ccb3cde28f9204, type: 2}
+  NodeIdRecoder: 60

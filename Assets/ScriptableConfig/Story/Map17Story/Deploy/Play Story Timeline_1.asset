@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ace3f46d2ff2d4f7b1e03ad9666f6f85, type: 3}
+  m_Name: Play Story Timeline
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: ee52dbb06dfd67440add58e269b84a4a, type: 2}
+  position: {x: 312, y: 376}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    - PlayableDirectorOutput
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: d62c3d07fb4bdc0469fff057c6feccc4, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 929b1d678a0ab464997fad2eda9b9098, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: PlayableDirectorOutput
+      _node: {fileID: 11400000}
+      _typeQualifiedName: UnityEngine.Playables.PlayableDirector, UnityEngine.DirectorModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: PlayableDirectorInput
+        node: {fileID: 11400000, guid: 929b1d678a0ab464997fad2eda9b9098, type: 2}
+        reroutePoints: []
+      - fieldName: PlayableDirectorInput
+        node: {fileID: 11400000, guid: 97eec9ca29663f740b609c7f378102bb, type: 2}
+        reroutePoints: []
+      - fieldName: PlayableDirectorInput
+        node: {fileID: 11400000, guid: 8fe19e395a7a87c459937c6346b23bfb, type: 2}
+        reroutePoints: []
+      - fieldName: PlayableDirectorInput
+        node: {fileID: 11400000, guid: 3ef43d24ed6fdf84db221f1615767e4b, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 55
+  Entry: {}
+  Exit: {}
+  StoryPrefabGuid:
+    mAssetGuid: 061996a2d94341d4794470517d8006e5
+  NeedMask: 1
+  PlayableScene: 3
+  TimeOutSafeEnd: 0
+  PlayableDirectorOutput: {fileID: 0}

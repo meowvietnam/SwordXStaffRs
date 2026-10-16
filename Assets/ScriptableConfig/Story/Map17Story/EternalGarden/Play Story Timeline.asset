@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ace3f46d2ff2d4f7b1e03ad9666f6f85, type: 3}
+  m_Name: Play Story Timeline
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 6c728a48ca45fe24e97d68645a8bdb1e, type: 2}
+  position: {x: -72, y: 776}
+  ports:
+    keys:
+    - PlayableDirectorOutput
+    - Entry
+    - Exit
+    - '[Timeline]13 Cinemachine Track'
+    values:
+    - _fieldName: PlayableDirectorOutput
+      _node: {fileID: 11400000}
+      _typeQualifiedName: UnityEngine.Playables.PlayableDirector, UnityEngine.DirectorModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: PlayableDirectorInput
+        node: {fileID: 11400000, guid: bb0d2af7e9349e746ab5b522813b0ddf, type: 2}
+        reroutePoints: []
+      - fieldName: PlayableDirectorInput
+        node: {fileID: 11400000, guid: 9334a909ed07e4344843812dc728440c, type: 2}
+        reroutePoints: []
+      - fieldName: PlayableDirectorInput
+        node: {fileID: 11400000, guid: 2543f6499cea7f54bab70ad10a230eee, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 8d704224b45189643b3a032fc25b4845, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: bb0d2af7e9349e746ab5b522813b0ddf, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: '[Timeline]13 Cinemachine Track'
+      _node: {fileID: 11400000}
+      _typeQualifiedName: Cinemachine.CinemachineBrain, Cinemachine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 1
+      _typeConstraint: 1
+      _dynamic: 1
+  NodeId: 54
+  Entry: {}
+  Exit: {}
+  StoryPrefabGuid:
+    mAssetGuid: cd4c957a864e5f84daec91057915ed98
+  NeedMask: 1
+  PlayableScene: 3
+  TimeOutSafeEnd: 0
+  PlayableDirectorOutput: {fileID: 0}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74eb7b00d6500883f79c4aaab91b19cd, type: 3}
+  m_Name: EnterHome
+  m_EditorClassIdentifier:
+  mConditions:
+  - {fileID: 11400000, guid: 8112914e2d238934ba2fe1e5cdf518fe, type: 2}
+  mCanAborting: 0
+  Behaviours:
+  - {fileID: 11400000, guid: 35f491af488e7774db4097d2bbf80a6b, type: 2}
+  - {fileID: 11400000, guid: ebd0256585cc5484c98fb11331f029c0, type: 2}
+  - {fileID: 11400000, guid: 471ff126093d8a945a6367046f2fa18a, type: 2}
+  - {fileID: 11400000, guid: 94ac39ac7c2cd8841b2f0879fcaedfa2, type: 2}
+  - {fileID: 11400000, guid: 246bdbd336dec1140ab3b24f1c183f32, type: 2}
+  - {fileID: 11400000, guid: 9fa8d84f4d37a6a49a190d85df5cce4a, type: 2}
+  - {fileID: 11400000, guid: cc6a4cda0388c2f43b1a34df8f3d40c9, type: 2}

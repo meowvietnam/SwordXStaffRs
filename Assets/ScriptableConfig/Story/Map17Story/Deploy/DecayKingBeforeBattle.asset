@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: DecayKingBeforeBattle
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 4fa36d47665ef5f439283966821ab53a, type: 2}
+  - {fileID: 11400000, guid: 22723fd9e790bdf4fb3e4e652cc04802, type: 2}
+  - {fileID: 11400000, guid: 4a1ef90bc80650247ac9805c47ec46f7, type: 2}
+  - {fileID: 11400000, guid: 6e325702f3da3604cbf4e93c275e9902, type: 2}
+  - {fileID: 11400000, guid: 2fbdc51c8b371fd4598aa33833c76a53, type: 2}
+  - {fileID: 11400000, guid: c6248c90fb7b54341b127195275f365d, type: 2}
+  - {fileID: 11400000, guid: 6d4facf57ae00094c935e58c4cd75ac7, type: 2}
+  - {fileID: 11400000, guid: e247f9c5f197fb744bcbf97f8545ef3d, type: 2}
+  - {fileID: 11400000, guid: 1e5683cd05e784040be9fdbdee22cbf4, type: 2}
+  - {fileID: 11400000, guid: 03ad8e5feb852294c8f5c78ec2401939, type: 2}
+  NodeIdRecoder: 47

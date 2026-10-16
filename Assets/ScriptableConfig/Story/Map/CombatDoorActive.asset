@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: CombatDoorActive
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: e837e1235d3c70643ad1c4398161d391, type: 2}
+  - {fileID: 11400000, guid: dd9a46bccda17714aa328ffd3972193d, type: 2}
+  - {fileID: 11400000, guid: 0d0c978fad1d60c4f85e11d9992c3799, type: 2}
+  - {fileID: 11400000, guid: 6016b2b0c09542244b6c29dec81ad38c, type: 2}
+  - {fileID: 11400000, guid: cb5bfed7a6ee4cb46ba37e9e751cf01b, type: 2}
+  - {fileID: 11400000, guid: 841598e2248603f4d83d7fde337b1e70, type: 2}
+  - {fileID: 11400000, guid: bdca7ed9f5979e24c847f3867103c5ee, type: 2}
+  - {fileID: 11400000, guid: 691d8a29e69d4254c84a68680f65acdb, type: 2}
+  - {fileID: 11400000, guid: af28dbbcd65df0644a838f8360a2b5e4, type: 2}
+  - {fileID: 11400000, guid: e96e99c11bffb554ab96bd069ba12006, type: 2}
+  - {fileID: 11400000, guid: 76c520be69210fc4783b67a7878bcedb, type: 2}
+  - {fileID: 11400000, guid: 1e5906dd22e5bdc40a75cab23fdff61b, type: 2}
+  - {fileID: 11400000, guid: ea2e754749a7ebe4ebbb87a7258b416f, type: 2}
+  NodeIdRecoder: 24

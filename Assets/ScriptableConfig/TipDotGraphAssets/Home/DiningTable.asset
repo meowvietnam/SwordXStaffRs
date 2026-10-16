@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: DiningTable
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: a56a3e25fc6be574c9cf65c0136a7a60, type: 2}
+  - {fileID: 11400000, guid: b9d6a9ec04d198940b7249d922f8e7b9, type: 2}
+  - {fileID: 11400000, guid: 05aa9a6c0cea96148aa048f2e88b41b2, type: 2}
+  - {fileID: 11400000, guid: 41002b1f87bafea43a1960e23e9b63e2, type: 2}
+  - {fileID: 11400000, guid: 381d5e0d045419f48b092108927e6e4a, type: 2}
+  - {fileID: 11400000, guid: c0497c5858d28b142b7afd414fb5adca, type: 2}
+  - {fileID: 11400000, guid: 8830bf593cc18ca4b880a018d20c2d02, type: 2}
+  - {fileID: 11400000, guid: 1b9e0198ceafc254a88ae335a06e017c, type: 2}
+  - {fileID: 11400000, guid: 5bd9f06cfebe1144ba807cab17fb1c1a, type: 2}
+  - {fileID: 11400000, guid: 71d631b5df2ffa948a4ec9f079f3118f, type: 2}
+  - {fileID: 11400000, guid: b004eb706efbfd94f83ebcc6c3934870, type: 2}
+  - {fileID: 11400000, guid: 123c3034a76acc646bfed757b092040e, type: 2}
+  - {fileID: 11400000, guid: 6c1c9ce8019b64247b36bd20dcbb685f, type: 2}
+  - {fileID: 11400000, guid: 502132c376a483e4e97e674f79ae8498, type: 2}
+  - {fileID: 11400000, guid: 266da3eaa42194e4c86a3560b0fc7b6a, type: 2}
+  - {fileID: 11400000, guid: efdeac63dee0d714a9762b5251fb0381, type: 2}
+  - {fileID: 11400000, guid: 9648569be159af648aff096ce9eb6ac8, type: 2}
+  - {fileID: 11400000, guid: cb58aad620ef2b649ad49880a733b79c, type: 2}
+  Type: 0
+  Scope: 0

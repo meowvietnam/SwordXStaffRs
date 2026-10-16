@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: IronMountBattle
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 0b91e49c00a2b6a44a5a77f2ec90d838, type: 2}
+  - {fileID: 11400000, guid: 820b7f94c7b7d334e966b56e2a1e94cd, type: 2}
+  - {fileID: 11400000, guid: 17d871ad41709f74fa0431cef5c9a897, type: 2}
+  - {fileID: 11400000, guid: c7cc64fe7b639304a90063cfc91f2679, type: 2}
+  - {fileID: 11400000, guid: dcdd41a5a11331e41b1337d7cd0f0097, type: 2}
+  - {fileID: 11400000, guid: 0eed131d3f07d7446b603a13c0b3530a, type: 2}
+  - {fileID: 11400000, guid: 42a237028eaa3594b9898ffc00488ac2, type: 2}
+  - {fileID: 11400000, guid: 03331cdd32e7c964c91e4cf69bcdb1c6, type: 2}
+  - {fileID: 11400000, guid: a8acb675a93d5834481408816e899358, type: 2}
+  - {fileID: 11400000, guid: 53ffb37cf089eb849bc2d5906fe28509, type: 2}
+  - {fileID: 11400000, guid: 2f6ef5f6ba4d9bf42839aa414b575ee4, type: 2}
+  NodeIdRecoder: 72

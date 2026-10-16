@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  m_Layer: 0
+  m_Name: 11672
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a09bba1a531cae571bfe36ac392c6a3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  myContainer: {fileID: 0}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18bcaddf6b6acac9d6383eac6c4f7e92, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  mSetZ: 0
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bd1378c1b1b92efdd7e2e9a9c4bb225, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    Duration: 0.5
+    DieId: 24000
+    ReplaySkillOnTaragetDie: 0
+    StatusList:
+    - LessThanHpPer: -1
+      TargetType: 2
+      StatusId: 24232
+      BasePercent: 0.5
+      AffectedByProp: 1
+      SkillCostHp: 0
+      DamageCostHpPer: -1
+      OverrideRateByCharacterTypes: []
+    MoveCfg:
+      MoveBehaviourId: 0
+      Delay: 0
+      Offset:
+        X: 0
+        Y: 0
+      TowardsTargetPos: 0
+      SkillMoveDirection: 1
+      Distance: -1
+      BasePercent: 1
+      AffectedByProp: 0
+      AiMustMoveTo: 0
+      AIIgnore: 0
+      CanExpandOffset: 0
+      CancelDiagonally: 0
+    DisperseStatus:
+      BasePercent: 0
+      AffectedByProp: 0
+      TargetTypes:
+      Count: 0
+      IsRandom: 0
+    SwitchForm: 0
+    ChildSkillCfg:
+      Rate: 1
+      LessThanHpPer: -1
+      SkillId: 0
+    TriggerExistStateCfg:
+      StatusIds:
+      TriggerCount: 0
+    StatusListRandomOne: 0
+  myCommonPlayable: {fileID: 1709254077376921, guid: 1c6f05d8bc36be84f816f694e485de21, type: 2}
+  myDamagePlayable: {fileID: 1709254077376921, guid: f8d1fb4f4c23ba64b99f3e211b5d917f, type: 2}
+  myBlockPlayable: {fileID: 1709254077376921, guid: 1aca25f9bae80664cb3a45ceb3e8b0c3, type: 2}
+  myCritPlayable: {fileID: 1709254077376921, guid: 05141233d6c0f6d4e92eac9c3ce3e51e, type: 2}
+  myShowZeroDamage: 1
+  myHideDamage: 0

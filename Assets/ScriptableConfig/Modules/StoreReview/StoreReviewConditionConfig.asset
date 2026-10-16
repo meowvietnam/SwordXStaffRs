@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94f2b073fac911883dd71b3f25ccff5d, type: 3}
+  m_Name: StoreReviewConditionConfig
+  m_EditorClassIdentifier:
+  DefaultConfig:
+    GachaConfigDict:
+      mSerializeBuffer:
+      - Key: 75
+        Value:
+          SourceOperate: 75
+          Quality: 4
+          Count: 2
+    TreasureGachaConfig:
+      GachaType: 5
+      Quality: 4
+      Count: 1
+    WorldSpinnerConfig:
+      SourceOperate: 102
+      ItemDict:
+        mSerializeBuffer:
+        - Key: 110
+          Value: 10
+    FallbackConfig:
+      Level: 14
+      SourceOperates: 4b00000057000000
+      Quality: 4
+      Count: 1
+  RegionConfigDict:
+    mSerializeBuffer:
+    - Key: 0
+      Value:
+        GachaConfigDict:
+          mSerializeBuffer:
+          - Key: 75
+            Value:
+              SourceOperate: 75
+              Quality: 4
+              Count: 2
+        TreasureGachaConfig:
+          GachaType: 5
+          Quality: 4
+          Count: 1
+        WorldSpinnerConfig:
+          SourceOperate: 102
+          ItemDict:
+            mSerializeBuffer:
+            - Key: 110
+              Value: 10
+        FallbackConfig:
+          Level: 21
+          SourceOperates: 4b00000057000000
+          Quality: 4
+          Count: 1

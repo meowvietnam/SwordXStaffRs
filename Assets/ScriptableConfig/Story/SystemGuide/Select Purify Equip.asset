@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d704d59fc14fbe81b3ce0ee17e4559c3, type: 3}
+  m_Name: Select Purify Equip
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 74db33406b45b6d49b48e8bdeaf38d73, type: 2}
+  position: {x: 888, y: 344}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 7b21b9aecc0eae141a201c2470b043d9, type: 2}
+        reroutePoints: []
+      - fieldName: True
+        node: {fileID: 11400000, guid: fb98f8f5c54756d418c57bcf742fbf44, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: f963fc657b0b0da41b5ed59689cfb65f, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 65
+  Entry: {}
+  Exit: {}
+  MaskSetting:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0
+  CharacterPropPanelKey: CharacterPanel.CharacterPanelPropPanel

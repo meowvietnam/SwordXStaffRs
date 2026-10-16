@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3589bb0ec912113353f7c3f940fe3f2, type: 3}
+  m_Name: GameMonsterAwardDropConfig
+  m_EditorClassIdentifier:
+  DropItemPlayableByGroundType:
+    mSerializeBuffer:
+    - Key: 6
+      Value:
+        mProxyRes:
+          mAssetGuid: be848d63c9625ff45b65e9397a3d0e09
+        mTrans: {fileID: 0}
+  DropItemPlayable:
+    mProxyRes:
+      mAssetGuid: 4bc31f0bc3a90434c9c657e78c4ea8da
+    mTrans: {fileID: 0}

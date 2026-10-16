@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebc7d858dce867e69f9f1d4111a568ef, type: 3}
+  m_Name: TreasureGachaSetting
+  m_EditorClassIdentifier:
+  mQualityGachaponSkins:
+  - Quality: 1
+    BodySkinNames:
+    - qiu_1
+    - tiequan_01
+    ElementSlotSkinNames:
+    - quan_1
+  - Quality: 2
+    BodySkinNames:
+    - tiequan_02
+    - qiu_2
+    ElementSlotSkinNames:
+    - quan_2
+  - Quality: 3
+    BodySkinNames:
+    - tiequan_03
+    - qiu_3
+    ElementSlotSkinNames:
+    - quan_3
+  - Quality: 4
+    BodySkinNames:
+    - tiequan_04
+    - qiu_4
+    ElementSlotSkinNames:
+    - quan_4
+  - Quality: 5
+    BodySkinNames:
+    - tiequan_05
+    - qiu_5
+    ElementSlotSkinNames:
+    - quan_5
+  mElementGachaponSkins:
+  - ElementType: 100
+    SkinNames:
+    - fuwen_1
+  - ElementType: 102
+    SkinNames:
+    - fuwen_2
+  - ElementType: 104
+    SkinNames:
+    - fuwen_3
+  - ElementType: 101
+    SkinNames:
+    - fuwen_4
+  - ElementType: 103
+    SkinNames:
+    - fuwen_5
+  - ElementType: 0
+    SkinNames:
+    - fuwen_6
+  mGachaCardMappings:
+  - mChestId: 6201
+    mItemType: 25
+  - mChestId: 6202
+    mItemType: 26
+  - mChestId: 6203
+    mItemType: 27
+  - mChestId: 6204
+    mItemType: 28
+  - mChestId: 6300
+    mItemType: 8
+  - mChestId: 6301
+    mItemType: 8
+  - mChestId: 6302
+    mItemType: 8
+  - mChestId: 6303
+    mItemType: 8
+  - mChestId: 6304
+    mItemType: 8
+  mElementChestGachaConfig:
+  - ElementType: 100
+    GachaType: 10
+  - ElementType: 101
+    GachaType: 9
+  - ElementType: 102
+    GachaType: 8
+  - ElementType: 104
+    GachaType: 12
+  - ElementType: 103
+    GachaType: 11
+  - ElementType: 0
+    GachaType: 0
+  mQualityDistributions:
+  - ChestId: 6201
+    Qualities: 01000000010000000100000002000000020000000200000002000000030000000300000004000000
+  - ChestId: 6202
+    Qualities: 03000000030000000300000003000000030000000300000003000000040000000400000005000000
+  - ChestId: 6203
+    Qualities: 04000000040000000400000004000000040000000400000004000000040000000500000005000000
+  - ChestId: 6204
+    Qualities: 05000000050000000500000005000000050000000500000005000000050000000500000005000000
+  - ChestId: 6300
+    Qualities: 03000000030000000300000003000000030000000300000003000000040000000400000005000000
+  - ChestId: 6301
+    Qualities: 03000000030000000300000003000000030000000300000003000000040000000400000005000000
+  - ChestId: 6302
+    Qualities: 03000000030000000300000003000000030000000300000003000000040000000400000005000000
+  - ChestId: 6303
+    Qualities: 03000000030000000300000003000000030000000300000003000000040000000400000005000000
+  - ChestId: 6304
+    Qualities: 03000000030000000300000003000000030000000300000003000000040000000400000005000000

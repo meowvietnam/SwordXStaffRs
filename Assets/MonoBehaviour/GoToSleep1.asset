@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74eb7b00d6500883f79c4aaab91b19cd, type: 3}
+  m_Name: GoToSleep1
+  m_EditorClassIdentifier:
+  mConditions: []
+  mCanAborting: 0
+  Behaviours:
+  - {fileID: 11400000, guid: d7efcee4d3c0d344d9d08aebdfcbf8b6, type: 2}
+  - {fileID: 11400000, guid: 378eaae7c35e1b144913339c045fb4f6, type: 2}
+  - {fileID: 11400000, guid: 35f491af488e7774db4097d2bbf80a6b, type: 2}
+  - {fileID: 11400000, guid: 274775a8807c1864ca5c51c1568313db, type: 2}

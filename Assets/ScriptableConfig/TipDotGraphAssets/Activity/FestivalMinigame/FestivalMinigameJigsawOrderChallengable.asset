@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: FestivalMinigameJigsawOrderChallengable
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 945b1b0b8cf8f0a4cb348cd9a0325e75, type: 2}
+  - {fileID: 11400000, guid: 2331fb791107e704a9c063c08026d37e, type: 2}
+  Type: 0
+  Scope: 0

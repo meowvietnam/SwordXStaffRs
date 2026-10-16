@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 024063af8d998835d5df4329f15d942b, type: 3}
+  m_Name: Repair Furniture
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 52cfa0ddda54e124bb89cb6ba78b6aad, type: 2}
+  position: {x: 1352, y: 552}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: f63f32fd32c7ffb4aa07c04c2ffb3d96, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: a23a62a15efb0ea4a945e22adbf20083, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 10
+  Entry: {}
+  Exit: {}
+  IsForbidDragCam: 1
+  Furniture: 5
+  FurnitureMaskSet:
+    Offset: {x: 0.2, y: 0.6, z: 0}
+    Scale: {x: 0.65, y: 0.7, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0
+  RepaireBtnMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: UnlockCommunication
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: c6c9be1242bfb094cb0b940040285f5d, type: 2}
+  - {fileID: 11400000, guid: 3bd0a6070f6293e44943915433fa34a0, type: 2}
+  - {fileID: 11400000, guid: f82c79d95c320654e9cb6613313bb76d, type: 2}
+  - {fileID: 11400000, guid: b26db9ac5b489aa4ab934059fd806dab, type: 2}
+  - {fileID: 11400000, guid: 9c16c5e69e4977140aea7174f4915caa, type: 2}
+  - {fileID: 11400000, guid: f6d2d0ea885082e4ea5b89ee4030b66c, type: 2}
+  - {fileID: 11400000, guid: 41d14c6fb068cd14b9ecdc153d8559be, type: 2}
+  - {fileID: 11400000, guid: 4f5d77d1659e4774eb68d1d386cfc558, type: 2}
+  - {fileID: 11400000, guid: d34f0f18ef42b204ebcb31c348259a9f, type: 2}
+  - {fileID: 11400000, guid: 5ad986d0f29e40c49a5ee441e05efa99, type: 2}
+  - {fileID: 11400000, guid: 607bc81d8a125d249b9a690371e946c3, type: 2}
+  - {fileID: 11400000, guid: f9f1eb5ca9d348f44bc18ae3203c12f6, type: 2}
+  NodeIdRecoder: 46

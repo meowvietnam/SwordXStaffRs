@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: PhoenixTeamUp
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 1261903c26df9eb4fa713642b1409b7c, type: 2}
+  - {fileID: 11400000, guid: 8a730e43df5741c4a9237c0d923302cb, type: 2}
+  - {fileID: 11400000, guid: 2a4e8daf99137384793b5b1b8e6afe33, type: 2}
+  - {fileID: 11400000, guid: eefc49f7363fc2b41877ed68440e0f49, type: 2}
+  - {fileID: 11400000, guid: 7a026dbb08958fa44a6c1805f91f71f4, type: 2}
+  NodeIdRecoder: 20

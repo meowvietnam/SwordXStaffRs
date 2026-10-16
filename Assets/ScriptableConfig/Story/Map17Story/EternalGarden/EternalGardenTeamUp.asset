@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: EternalGardenTeamUp
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 9929c551c279d2a4a994a57565dd53cb, type: 2}
+  - {fileID: 11400000, guid: e626b49bc51f3e44685d4bf984d8f0f4, type: 2}
+  - {fileID: 11400000, guid: 8a8fb70f6e341ed43bf08ee5cbd8a5c7, type: 2}
+  - {fileID: 11400000, guid: fc12d48013876bd4280ff12027310f9a, type: 2}
+  - {fileID: 11400000, guid: 374b581fd8c9d3543a27cd0f00ed69a5, type: 2}
+  - {fileID: 11400000, guid: a68a2ef694f83694e8ad6c7b2c25bedb, type: 2}
+  NodeIdRecoder: 32

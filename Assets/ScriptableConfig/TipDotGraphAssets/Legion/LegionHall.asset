@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: LegionHall
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: e148a91c64f034c4881bae04cc190e86, type: 2}
+  - {fileID: 11400000, guid: 086b2ba176bf1d74a8bfa93a9f8edc94, type: 2}
+  - {fileID: 11400000, guid: 932f2284c5249044db682b1d5b279a85, type: 2}
+  - {fileID: 11400000, guid: 8ad483c1b9993884696e98c2041f3d80, type: 2}
+  - {fileID: 11400000, guid: 33b1116c44d2ca94692372e73bd7758a, type: 2}
+  - {fileID: 11400000, guid: 5e5f245f9f0bd3a49ae2e4cf964c8097, type: 2}
+  - {fileID: 11400000, guid: 03866fabef9dd9840b61e37052cda93b, type: 2}
+  Type: 0
+  Scope: 0

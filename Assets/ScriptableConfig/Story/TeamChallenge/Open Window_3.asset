@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39602c5d12676525d3c5c4481363d795, type: 3}
+  m_Name: Open Window
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 3dc05139b38becf4d9d814344a1cfab7, type: 2}
+  position: {x: -40, y: -1656}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Options 0
+        node: {fileID: 11400000, guid: 4fcbf8cedbeb8dd49a0c34508eeb0755, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 4fcbf8cedbeb8dd49a0c34508eeb0755, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 0e10272a4f0290849bbd06f4495b31af, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 87
+  Entry: {}
+  Exit: {}
+  WindowPrefab:
+    mWindowPath: Arena/ArenaPanel
+    mPrefabGUID: 0a9dc360d1478f54ca9efb614d39caaf
+  Instant: 0
+  LifeType: 0

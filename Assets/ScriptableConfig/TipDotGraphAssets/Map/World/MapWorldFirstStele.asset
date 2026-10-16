@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: MapWorldFirstStele
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 6793a85f042f3a343a94587d465c4e35, type: 2}
+  - {fileID: 11400000, guid: ecfa20b15488755469559fe72bad769e, type: 2}
+  - {fileID: 11400000, guid: 9e39bb4c3c269c042aa2266debf640a9, type: 2}
+  Type: 1
+  Scope: 2

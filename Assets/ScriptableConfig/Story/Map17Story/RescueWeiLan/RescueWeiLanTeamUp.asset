@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: RescueWeiLanTeamUp
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 4c1476d618b444a4780a7dbbd0347c0e, type: 2}
+  - {fileID: 11400000, guid: ab96b7cae6b775a4b815ee8d7c0ee5e2, type: 2}
+  - {fileID: 11400000, guid: db56691b19434b544bc6767263619546, type: 2}
+  - {fileID: 11400000, guid: a22ec8bfcfe22434f8ef0fbe18240a62, type: 2}
+  - {fileID: 11400000, guid: 04f6764d361c2414ab745cb5e6b5caf5, type: 2}
+  - {fileID: 11400000, guid: 0316b40b3663db7489ea43a0fdf6d766, type: 2}
+  NodeIdRecoder: 32

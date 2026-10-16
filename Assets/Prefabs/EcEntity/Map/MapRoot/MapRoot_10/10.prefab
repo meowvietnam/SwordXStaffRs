@@ -1,0 +1,11300 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4099118695303065}
+  - component: {fileID: 114243736805655561}
+  - component: {fileID: 114061268324235159}
+  - component: {fileID: 114587765826080250}
+  - component: {fileID: 114709867586078768}
+  - component: {fileID: 114044625135789424}
+  - component: {fileID: 114589667821646929}
+  - component: {fileID: 114372920208702427}
+  - component: {fileID: 114025901758691103}
+  - component: {fileID: 114985305603660343}
+  m_Layer: 0
+  m_Name: 10
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1730242686860875
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4705390221481576}
+  - component: {fileID: 114977153420339851}
+  m_Layer: 0
+  m_Name: 10_view
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1724804207875695
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4336590748365959}
+  - component: {fileID: 65256069497284392}
+  - component: {fileID: 114161607090078389}
+  m_Layer: 0
+  m_Name: click
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1618682377417806
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4002669891404536}
+  - component: {fileID: 114470112387431263}
+  m_Layer: 0
+  m_Name: myVisibilitySlot (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1703437598541787
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4313026266067498}
+  - component: {fileID: 212621510681728303}
+  m_Layer: 0
+  m_Name: Template
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &1884547391421755
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4632457200066912}
+  - component: {fileID: 33634108722742392}
+  - component: {fileID: 23302127217294661}
+  m_Layer: 0
+  m_Name: Cloud
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &4099118695303065
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4705390221481576}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114243736805655561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a09bba1a531cae571bfe36ac392c6a3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  myContainer: {fileID: 0}
+--- !u!114 &114061268324235159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d604b57e634818cf1d4a0507ea068661, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114587765826080250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a60412720b16934e9dd9fda67b537c51, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo: {}
+--- !u!114 &114709867586078768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2a684cd33be6bbdf7c62c1e4613e4dd, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    OriginPos: {x: -30.5, y: -30.5, z: 0}
+    Size:
+      X: 60
+      Y: 60
+    PosInfos:
+    - Pos:
+        X: 9
+        Y: 45
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 9
+        Y: 46
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 9
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 10
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 10
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 10
+        Y: 34
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 10
+        Y: 35
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 10
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 10
+        Y: 45
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 10
+        Y: 46
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 10
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 34
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 38
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 44
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 45
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 46
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 11
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 34
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 36
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 38
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 39
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 44
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 45
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 46
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 12
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 33
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 34
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 36
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 38
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 39
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 44
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 45
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 46
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 13
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 17
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 18
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 19
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 33
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 34
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 37
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 38
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 44
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 14
+        Y: 45
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 16
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 19
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 33
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 34
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 37
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 45
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 46
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 15
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 19
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 33
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 34
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 44
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 45
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 46
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 16
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 17
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 18
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 19
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 34
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 35
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 36
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 41
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 42
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 46
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 17
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 18
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 19
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 20
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 22
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 33
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 34
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 41
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 42
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 18
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 17
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 18
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 20
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 22
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 33
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 41
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 42
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 46
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 19
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 31
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 41
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 42
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 48
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 20
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 13
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 29
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 31
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 41
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 47
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 48
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 21
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 16
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 23
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 29
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 31
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 36
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 42
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 46
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 48
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 52
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 22
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 16
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 23
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 24
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 23
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 36
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 37
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 38
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 39
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 42
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 48
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 23
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 12
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 16
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 23
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 24
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 29
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 30
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 38
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 24
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 15
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 16
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 20
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 21
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 23
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 29
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 30
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 31
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 39
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 52
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 25
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 16
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 19
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 20
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 22
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 31
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 45
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 46
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 50
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 26
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 8
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 9
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 13
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 15
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 16
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 19
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 20
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 22
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 31
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 39
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 27
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 41
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 27
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 44
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 27
+        Y: 45
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 46
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 49
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 27
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 8
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 9
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 15
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 16
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 20
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 31
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 49
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 28
+        Y: 52
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 8
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 9
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 15
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 16
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 21
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 39
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 45
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 52
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 29
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 8
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 9
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 13
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 30
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 16
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 38
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 45
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 49
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 30
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 16
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 24
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 31
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 31
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 45
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 46
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 49
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 51
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 31
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 31
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 13
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 16
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 24
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 32
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 45
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 50
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 32
+        Y: 51
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 32
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 32
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 12
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 16
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 17
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 33
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 45
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 33
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 11
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 12
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 16
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 45
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 34
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 49
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 50
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 34
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 11
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 12
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 13
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 16
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 49
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 50
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 35
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 12
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 16
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 19
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 27
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 49
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 50
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 36
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 15
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 17
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 18
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 19
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 22
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 49
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 51
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 37
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 55
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 56
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 57
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 37
+        Y: 58
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 13
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 14
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 15
+      GroundType: 4
+      Height: 999
+    - Pos:
+        X: 38
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 17
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 19
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 25
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 38
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 48
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 50
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 55
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 56
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 57
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 38
+        Y: 58
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 13
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 27
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 36
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 38
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 39
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 48
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 49
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 54
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 55
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 56
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 57
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 39
+        Y: 58
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 9
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 25
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 26
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 27
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 34
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 35
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 36
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 38
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 47
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 48
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 50
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 52
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 54
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 55
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 56
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 57
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 40
+        Y: 58
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 9
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 10
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 17
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 25
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 26
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 27
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 34
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 35
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 52
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 53
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 56
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 57
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 41
+        Y: 58
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 9
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 10
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 11
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 17
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 21
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 22
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 25
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 26
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 27
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 28
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 29
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 30
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 33
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 42
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 45
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 49
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 42
+        Y: 52
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 9
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 10
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 11
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 12
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 21
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 22
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 25
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 26
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 27
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 28
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 29
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 30
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 31
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 32
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 41
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 42
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 47
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 48
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 49
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 43
+        Y: 52
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 24
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 25
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 26
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 27
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 28
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 29
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 30
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 33
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 34
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 41
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 42
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 44
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 45
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 46
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 47
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 48
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 51
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 44
+        Y: 52
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 16
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 23
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 24
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 25
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 26
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 27
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 28
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 29
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 34
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 35
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 36
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 41
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 45
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 46
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 47
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 48
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 49
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 50
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 45
+        Y: 52
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 16
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 17
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 23
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 24
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 25
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 26
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 29
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 34
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 36
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 37
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 38
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 39
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 43
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 44
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 45
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 46
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 47
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 48
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 49
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 50
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 46
+        Y: 51
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 16
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 17
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 23
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 24
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 25
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 26
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 27
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 29
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 34
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 35
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 37
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 38
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 39
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 40
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 41
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 43
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 44
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 45
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 47
+        Y: 46
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 19
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 22
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 23
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 24
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 25
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 26
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 27
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 28
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 29
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 34
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 35
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 36
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 37
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 38
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 40
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 42
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 48
+        Y: 44
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 16
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 18
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 21
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 25
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 26
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 27
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 38
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 39
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 40
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 41
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 42
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 49
+        Y: 43
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 23
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 25
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 26
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 27
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 28
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 50
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 17
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 18
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 19
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 20
+      GroundType: 0
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 25
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 26
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 27
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 28
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 32
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 51
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 14
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 15
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 16
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 17
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 18
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 19
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 20
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 25
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 27
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 31
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 52
+        Y: 33
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 18
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 19
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 20
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 22
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 24
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 25
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 27
+      GroundType: 4
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 28
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 29
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 30
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 31
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 53
+        Y: 32
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 18
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 19
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 20
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 21
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 22
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 23
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 24
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 25
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 26
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 27
+      GroundType: 5
+      Height: 0
+    - Pos:
+        X: 54
+        Y: 28
+      GroundType: 5
+      Height: 0
+--- !u!114 &114044625135789424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca6917fdf2784d44f34aeb9c4eb04779, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    CharacterClassId: 3001
+    CharacterActions:
+    MemberClassId: 3002
+    MemberActions:
+    Scale: 1
+--- !u!114 &114589667821646929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fde8c202f33e766c618fb4541abdcf2a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    AreaInfos:
+    - PosList:
+      - X: 27
+        Y: 8
+      - X: 28
+        Y: 8
+      - X: 29
+        Y: 8
+      - X: 30
+        Y: 8
+      - X: 27
+        Y: 9
+      - X: 28
+        Y: 9
+      - X: 29
+        Y: 9
+      - X: 30
+        Y: 9
+      - X: 27
+        Y: 10
+      - X: 28
+        Y: 10
+      - X: 29
+        Y: 10
+      - X: 30
+        Y: 10
+      - X: 32
+        Y: 10
+      - X: 33
+        Y: 10
+      - X: 34
+        Y: 10
+      - X: 35
+        Y: 10
+      - X: 36
+        Y: 10
+      - X: 22
+        Y: 11
+      - X: 23
+        Y: 11
+      - X: 24
+        Y: 11
+      - X: 25
+        Y: 11
+      - X: 30
+        Y: 11
+      - X: 31
+        Y: 11
+      - X: 32
+        Y: 11
+      - X: 33
+        Y: 11
+      - X: 34
+        Y: 11
+      - X: 35
+        Y: 11
+      - X: 36
+        Y: 11
+      - X: 37
+        Y: 11
+      - X: 21
+        Y: 12
+      - X: 22
+        Y: 12
+      - X: 23
+        Y: 12
+      - X: 24
+        Y: 12
+      - X: 25
+        Y: 12
+      - X: 26
+        Y: 12
+      - X: 27
+        Y: 12
+      - X: 28
+        Y: 12
+      - X: 29
+        Y: 12
+      - X: 30
+        Y: 12
+      - X: 31
+        Y: 12
+      - X: 32
+        Y: 12
+      - X: 33
+        Y: 12
+      - X: 34
+        Y: 12
+      - X: 35
+        Y: 12
+      - X: 36
+        Y: 12
+      - X: 37
+        Y: 12
+      - X: 38
+        Y: 12
+      - X: 21
+        Y: 13
+      - X: 22
+        Y: 13
+      - X: 23
+        Y: 13
+      - X: 24
+        Y: 13
+      - X: 25
+        Y: 13
+      - X: 26
+        Y: 13
+      - X: 27
+        Y: 13
+      - X: 28
+        Y: 13
+      - X: 29
+        Y: 13
+      - X: 30
+        Y: 13
+      - X: 31
+        Y: 13
+      - X: 32
+        Y: 13
+      - X: 33
+        Y: 13
+      - X: 34
+        Y: 13
+      - X: 35
+        Y: 13
+      - X: 36
+        Y: 13
+      - X: 37
+        Y: 13
+      - X: 38
+        Y: 13
+      - X: 21
+        Y: 14
+      - X: 22
+        Y: 14
+      - X: 23
+        Y: 14
+      - X: 24
+        Y: 14
+      - X: 25
+        Y: 14
+      - X: 26
+        Y: 14
+      - X: 27
+        Y: 14
+      - X: 28
+        Y: 14
+      - X: 29
+        Y: 14
+      - X: 30
+        Y: 14
+      - X: 31
+        Y: 14
+      - X: 32
+        Y: 14
+      - X: 33
+        Y: 14
+      - X: 34
+        Y: 14
+      - X: 35
+        Y: 14
+      - X: 36
+        Y: 14
+      - X: 37
+        Y: 14
+      - X: 38
+        Y: 14
+      - X: 14
+        Y: 15
+      - X: 15
+        Y: 15
+      - X: 16
+        Y: 15
+      - X: 21
+        Y: 15
+      - X: 22
+        Y: 15
+      - X: 23
+        Y: 15
+      - X: 24
+        Y: 15
+      - X: 25
+        Y: 15
+      - X: 26
+        Y: 15
+      - X: 27
+        Y: 15
+      - X: 28
+        Y: 15
+      - X: 29
+        Y: 15
+      - X: 30
+        Y: 15
+      - X: 31
+        Y: 15
+      - X: 32
+        Y: 15
+      - X: 33
+        Y: 15
+      - X: 34
+        Y: 15
+      - X: 35
+        Y: 15
+      - X: 36
+        Y: 15
+      - X: 37
+        Y: 15
+      - X: 38
+        Y: 15
+      - X: 14
+        Y: 16
+      - X: 15
+        Y: 16
+      - X: 16
+        Y: 16
+      - X: 17
+        Y: 16
+      - X: 19
+        Y: 16
+      - X: 20
+        Y: 16
+      - X: 21
+        Y: 16
+      - X: 22
+        Y: 16
+      - X: 23
+        Y: 16
+      - X: 24
+        Y: 16
+      - X: 25
+        Y: 16
+      - X: 26
+        Y: 16
+      - X: 27
+        Y: 16
+      - X: 28
+        Y: 16
+      - X: 29
+        Y: 16
+      - X: 30
+        Y: 16
+      - X: 31
+        Y: 16
+      - X: 32
+        Y: 16
+      - X: 33
+        Y: 16
+      - X: 34
+        Y: 16
+      - X: 35
+        Y: 16
+      - X: 36
+        Y: 16
+      - X: 14
+        Y: 17
+      - X: 15
+        Y: 17
+      - X: 16
+        Y: 17
+      - X: 17
+        Y: 17
+      - X: 19
+        Y: 17
+      - X: 20
+        Y: 17
+      - X: 21
+        Y: 17
+      - X: 22
+        Y: 17
+      - X: 23
+        Y: 17
+      - X: 24
+        Y: 17
+      - X: 25
+        Y: 17
+      - X: 26
+        Y: 17
+      - X: 27
+        Y: 17
+      - X: 28
+        Y: 17
+      - X: 29
+        Y: 17
+      - X: 30
+        Y: 17
+      - X: 31
+        Y: 17
+      - X: 32
+        Y: 17
+      - X: 33
+        Y: 17
+      - X: 34
+        Y: 17
+      - X: 35
+        Y: 17
+      - X: 36
+        Y: 17
+      - X: 14
+        Y: 18
+      - X: 15
+        Y: 18
+      - X: 16
+        Y: 18
+      - X: 17
+        Y: 18
+      - X: 18
+        Y: 18
+      - X: 19
+        Y: 18
+      - X: 20
+        Y: 18
+      - X: 21
+        Y: 18
+      - X: 22
+        Y: 18
+      - X: 23
+        Y: 18
+      - X: 24
+        Y: 18
+      - X: 25
+        Y: 18
+      - X: 26
+        Y: 18
+      - X: 27
+        Y: 18
+      - X: 28
+        Y: 18
+      - X: 29
+        Y: 18
+      - X: 30
+        Y: 18
+      - X: 31
+        Y: 18
+      - X: 32
+        Y: 18
+      - X: 33
+        Y: 18
+      - X: 34
+        Y: 18
+      - X: 35
+        Y: 18
+      - X: 36
+        Y: 18
+      - X: 14
+        Y: 19
+      - X: 15
+        Y: 19
+      - X: 16
+        Y: 19
+      - X: 17
+        Y: 19
+      - X: 18
+        Y: 19
+      - X: 19
+        Y: 19
+      - X: 20
+        Y: 19
+      - X: 21
+        Y: 19
+      - X: 22
+        Y: 19
+      - X: 23
+        Y: 19
+      - X: 24
+        Y: 19
+      - X: 25
+        Y: 19
+      - X: 26
+        Y: 19
+      - X: 27
+        Y: 19
+      - X: 28
+        Y: 19
+      - X: 29
+        Y: 19
+      - X: 30
+        Y: 19
+      - X: 31
+        Y: 19
+      - X: 32
+        Y: 19
+      - X: 33
+        Y: 19
+      - X: 34
+        Y: 19
+      - X: 35
+        Y: 19
+      - X: 36
+        Y: 19
+      - X: 18
+        Y: 20
+      - X: 19
+        Y: 20
+      - X: 20
+        Y: 20
+      - X: 21
+        Y: 20
+      - X: 22
+        Y: 20
+      - X: 23
+        Y: 20
+      - X: 24
+        Y: 20
+      - X: 25
+        Y: 20
+      - X: 26
+        Y: 20
+      - X: 27
+        Y: 20
+      - X: 28
+        Y: 20
+      - X: 29
+        Y: 20
+      - X: 30
+        Y: 20
+      - X: 31
+        Y: 20
+      - X: 32
+        Y: 20
+      - X: 33
+        Y: 20
+      - X: 34
+        Y: 20
+      - X: 35
+        Y: 20
+      - X: 36
+        Y: 20
+      - X: 18
+        Y: 21
+      - X: 19
+        Y: 21
+      - X: 20
+        Y: 21
+      - X: 21
+        Y: 21
+      - X: 22
+        Y: 21
+      - X: 23
+        Y: 21
+      - X: 24
+        Y: 21
+      - X: 25
+        Y: 21
+      - X: 26
+        Y: 21
+      - X: 27
+        Y: 21
+      - X: 28
+        Y: 21
+      - X: 29
+        Y: 21
+      - X: 30
+        Y: 21
+      - X: 31
+        Y: 21
+      - X: 32
+        Y: 21
+      - X: 33
+        Y: 21
+      - X: 34
+        Y: 21
+      - X: 35
+        Y: 21
+      - X: 36
+        Y: 21
+      - X: 18
+        Y: 22
+      - X: 19
+        Y: 22
+      - X: 20
+        Y: 22
+      - X: 21
+        Y: 22
+      - X: 22
+        Y: 22
+      - X: 23
+        Y: 22
+      - X: 24
+        Y: 22
+      - X: 25
+        Y: 22
+      - X: 26
+        Y: 22
+      - X: 27
+        Y: 22
+      - X: 28
+        Y: 22
+      - X: 29
+        Y: 22
+      - X: 30
+        Y: 22
+      - X: 31
+        Y: 22
+      - X: 32
+        Y: 22
+      - X: 33
+        Y: 22
+      - X: 34
+        Y: 22
+      - X: 35
+        Y: 22
+      - X: 36
+        Y: 22
+      - X: 18
+        Y: 23
+      - X: 19
+        Y: 23
+      - X: 20
+        Y: 23
+      - X: 21
+        Y: 23
+      - X: 22
+        Y: 23
+      - X: 23
+        Y: 23
+      - X: 24
+        Y: 23
+      - X: 25
+        Y: 23
+      - X: 26
+        Y: 23
+      - X: 27
+        Y: 23
+      - X: 28
+        Y: 23
+      - X: 29
+        Y: 23
+      - X: 30
+        Y: 23
+      - X: 31
+        Y: 23
+      - X: 32
+        Y: 23
+      - X: 33
+        Y: 23
+      - X: 34
+        Y: 23
+      - X: 35
+        Y: 23
+      - X: 36
+        Y: 23
+      - X: 18
+        Y: 24
+      - X: 19
+        Y: 24
+      - X: 20
+        Y: 24
+      - X: 21
+        Y: 24
+      - X: 22
+        Y: 24
+      - X: 23
+        Y: 24
+      - X: 24
+        Y: 24
+      - X: 25
+        Y: 24
+      - X: 26
+        Y: 24
+      - X: 27
+        Y: 24
+      - X: 28
+        Y: 24
+      - X: 29
+        Y: 24
+      - X: 30
+        Y: 24
+      - X: 31
+        Y: 24
+      - X: 32
+        Y: 24
+      - X: 33
+        Y: 24
+      - X: 34
+        Y: 24
+      - X: 35
+        Y: 24
+      - X: 36
+        Y: 24
+      - X: 20
+        Y: 25
+      - X: 21
+        Y: 25
+      - X: 22
+        Y: 25
+      - X: 23
+        Y: 25
+      - X: 24
+        Y: 25
+      - X: 25
+        Y: 25
+      - X: 26
+        Y: 25
+      - X: 27
+        Y: 25
+      - X: 28
+        Y: 25
+      - X: 29
+        Y: 25
+      - X: 30
+        Y: 25
+      - X: 31
+        Y: 25
+      Level: 1
+      SubRank: 1
+    - PosList:
+      - X: 40
+        Y: 9
+      - X: 41
+        Y: 9
+      - X: 42
+        Y: 9
+      - X: 43
+        Y: 9
+      - X: 40
+        Y: 10
+      - X: 41
+        Y: 10
+      - X: 42
+        Y: 10
+      - X: 43
+        Y: 10
+      - X: 40
+        Y: 11
+      - X: 41
+        Y: 11
+      - X: 42
+        Y: 11
+      - X: 43
+        Y: 11
+      - X: 39
+        Y: 12
+      - X: 40
+        Y: 12
+      - X: 41
+        Y: 12
+      - X: 42
+        Y: 12
+      - X: 43
+        Y: 12
+      - X: 39
+        Y: 13
+      - X: 39
+        Y: 14
+      - X: 44
+        Y: 14
+      - X: 45
+        Y: 14
+      - X: 46
+        Y: 14
+      - X: 47
+        Y: 14
+      - X: 48
+        Y: 14
+      - X: 49
+        Y: 14
+      - X: 50
+        Y: 14
+      - X: 51
+        Y: 14
+      - X: 52
+        Y: 14
+      - X: 39
+        Y: 15
+      - X: 40
+        Y: 15
+      - X: 41
+        Y: 15
+      - X: 42
+        Y: 15
+      - X: 43
+        Y: 15
+      - X: 44
+        Y: 15
+      - X: 45
+        Y: 15
+      - X: 46
+        Y: 15
+      - X: 47
+        Y: 15
+      - X: 48
+        Y: 15
+      - X: 49
+        Y: 15
+      - X: 50
+        Y: 15
+      - X: 51
+        Y: 15
+      - X: 52
+        Y: 15
+      - X: 37
+        Y: 16
+      - X: 38
+        Y: 16
+      - X: 39
+        Y: 16
+      - X: 40
+        Y: 16
+      - X: 41
+        Y: 16
+      - X: 42
+        Y: 16
+      - X: 43
+        Y: 16
+      - X: 44
+        Y: 16
+      - X: 45
+        Y: 16
+      - X: 46
+        Y: 16
+      - X: 47
+        Y: 16
+      - X: 48
+        Y: 16
+      - X: 49
+        Y: 16
+      - X: 50
+        Y: 16
+      - X: 51
+        Y: 16
+      - X: 52
+        Y: 16
+      - X: 37
+        Y: 17
+      - X: 38
+        Y: 17
+      - X: 39
+        Y: 17
+      - X: 40
+        Y: 17
+      - X: 41
+        Y: 17
+      - X: 42
+        Y: 17
+      - X: 43
+        Y: 17
+      - X: 44
+        Y: 17
+      - X: 45
+        Y: 17
+      - X: 46
+        Y: 17
+      - X: 47
+        Y: 17
+      - X: 48
+        Y: 17
+      - X: 49
+        Y: 17
+      - X: 50
+        Y: 17
+      - X: 51
+        Y: 17
+      - X: 52
+        Y: 17
+      - X: 37
+        Y: 18
+      - X: 38
+        Y: 18
+      - X: 39
+        Y: 18
+      - X: 40
+        Y: 18
+      - X: 41
+        Y: 18
+      - X: 42
+        Y: 18
+      - X: 43
+        Y: 18
+      - X: 44
+        Y: 18
+      - X: 45
+        Y: 18
+      - X: 46
+        Y: 18
+      - X: 47
+        Y: 18
+      - X: 48
+        Y: 18
+      - X: 49
+        Y: 18
+      - X: 50
+        Y: 18
+      - X: 51
+        Y: 18
+      - X: 52
+        Y: 18
+      - X: 53
+        Y: 18
+      - X: 54
+        Y: 18
+      - X: 37
+        Y: 19
+      - X: 38
+        Y: 19
+      - X: 39
+        Y: 19
+      - X: 40
+        Y: 19
+      - X: 41
+        Y: 19
+      - X: 42
+        Y: 19
+      - X: 43
+        Y: 19
+      - X: 44
+        Y: 19
+      - X: 45
+        Y: 19
+      - X: 46
+        Y: 19
+      - X: 47
+        Y: 19
+      - X: 48
+        Y: 19
+      - X: 49
+        Y: 19
+      - X: 50
+        Y: 19
+      - X: 51
+        Y: 19
+      - X: 52
+        Y: 19
+      - X: 53
+        Y: 19
+      - X: 54
+        Y: 19
+      - X: 37
+        Y: 20
+      - X: 38
+        Y: 20
+      - X: 39
+        Y: 20
+      - X: 40
+        Y: 20
+      - X: 41
+        Y: 20
+      - X: 42
+        Y: 20
+      - X: 43
+        Y: 20
+      - X: 44
+        Y: 20
+      - X: 45
+        Y: 20
+      - X: 46
+        Y: 20
+      - X: 47
+        Y: 20
+      - X: 48
+        Y: 20
+      - X: 49
+        Y: 20
+      - X: 50
+        Y: 20
+      - X: 51
+        Y: 20
+      - X: 52
+        Y: 20
+      - X: 53
+        Y: 20
+      - X: 54
+        Y: 20
+      - X: 37
+        Y: 21
+      - X: 38
+        Y: 21
+      - X: 39
+        Y: 21
+      - X: 40
+        Y: 21
+      - X: 41
+        Y: 21
+      - X: 42
+        Y: 21
+      - X: 43
+        Y: 21
+      - X: 44
+        Y: 21
+      - X: 45
+        Y: 21
+      - X: 46
+        Y: 21
+      - X: 47
+        Y: 21
+      - X: 48
+        Y: 21
+      - X: 49
+        Y: 21
+      - X: 50
+        Y: 21
+      - X: 51
+        Y: 21
+      - X: 52
+        Y: 21
+      - X: 53
+        Y: 21
+      - X: 54
+        Y: 21
+      - X: 37
+        Y: 22
+      - X: 38
+        Y: 22
+      - X: 39
+        Y: 22
+      - X: 40
+        Y: 22
+      - X: 41
+        Y: 22
+      - X: 42
+        Y: 22
+      - X: 43
+        Y: 22
+      - X: 44
+        Y: 22
+      - X: 45
+        Y: 22
+      - X: 46
+        Y: 22
+      - X: 47
+        Y: 22
+      - X: 48
+        Y: 22
+      - X: 49
+        Y: 22
+      - X: 50
+        Y: 22
+      - X: 51
+        Y: 22
+      - X: 52
+        Y: 22
+      - X: 53
+        Y: 22
+      - X: 54
+        Y: 22
+      - X: 37
+        Y: 23
+      - X: 38
+        Y: 23
+      - X: 39
+        Y: 23
+      - X: 40
+        Y: 23
+      - X: 41
+        Y: 23
+      - X: 42
+        Y: 23
+      - X: 43
+        Y: 23
+      - X: 44
+        Y: 23
+      - X: 45
+        Y: 23
+      - X: 46
+        Y: 23
+      - X: 47
+        Y: 23
+      - X: 48
+        Y: 23
+      - X: 49
+        Y: 23
+      - X: 50
+        Y: 23
+      - X: 51
+        Y: 23
+      - X: 52
+        Y: 23
+      - X: 53
+        Y: 23
+      - X: 54
+        Y: 23
+      - X: 37
+        Y: 24
+      - X: 38
+        Y: 24
+      - X: 39
+        Y: 24
+      - X: 40
+        Y: 24
+      - X: 41
+        Y: 24
+      - X: 42
+        Y: 24
+      - X: 43
+        Y: 24
+      - X: 44
+        Y: 24
+      - X: 45
+        Y: 24
+      - X: 46
+        Y: 24
+      - X: 47
+        Y: 24
+      - X: 48
+        Y: 24
+      - X: 49
+        Y: 24
+      - X: 50
+        Y: 24
+      - X: 51
+        Y: 24
+      - X: 52
+        Y: 24
+      - X: 53
+        Y: 24
+      - X: 54
+        Y: 24
+      - X: 32
+        Y: 25
+      - X: 33
+        Y: 25
+      - X: 34
+        Y: 25
+      - X: 35
+        Y: 25
+      - X: 36
+        Y: 25
+      - X: 37
+        Y: 25
+      - X: 38
+        Y: 25
+      - X: 39
+        Y: 25
+      - X: 40
+        Y: 25
+      - X: 41
+        Y: 25
+      - X: 42
+        Y: 25
+      - X: 43
+        Y: 25
+      - X: 44
+        Y: 25
+      - X: 45
+        Y: 25
+      - X: 46
+        Y: 25
+      - X: 47
+        Y: 25
+      - X: 48
+        Y: 25
+      - X: 49
+        Y: 25
+      - X: 50
+        Y: 25
+      - X: 51
+        Y: 25
+      - X: 52
+        Y: 25
+      - X: 53
+        Y: 25
+      - X: 54
+        Y: 25
+      - X: 35
+        Y: 26
+      - X: 36
+        Y: 26
+      - X: 37
+        Y: 26
+      - X: 38
+        Y: 26
+      - X: 39
+        Y: 26
+      - X: 40
+        Y: 26
+      - X: 41
+        Y: 26
+      - X: 42
+        Y: 26
+      - X: 43
+        Y: 26
+      - X: 44
+        Y: 26
+      - X: 45
+        Y: 26
+      - X: 46
+        Y: 26
+      - X: 47
+        Y: 26
+      - X: 48
+        Y: 26
+      - X: 49
+        Y: 26
+      - X: 50
+        Y: 26
+      - X: 51
+        Y: 26
+      - X: 52
+        Y: 26
+      - X: 53
+        Y: 26
+      - X: 54
+        Y: 26
+      - X: 35
+        Y: 27
+      - X: 36
+        Y: 27
+      - X: 37
+        Y: 27
+      - X: 38
+        Y: 27
+      - X: 39
+        Y: 27
+      - X: 40
+        Y: 27
+      - X: 41
+        Y: 27
+      - X: 42
+        Y: 27
+      - X: 43
+        Y: 27
+      - X: 44
+        Y: 27
+      - X: 45
+        Y: 27
+      - X: 46
+        Y: 27
+      - X: 47
+        Y: 27
+      - X: 48
+        Y: 27
+      - X: 49
+        Y: 27
+      - X: 50
+        Y: 27
+      - X: 51
+        Y: 27
+      - X: 52
+        Y: 27
+      - X: 53
+        Y: 27
+      - X: 54
+        Y: 27
+      - X: 35
+        Y: 28
+      - X: 36
+        Y: 28
+      - X: 37
+        Y: 28
+      - X: 38
+        Y: 28
+      - X: 39
+        Y: 28
+      - X: 40
+        Y: 28
+      - X: 41
+        Y: 28
+      - X: 42
+        Y: 28
+      - X: 43
+        Y: 28
+      - X: 44
+        Y: 28
+      - X: 45
+        Y: 28
+      - X: 46
+        Y: 28
+      - X: 47
+        Y: 28
+      - X: 48
+        Y: 28
+      - X: 49
+        Y: 28
+      - X: 50
+        Y: 28
+      - X: 51
+        Y: 28
+      - X: 52
+        Y: 28
+      - X: 53
+        Y: 28
+      - X: 54
+        Y: 28
+      - X: 35
+        Y: 29
+      - X: 36
+        Y: 29
+      - X: 37
+        Y: 29
+      - X: 38
+        Y: 29
+      - X: 39
+        Y: 29
+      - X: 40
+        Y: 29
+      - X: 41
+        Y: 29
+      - X: 42
+        Y: 29
+      - X: 43
+        Y: 29
+      - X: 44
+        Y: 29
+      - X: 45
+        Y: 29
+      - X: 46
+        Y: 29
+      - X: 47
+        Y: 29
+      - X: 48
+        Y: 29
+      - X: 49
+        Y: 29
+      - X: 50
+        Y: 29
+      - X: 51
+        Y: 29
+      - X: 52
+        Y: 29
+      - X: 53
+        Y: 29
+      - X: 47
+        Y: 30
+      - X: 48
+        Y: 30
+      - X: 49
+        Y: 30
+      - X: 50
+        Y: 30
+      - X: 51
+        Y: 30
+      - X: 52
+        Y: 30
+      - X: 53
+        Y: 30
+      - X: 50
+        Y: 31
+      - X: 51
+        Y: 31
+      - X: 52
+        Y: 31
+      - X: 53
+        Y: 31
+      - X: 50
+        Y: 32
+      - X: 51
+        Y: 32
+      - X: 52
+        Y: 32
+      - X: 53
+        Y: 32
+      - X: 50
+        Y: 33
+      - X: 51
+        Y: 33
+      - X: 52
+        Y: 33
+      Level: 3
+      SubRank: 1
+    - PosList:
+      - X: 41
+        Y: 30
+      - X: 42
+        Y: 30
+      - X: 43
+        Y: 30
+      - X: 44
+        Y: 30
+      - X: 45
+        Y: 30
+      - X: 46
+        Y: 30
+      - X: 41
+        Y: 31
+      - X: 42
+        Y: 31
+      - X: 43
+        Y: 31
+      - X: 44
+        Y: 31
+      - X: 45
+        Y: 31
+      - X: 46
+        Y: 31
+      - X: 41
+        Y: 32
+      - X: 42
+        Y: 32
+      - X: 43
+        Y: 32
+      - X: 44
+        Y: 32
+      - X: 45
+        Y: 32
+      - X: 46
+        Y: 32
+      - X: 47
+        Y: 32
+      - X: 48
+        Y: 32
+      - X: 41
+        Y: 33
+      - X: 42
+        Y: 33
+      - X: 43
+        Y: 33
+      - X: 44
+        Y: 33
+      - X: 45
+        Y: 33
+      - X: 46
+        Y: 33
+      - X: 47
+        Y: 33
+      - X: 48
+        Y: 33
+      - X: 41
+        Y: 34
+      - X: 42
+        Y: 34
+      - X: 43
+        Y: 34
+      - X: 44
+        Y: 34
+      - X: 45
+        Y: 34
+      - X: 46
+        Y: 34
+      - X: 47
+        Y: 34
+      - X: 48
+        Y: 34
+      - X: 41
+        Y: 35
+      - X: 42
+        Y: 35
+      - X: 43
+        Y: 35
+      - X: 44
+        Y: 35
+      - X: 45
+        Y: 35
+      - X: 46
+        Y: 35
+      - X: 47
+        Y: 35
+      - X: 48
+        Y: 35
+      - X: 41
+        Y: 36
+      - X: 42
+        Y: 36
+      - X: 43
+        Y: 36
+      - X: 44
+        Y: 36
+      - X: 45
+        Y: 36
+      - X: 46
+        Y: 36
+      - X: 47
+        Y: 36
+      - X: 48
+        Y: 36
+      - X: 40
+        Y: 37
+      - X: 41
+        Y: 37
+      - X: 42
+        Y: 37
+      - X: 43
+        Y: 37
+      - X: 44
+        Y: 37
+      - X: 45
+        Y: 37
+      - X: 46
+        Y: 37
+      - X: 47
+        Y: 37
+      - X: 48
+        Y: 37
+      - X: 40
+        Y: 38
+      - X: 41
+        Y: 38
+      - X: 42
+        Y: 38
+      - X: 43
+        Y: 38
+      - X: 44
+        Y: 38
+      - X: 45
+        Y: 38
+      - X: 46
+        Y: 38
+      - X: 47
+        Y: 38
+      - X: 48
+        Y: 38
+      - X: 49
+        Y: 38
+      - X: 40
+        Y: 39
+      - X: 41
+        Y: 39
+      - X: 42
+        Y: 39
+      - X: 43
+        Y: 39
+      - X: 44
+        Y: 39
+      - X: 45
+        Y: 39
+      - X: 46
+        Y: 39
+      - X: 47
+        Y: 39
+      - X: 48
+        Y: 39
+      - X: 49
+        Y: 39
+      - X: 41
+        Y: 40
+      - X: 42
+        Y: 40
+      - X: 43
+        Y: 40
+      - X: 44
+        Y: 40
+      - X: 45
+        Y: 40
+      - X: 46
+        Y: 40
+      - X: 47
+        Y: 40
+      - X: 48
+        Y: 40
+      - X: 49
+        Y: 40
+      - X: 40
+        Y: 41
+      - X: 41
+        Y: 41
+      - X: 42
+        Y: 41
+      - X: 43
+        Y: 41
+      - X: 44
+        Y: 41
+      - X: 45
+        Y: 41
+      - X: 46
+        Y: 41
+      - X: 47
+        Y: 41
+      - X: 48
+        Y: 41
+      - X: 49
+        Y: 41
+      - X: 27
+        Y: 42
+      - X: 28
+        Y: 42
+      - X: 29
+        Y: 42
+      - X: 39
+        Y: 42
+      - X: 40
+        Y: 42
+      - X: 41
+        Y: 42
+      - X: 42
+        Y: 42
+      - X: 43
+        Y: 42
+      - X: 44
+        Y: 42
+      - X: 45
+        Y: 42
+      - X: 46
+        Y: 42
+      - X: 47
+        Y: 42
+      - X: 48
+        Y: 42
+      - X: 49
+        Y: 42
+      - X: 27
+        Y: 43
+      - X: 28
+        Y: 43
+      - X: 29
+        Y: 43
+      - X: 30
+        Y: 43
+      - X: 31
+        Y: 43
+      - X: 32
+        Y: 43
+      - X: 33
+        Y: 43
+      - X: 34
+        Y: 43
+      - X: 35
+        Y: 43
+      - X: 36
+        Y: 43
+      - X: 37
+        Y: 43
+      - X: 38
+        Y: 43
+      - X: 39
+        Y: 43
+      - X: 40
+        Y: 43
+      - X: 41
+        Y: 43
+      - X: 42
+        Y: 43
+      - X: 43
+        Y: 43
+      - X: 44
+        Y: 43
+      - X: 45
+        Y: 43
+      - X: 46
+        Y: 43
+      - X: 47
+        Y: 43
+      - X: 48
+        Y: 43
+      - X: 49
+        Y: 43
+      - X: 27
+        Y: 44
+      - X: 28
+        Y: 44
+      - X: 29
+        Y: 44
+      - X: 30
+        Y: 44
+      - X: 31
+        Y: 44
+      - X: 32
+        Y: 44
+      - X: 33
+        Y: 44
+      - X: 34
+        Y: 44
+      - X: 35
+        Y: 44
+      - X: 36
+        Y: 44
+      - X: 37
+        Y: 44
+      - X: 38
+        Y: 44
+      - X: 39
+        Y: 44
+      - X: 40
+        Y: 44
+      - X: 41
+        Y: 44
+      - X: 42
+        Y: 44
+      - X: 43
+        Y: 44
+      - X: 44
+        Y: 44
+      - X: 45
+        Y: 44
+      - X: 46
+        Y: 44
+      - X: 47
+        Y: 44
+      - X: 48
+        Y: 44
+      - X: 27
+        Y: 45
+      - X: 28
+        Y: 45
+      - X: 29
+        Y: 45
+      - X: 30
+        Y: 45
+      - X: 31
+        Y: 45
+      - X: 32
+        Y: 45
+      - X: 33
+        Y: 45
+      - X: 34
+        Y: 45
+      - X: 35
+        Y: 45
+      - X: 36
+        Y: 45
+      - X: 37
+        Y: 45
+      - X: 38
+        Y: 45
+      - X: 39
+        Y: 45
+      - X: 40
+        Y: 45
+      - X: 41
+        Y: 45
+      - X: 42
+        Y: 45
+      - X: 43
+        Y: 45
+      - X: 44
+        Y: 45
+      - X: 45
+        Y: 45
+      - X: 46
+        Y: 45
+      - X: 47
+        Y: 45
+      - X: 27
+        Y: 46
+      - X: 28
+        Y: 46
+      - X: 29
+        Y: 46
+      - X: 30
+        Y: 46
+      - X: 31
+        Y: 46
+      - X: 32
+        Y: 46
+      - X: 33
+        Y: 46
+      - X: 34
+        Y: 46
+      - X: 35
+        Y: 46
+      - X: 36
+        Y: 46
+      - X: 37
+        Y: 46
+      - X: 38
+        Y: 46
+      - X: 39
+        Y: 46
+      - X: 40
+        Y: 46
+      - X: 41
+        Y: 46
+      - X: 42
+        Y: 46
+      - X: 43
+        Y: 46
+      - X: 44
+        Y: 46
+      - X: 45
+        Y: 46
+      - X: 46
+        Y: 46
+      - X: 47
+        Y: 46
+      - X: 27
+        Y: 47
+      - X: 28
+        Y: 47
+      - X: 29
+        Y: 47
+      - X: 30
+        Y: 47
+      - X: 31
+        Y: 47
+      - X: 32
+        Y: 47
+      - X: 33
+        Y: 47
+      - X: 34
+        Y: 47
+      - X: 35
+        Y: 47
+      - X: 36
+        Y: 47
+      - X: 37
+        Y: 47
+      - X: 38
+        Y: 47
+      - X: 39
+        Y: 47
+      - X: 40
+        Y: 47
+      - X: 41
+        Y: 47
+      - X: 42
+        Y: 47
+      - X: 43
+        Y: 47
+      - X: 44
+        Y: 47
+      - X: 45
+        Y: 47
+      - X: 46
+        Y: 47
+      - X: 27
+        Y: 48
+      - X: 28
+        Y: 48
+      - X: 29
+        Y: 48
+      - X: 30
+        Y: 48
+      - X: 31
+        Y: 48
+      - X: 32
+        Y: 48
+      - X: 33
+        Y: 48
+      - X: 34
+        Y: 48
+      - X: 35
+        Y: 48
+      - X: 36
+        Y: 48
+      - X: 37
+        Y: 48
+      - X: 38
+        Y: 48
+      - X: 39
+        Y: 48
+      - X: 40
+        Y: 48
+      - X: 41
+        Y: 48
+      - X: 42
+        Y: 48
+      - X: 43
+        Y: 48
+      - X: 44
+        Y: 48
+      - X: 45
+        Y: 48
+      - X: 46
+        Y: 48
+      - X: 27
+        Y: 49
+      - X: 28
+        Y: 49
+      - X: 29
+        Y: 49
+      - X: 30
+        Y: 49
+      - X: 31
+        Y: 49
+      - X: 32
+        Y: 49
+      - X: 33
+        Y: 49
+      - X: 34
+        Y: 49
+      - X: 35
+        Y: 49
+      - X: 36
+        Y: 49
+      - X: 37
+        Y: 49
+      - X: 38
+        Y: 49
+      - X: 39
+        Y: 49
+      - X: 40
+        Y: 49
+      - X: 41
+        Y: 49
+      - X: 42
+        Y: 49
+      - X: 43
+        Y: 49
+      - X: 44
+        Y: 49
+      - X: 45
+        Y: 49
+      - X: 46
+        Y: 49
+      - X: 27
+        Y: 50
+      - X: 28
+        Y: 50
+      - X: 29
+        Y: 50
+      - X: 30
+        Y: 50
+      - X: 31
+        Y: 50
+      - X: 32
+        Y: 50
+      - X: 33
+        Y: 50
+      - X: 34
+        Y: 50
+      - X: 35
+        Y: 50
+      - X: 36
+        Y: 50
+      - X: 37
+        Y: 50
+      - X: 38
+        Y: 50
+      - X: 39
+        Y: 50
+      - X: 40
+        Y: 50
+      - X: 41
+        Y: 50
+      - X: 42
+        Y: 50
+      - X: 43
+        Y: 50
+      - X: 44
+        Y: 50
+      - X: 45
+        Y: 50
+      - X: 46
+        Y: 50
+      - X: 27
+        Y: 51
+      - X: 28
+        Y: 51
+      - X: 29
+        Y: 51
+      - X: 30
+        Y: 51
+      - X: 31
+        Y: 51
+      - X: 32
+        Y: 51
+      - X: 33
+        Y: 51
+      - X: 34
+        Y: 51
+      - X: 35
+        Y: 51
+      - X: 36
+        Y: 51
+      - X: 37
+        Y: 51
+      - X: 38
+        Y: 51
+      - X: 39
+        Y: 51
+      - X: 40
+        Y: 51
+      - X: 41
+        Y: 51
+      - X: 42
+        Y: 51
+      - X: 43
+        Y: 51
+      - X: 44
+        Y: 51
+      - X: 45
+        Y: 51
+      - X: 46
+        Y: 51
+      - X: 28
+        Y: 52
+      - X: 29
+        Y: 52
+      - X: 30
+        Y: 52
+      - X: 31
+        Y: 52
+      - X: 32
+        Y: 52
+      - X: 33
+        Y: 52
+      - X: 34
+        Y: 52
+      - X: 35
+        Y: 52
+      - X: 36
+        Y: 52
+      - X: 37
+        Y: 52
+      - X: 38
+        Y: 52
+      - X: 39
+        Y: 52
+      - X: 40
+        Y: 52
+      - X: 41
+        Y: 52
+      - X: 42
+        Y: 52
+      - X: 43
+        Y: 52
+      - X: 44
+        Y: 52
+      - X: 45
+        Y: 52
+      - X: 29
+        Y: 53
+      - X: 30
+        Y: 53
+      - X: 31
+        Y: 53
+      - X: 32
+        Y: 53
+      - X: 33
+        Y: 53
+      - X: 34
+        Y: 53
+      - X: 35
+        Y: 53
+      - X: 36
+        Y: 53
+      - X: 37
+        Y: 53
+      - X: 38
+        Y: 53
+      - X: 39
+        Y: 53
+      - X: 40
+        Y: 53
+      - X: 41
+        Y: 53
+      - X: 39
+        Y: 54
+      - X: 40
+        Y: 54
+      - X: 37
+        Y: 55
+      - X: 38
+        Y: 55
+      - X: 39
+        Y: 55
+      - X: 40
+        Y: 55
+      - X: 37
+        Y: 56
+      - X: 38
+        Y: 56
+      - X: 39
+        Y: 56
+      - X: 40
+        Y: 56
+      - X: 41
+        Y: 56
+      - X: 37
+        Y: 57
+      - X: 38
+        Y: 57
+      - X: 39
+        Y: 57
+      - X: 40
+        Y: 57
+      - X: 41
+        Y: 57
+      - X: 37
+        Y: 58
+      - X: 38
+        Y: 58
+      - X: 39
+        Y: 58
+      - X: 40
+        Y: 58
+      - X: 41
+        Y: 58
+      Level: 5
+      SubRank: 1
+    - PosList:
+      - X: 14
+        Y: 26
+      - X: 15
+        Y: 26
+      - X: 16
+        Y: 26
+      - X: 17
+        Y: 26
+      - X: 18
+        Y: 26
+      - X: 19
+        Y: 26
+      - X: 12
+        Y: 27
+      - X: 13
+        Y: 27
+      - X: 14
+        Y: 27
+      - X: 15
+        Y: 27
+      - X: 16
+        Y: 27
+      - X: 17
+        Y: 27
+      - X: 18
+        Y: 27
+      - X: 19
+        Y: 27
+      - X: 20
+        Y: 27
+      - X: 21
+        Y: 27
+      - X: 22
+        Y: 27
+      - X: 23
+        Y: 27
+      - X: 24
+        Y: 27
+      - X: 25
+        Y: 27
+      - X: 26
+        Y: 27
+      - X: 12
+        Y: 28
+      - X: 13
+        Y: 28
+      - X: 14
+        Y: 28
+      - X: 15
+        Y: 28
+      - X: 16
+        Y: 28
+      - X: 17
+        Y: 28
+      - X: 18
+        Y: 28
+      - X: 19
+        Y: 28
+      - X: 20
+        Y: 28
+      - X: 21
+        Y: 28
+      - X: 22
+        Y: 28
+      - X: 23
+        Y: 28
+      - X: 24
+        Y: 28
+      - X: 25
+        Y: 28
+      - X: 26
+        Y: 28
+      - X: 27
+        Y: 28
+      - X: 28
+        Y: 28
+      - X: 29
+        Y: 28
+      - X: 12
+        Y: 29
+      - X: 13
+        Y: 29
+      - X: 14
+        Y: 29
+      - X: 15
+        Y: 29
+      - X: 16
+        Y: 29
+      - X: 17
+        Y: 29
+      - X: 18
+        Y: 29
+      - X: 19
+        Y: 29
+      - X: 20
+        Y: 29
+      - X: 21
+        Y: 29
+      - X: 22
+        Y: 29
+      - X: 23
+        Y: 29
+      - X: 24
+        Y: 29
+      - X: 25
+        Y: 29
+      - X: 26
+        Y: 29
+      - X: 27
+        Y: 29
+      - X: 28
+        Y: 29
+      - X: 29
+        Y: 29
+      - X: 12
+        Y: 30
+      - X: 13
+        Y: 30
+      - X: 14
+        Y: 30
+      - X: 15
+        Y: 30
+      - X: 16
+        Y: 30
+      - X: 17
+        Y: 30
+      - X: 18
+        Y: 30
+      - X: 19
+        Y: 30
+      - X: 20
+        Y: 30
+      - X: 21
+        Y: 30
+      - X: 22
+        Y: 30
+      - X: 23
+        Y: 30
+      - X: 24
+        Y: 30
+      - X: 25
+        Y: 30
+      - X: 26
+        Y: 30
+      - X: 27
+        Y: 30
+      - X: 28
+        Y: 30
+      - X: 29
+        Y: 30
+      - X: 12
+        Y: 31
+      - X: 13
+        Y: 31
+      - X: 14
+        Y: 31
+      - X: 15
+        Y: 31
+      - X: 16
+        Y: 31
+      - X: 17
+        Y: 31
+      - X: 18
+        Y: 31
+      - X: 19
+        Y: 31
+      - X: 20
+        Y: 31
+      - X: 21
+        Y: 31
+      - X: 22
+        Y: 31
+      - X: 23
+        Y: 31
+      - X: 24
+        Y: 31
+      - X: 25
+        Y: 31
+      - X: 26
+        Y: 31
+      - X: 27
+        Y: 31
+      - X: 28
+        Y: 31
+      - X: 29
+        Y: 31
+      - X: 10
+        Y: 32
+      - X: 11
+        Y: 32
+      - X: 12
+        Y: 32
+      - X: 13
+        Y: 32
+      - X: 14
+        Y: 32
+      - X: 15
+        Y: 32
+      - X: 16
+        Y: 32
+      - X: 17
+        Y: 32
+      - X: 18
+        Y: 32
+      - X: 19
+        Y: 32
+      - X: 20
+        Y: 32
+      - X: 21
+        Y: 32
+      - X: 22
+        Y: 32
+      - X: 23
+        Y: 32
+      - X: 24
+        Y: 32
+      - X: 25
+        Y: 32
+      - X: 26
+        Y: 32
+      - X: 27
+        Y: 32
+      - X: 28
+        Y: 32
+      - X: 29
+        Y: 32
+      - X: 10
+        Y: 33
+      - X: 11
+        Y: 33
+      - X: 12
+        Y: 33
+      - X: 13
+        Y: 33
+      - X: 14
+        Y: 33
+      - X: 15
+        Y: 33
+      - X: 16
+        Y: 33
+      - X: 17
+        Y: 33
+      - X: 18
+        Y: 33
+      - X: 19
+        Y: 33
+      - X: 20
+        Y: 33
+      - X: 21
+        Y: 33
+      - X: 22
+        Y: 33
+      - X: 23
+        Y: 33
+      - X: 24
+        Y: 33
+      - X: 25
+        Y: 33
+      - X: 26
+        Y: 33
+      - X: 27
+        Y: 33
+      - X: 28
+        Y: 33
+      - X: 29
+        Y: 33
+      - X: 10
+        Y: 34
+      - X: 11
+        Y: 34
+      - X: 12
+        Y: 34
+      - X: 13
+        Y: 34
+      - X: 14
+        Y: 34
+      - X: 15
+        Y: 34
+      - X: 16
+        Y: 34
+      - X: 17
+        Y: 34
+      - X: 18
+        Y: 34
+      - X: 19
+        Y: 34
+      - X: 20
+        Y: 34
+      - X: 21
+        Y: 34
+      - X: 22
+        Y: 34
+      - X: 23
+        Y: 34
+      - X: 24
+        Y: 34
+      - X: 25
+        Y: 34
+      - X: 26
+        Y: 34
+      - X: 27
+        Y: 34
+      - X: 28
+        Y: 34
+      - X: 29
+        Y: 34
+      - X: 10
+        Y: 35
+      - X: 11
+        Y: 35
+      - X: 12
+        Y: 35
+      - X: 13
+        Y: 35
+      - X: 14
+        Y: 35
+      - X: 15
+        Y: 35
+      - X: 16
+        Y: 35
+      - X: 17
+        Y: 35
+      - X: 18
+        Y: 35
+      - X: 19
+        Y: 35
+      - X: 20
+        Y: 35
+      - X: 21
+        Y: 35
+      - X: 22
+        Y: 35
+      - X: 23
+        Y: 35
+      - X: 24
+        Y: 35
+      - X: 25
+        Y: 35
+      - X: 26
+        Y: 35
+      - X: 27
+        Y: 35
+      - X: 28
+        Y: 35
+      - X: 29
+        Y: 35
+      - X: 10
+        Y: 36
+      - X: 11
+        Y: 36
+      - X: 12
+        Y: 36
+      - X: 13
+        Y: 36
+      - X: 14
+        Y: 36
+      - X: 15
+        Y: 36
+      - X: 16
+        Y: 36
+      - X: 17
+        Y: 36
+      - X: 18
+        Y: 36
+      - X: 19
+        Y: 36
+      - X: 20
+        Y: 36
+      - X: 21
+        Y: 36
+      - X: 22
+        Y: 36
+      - X: 23
+        Y: 36
+      - X: 24
+        Y: 36
+      - X: 25
+        Y: 36
+      - X: 26
+        Y: 36
+      - X: 27
+        Y: 36
+      - X: 28
+        Y: 36
+      - X: 29
+        Y: 36
+      - X: 11
+        Y: 37
+      - X: 12
+        Y: 37
+      - X: 13
+        Y: 37
+      - X: 14
+        Y: 37
+      - X: 15
+        Y: 37
+      - X: 16
+        Y: 37
+      - X: 17
+        Y: 37
+      - X: 18
+        Y: 37
+      - X: 19
+        Y: 37
+      - X: 20
+        Y: 37
+      - X: 21
+        Y: 37
+      - X: 22
+        Y: 37
+      - X: 23
+        Y: 37
+      - X: 24
+        Y: 37
+      - X: 25
+        Y: 37
+      - X: 26
+        Y: 37
+      - X: 27
+        Y: 37
+      - X: 28
+        Y: 37
+      - X: 29
+        Y: 37
+      - X: 11
+        Y: 38
+      - X: 12
+        Y: 38
+      - X: 13
+        Y: 38
+      - X: 14
+        Y: 38
+      - X: 15
+        Y: 38
+      - X: 16
+        Y: 38
+      - X: 17
+        Y: 38
+      - X: 18
+        Y: 38
+      - X: 19
+        Y: 38
+      - X: 20
+        Y: 38
+      - X: 21
+        Y: 38
+      - X: 22
+        Y: 38
+      - X: 23
+        Y: 38
+      - X: 24
+        Y: 38
+      - X: 25
+        Y: 38
+      - X: 26
+        Y: 38
+      - X: 27
+        Y: 38
+      - X: 28
+        Y: 38
+      - X: 29
+        Y: 38
+      - X: 11
+        Y: 39
+      - X: 12
+        Y: 39
+      - X: 13
+        Y: 39
+      - X: 14
+        Y: 39
+      - X: 15
+        Y: 39
+      - X: 16
+        Y: 39
+      - X: 17
+        Y: 39
+      - X: 18
+        Y: 39
+      - X: 19
+        Y: 39
+      - X: 20
+        Y: 39
+      - X: 21
+        Y: 39
+      - X: 22
+        Y: 39
+      - X: 23
+        Y: 39
+      - X: 24
+        Y: 39
+      - X: 25
+        Y: 39
+      - X: 26
+        Y: 39
+      - X: 27
+        Y: 39
+      - X: 28
+        Y: 39
+      - X: 29
+        Y: 39
+      - X: 11
+        Y: 40
+      - X: 12
+        Y: 40
+      - X: 13
+        Y: 40
+      - X: 14
+        Y: 40
+      - X: 15
+        Y: 40
+      - X: 16
+        Y: 40
+      - X: 17
+        Y: 40
+      - X: 18
+        Y: 40
+      - X: 19
+        Y: 40
+      - X: 20
+        Y: 40
+      - X: 21
+        Y: 40
+      - X: 22
+        Y: 40
+      - X: 23
+        Y: 40
+      - X: 24
+        Y: 40
+      - X: 25
+        Y: 40
+      - X: 26
+        Y: 40
+      - X: 27
+        Y: 40
+      - X: 28
+        Y: 40
+      - X: 29
+        Y: 40
+      - X: 11
+        Y: 41
+      - X: 12
+        Y: 41
+      - X: 13
+        Y: 41
+      - X: 14
+        Y: 41
+      - X: 15
+        Y: 41
+      - X: 16
+        Y: 41
+      - X: 17
+        Y: 41
+      - X: 18
+        Y: 41
+      - X: 19
+        Y: 41
+      - X: 20
+        Y: 41
+      - X: 21
+        Y: 41
+      - X: 22
+        Y: 41
+      - X: 23
+        Y: 41
+      - X: 24
+        Y: 41
+      - X: 25
+        Y: 41
+      - X: 26
+        Y: 41
+      - X: 27
+        Y: 41
+      - X: 28
+        Y: 41
+      - X: 29
+        Y: 41
+      - X: 11
+        Y: 42
+      - X: 12
+        Y: 42
+      - X: 13
+        Y: 42
+      - X: 14
+        Y: 42
+      - X: 15
+        Y: 42
+      - X: 16
+        Y: 42
+      - X: 17
+        Y: 42
+      - X: 18
+        Y: 42
+      - X: 19
+        Y: 42
+      - X: 20
+        Y: 42
+      - X: 21
+        Y: 42
+      - X: 22
+        Y: 42
+      - X: 23
+        Y: 42
+      - X: 24
+        Y: 42
+      - X: 25
+        Y: 42
+      - X: 26
+        Y: 42
+      - X: 11
+        Y: 43
+      - X: 12
+        Y: 43
+      - X: 13
+        Y: 43
+      - X: 14
+        Y: 43
+      - X: 15
+        Y: 43
+      - X: 16
+        Y: 43
+      - X: 17
+        Y: 43
+      - X: 18
+        Y: 43
+      - X: 19
+        Y: 43
+      - X: 20
+        Y: 43
+      - X: 21
+        Y: 43
+      - X: 22
+        Y: 43
+      - X: 23
+        Y: 43
+      - X: 24
+        Y: 43
+      - X: 25
+        Y: 43
+      - X: 26
+        Y: 43
+      - X: 11
+        Y: 44
+      - X: 12
+        Y: 44
+      - X: 13
+        Y: 44
+      - X: 14
+        Y: 44
+      - X: 15
+        Y: 44
+      - X: 16
+        Y: 44
+      - X: 17
+        Y: 44
+      - X: 18
+        Y: 44
+      - X: 19
+        Y: 44
+      - X: 20
+        Y: 44
+      - X: 21
+        Y: 44
+      - X: 22
+        Y: 44
+      - X: 23
+        Y: 44
+      - X: 24
+        Y: 44
+      - X: 25
+        Y: 44
+      - X: 26
+        Y: 44
+      - X: 9
+        Y: 45
+      - X: 10
+        Y: 45
+      - X: 11
+        Y: 45
+      - X: 12
+        Y: 45
+      - X: 13
+        Y: 45
+      - X: 14
+        Y: 45
+      - X: 15
+        Y: 45
+      - X: 16
+        Y: 45
+      - X: 17
+        Y: 45
+      - X: 18
+        Y: 45
+      - X: 19
+        Y: 45
+      - X: 20
+        Y: 45
+      - X: 21
+        Y: 45
+      - X: 22
+        Y: 45
+      - X: 23
+        Y: 45
+      - X: 24
+        Y: 45
+      - X: 25
+        Y: 45
+      - X: 26
+        Y: 45
+      - X: 9
+        Y: 46
+      - X: 10
+        Y: 46
+      - X: 11
+        Y: 46
+      - X: 12
+        Y: 46
+      - X: 13
+        Y: 46
+      - X: 15
+        Y: 46
+      - X: 16
+        Y: 46
+      - X: 17
+        Y: 46
+      - X: 18
+        Y: 46
+      - X: 19
+        Y: 46
+      - X: 20
+        Y: 46
+      - X: 21
+        Y: 46
+      - X: 22
+        Y: 46
+      - X: 23
+        Y: 46
+      - X: 24
+        Y: 46
+      - X: 25
+        Y: 46
+      - X: 26
+        Y: 46
+      - X: 9
+        Y: 47
+      - X: 10
+        Y: 47
+      - X: 11
+        Y: 47
+      - X: 12
+        Y: 47
+      - X: 13
+        Y: 47
+      - X: 15
+        Y: 47
+      - X: 16
+        Y: 47
+      - X: 17
+        Y: 47
+      - X: 18
+        Y: 47
+      - X: 19
+        Y: 47
+      - X: 20
+        Y: 47
+      - X: 21
+        Y: 47
+      - X: 22
+        Y: 47
+      - X: 23
+        Y: 47
+      - X: 24
+        Y: 47
+      - X: 25
+        Y: 47
+      - X: 26
+        Y: 47
+      - X: 20
+        Y: 48
+      - X: 21
+        Y: 48
+      - X: 22
+        Y: 48
+      - X: 23
+        Y: 48
+      - X: 24
+        Y: 48
+      - X: 25
+        Y: 48
+      - X: 26
+        Y: 48
+      - X: 20
+        Y: 49
+      - X: 21
+        Y: 49
+      - X: 22
+        Y: 49
+      - X: 23
+        Y: 49
+      - X: 24
+        Y: 49
+      - X: 25
+        Y: 49
+      - X: 26
+        Y: 49
+      - X: 26
+        Y: 50
+      - X: 22
+        Y: 51
+      - X: 23
+        Y: 51
+      - X: 24
+        Y: 51
+      - X: 25
+        Y: 51
+      - X: 26
+        Y: 51
+      - X: 22
+        Y: 52
+      - X: 23
+        Y: 52
+      - X: 24
+        Y: 52
+      - X: 25
+        Y: 52
+      - X: 22
+        Y: 53
+      - X: 23
+        Y: 53
+      - X: 24
+        Y: 53
+      - X: 25
+        Y: 53
+      Level: 7
+      SubRank: 1
+    - PosList:
+      - X: 30
+        Y: 28
+      - X: 31
+        Y: 28
+      - X: 32
+        Y: 28
+      - X: 33
+        Y: 28
+      - X: 34
+        Y: 28
+      - X: 30
+        Y: 29
+      - X: 31
+        Y: 29
+      - X: 32
+        Y: 29
+      - X: 33
+        Y: 29
+      - X: 34
+        Y: 29
+      - X: 30
+        Y: 30
+      - X: 31
+        Y: 30
+      - X: 32
+        Y: 30
+      - X: 33
+        Y: 30
+      - X: 34
+        Y: 30
+      - X: 35
+        Y: 30
+      - X: 36
+        Y: 30
+      - X: 37
+        Y: 30
+      - X: 38
+        Y: 30
+      - X: 39
+        Y: 30
+      - X: 40
+        Y: 30
+      - X: 30
+        Y: 31
+      - X: 31
+        Y: 31
+      - X: 32
+        Y: 31
+      - X: 33
+        Y: 31
+      - X: 34
+        Y: 31
+      - X: 35
+        Y: 31
+      - X: 36
+        Y: 31
+      - X: 37
+        Y: 31
+      - X: 38
+        Y: 31
+      - X: 39
+        Y: 31
+      - X: 40
+        Y: 31
+      - X: 30
+        Y: 32
+      - X: 31
+        Y: 32
+      - X: 32
+        Y: 32
+      - X: 33
+        Y: 32
+      - X: 34
+        Y: 32
+      - X: 35
+        Y: 32
+      - X: 36
+        Y: 32
+      - X: 37
+        Y: 32
+      - X: 38
+        Y: 32
+      - X: 39
+        Y: 32
+      - X: 40
+        Y: 32
+      - X: 30
+        Y: 33
+      - X: 31
+        Y: 33
+      - X: 32
+        Y: 33
+      - X: 33
+        Y: 33
+      - X: 34
+        Y: 33
+      - X: 35
+        Y: 33
+      - X: 36
+        Y: 33
+      - X: 37
+        Y: 33
+      - X: 38
+        Y: 33
+      - X: 39
+        Y: 33
+      - X: 40
+        Y: 33
+      - X: 30
+        Y: 34
+      - X: 31
+        Y: 34
+      - X: 37
+        Y: 34
+      - X: 38
+        Y: 34
+      - X: 39
+        Y: 34
+      - X: 40
+        Y: 34
+      - X: 30
+        Y: 35
+      - X: 38
+        Y: 35
+      - X: 39
+        Y: 35
+      - X: 40
+        Y: 35
+      - X: 30
+        Y: 36
+      - X: 38
+        Y: 36
+      - X: 39
+        Y: 36
+      - X: 40
+        Y: 36
+      - X: 30
+        Y: 37
+      - X: 38
+        Y: 37
+      - X: 39
+        Y: 37
+      - X: 30
+        Y: 38
+      - X: 38
+        Y: 38
+      - X: 39
+        Y: 38
+      - X: 30
+        Y: 39
+      - X: 38
+        Y: 39
+      - X: 39
+        Y: 39
+      - X: 30
+        Y: 40
+      - X: 31
+        Y: 40
+      - X: 37
+        Y: 40
+      - X: 38
+        Y: 40
+      - X: 39
+        Y: 40
+      - X: 40
+        Y: 40
+      - X: 30
+        Y: 41
+      - X: 31
+        Y: 41
+      - X: 32
+        Y: 41
+      - X: 33
+        Y: 41
+      - X: 34
+        Y: 41
+      - X: 35
+        Y: 41
+      - X: 36
+        Y: 41
+      - X: 37
+        Y: 41
+      - X: 38
+        Y: 41
+      - X: 39
+        Y: 41
+      - X: 30
+        Y: 42
+      - X: 31
+        Y: 42
+      - X: 32
+        Y: 42
+      - X: 33
+        Y: 42
+      - X: 34
+        Y: 42
+      - X: 35
+        Y: 42
+      - X: 36
+        Y: 42
+      - X: 37
+        Y: 42
+      - X: 38
+        Y: 42
+      Level: 10
+      SubRank: 1
+    - PosList:
+      - X: 32
+        Y: 34
+      - X: 33
+        Y: 34
+      - X: 34
+        Y: 34
+      - X: 35
+        Y: 34
+      - X: 36
+        Y: 34
+      - X: 31
+        Y: 35
+      - X: 32
+        Y: 35
+      - X: 33
+        Y: 35
+      - X: 34
+        Y: 35
+      - X: 35
+        Y: 35
+      - X: 36
+        Y: 35
+      - X: 37
+        Y: 35
+      - X: 31
+        Y: 36
+      - X: 32
+        Y: 36
+      - X: 33
+        Y: 36
+      - X: 34
+        Y: 36
+      - X: 35
+        Y: 36
+      - X: 36
+        Y: 36
+      - X: 37
+        Y: 36
+      - X: 31
+        Y: 37
+      - X: 32
+        Y: 37
+      - X: 33
+        Y: 37
+      - X: 34
+        Y: 37
+      - X: 35
+        Y: 37
+      - X: 36
+        Y: 37
+      - X: 37
+        Y: 37
+      - X: 31
+        Y: 38
+      - X: 32
+        Y: 38
+      - X: 33
+        Y: 38
+      - X: 34
+        Y: 38
+      - X: 35
+        Y: 38
+      - X: 36
+        Y: 38
+      - X: 37
+        Y: 38
+      - X: 31
+        Y: 39
+      - X: 32
+        Y: 39
+      - X: 33
+        Y: 39
+      - X: 34
+        Y: 39
+      - X: 35
+        Y: 39
+      - X: 36
+        Y: 39
+      - X: 37
+        Y: 39
+      - X: 32
+        Y: 40
+      - X: 33
+        Y: 40
+      - X: 34
+        Y: 40
+      - X: 35
+        Y: 40
+      - X: 36
+        Y: 40
+      Level: 10
+      SubRank: 1
+    DefUnlockedAreas: 00000000
+--- !u!114 &114372920208702427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20bcffdb98fd0749193243e11d891594, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114025901758691103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f10098c21cb5f33cf70a0fed0ad3315b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    DefUnlockedPosList:
+    - X: 24
+      Y: 24
+    UnlockAllPos: 0
+  CloudController: {fileID: 114470112387431263}
+  Ban: 0
+--- !u!114 &114985305603660343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2370db9f59a3a876b71b1dbf7c9c950, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    EnableSpawnGroundTypes: 0000000006000000
+    EnableSpawnEntityClassIds: 79190000
+--- !u!4 &4705390221481576
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730242686860875}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4336590748365959}
+  - {fileID: 4002669891404536}
+  m_Father: {fileID: 4099118695303065}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114977153420339851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730242686860875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba7f5330c3ed630e2f31d8535cea8c98, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  mECViews:
+  - rid: 7749467147186995220
+  - rid: 2706054701386302047
+  references:
+    version: 2
+    RefIds:
+    - rid: 2706054701386302047
+      type: {class: ECMapCharacterSpawnerView, ns:, asm: Assembly-CSharp}
+      data:
+        mMeMapCharacterExtendSupportPrefab: {fileID: 114256069497284392, guid: 68e41989a5017a94db8b410e4d45e0b0, type: 2}
+    - rid: 7749467147186995220
+      type: {class: ECMapView, ns:, asm: Assembly-CSharp}
+      data:
+        mMapInput: {fileID: 114161607090078389}
+--- !u!4 &4336590748365959
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724804207875695}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4705390221481576}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &65256069497284392
+BoxCollider:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724804207875695}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  m_Size: {x: 60, y: 60, z: 1}
+  m_Center: {x: -1, y: -1, z: 0.5}
+--- !u!114 &114161607090078389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724804207875695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd76ea9d5404f47788dcee0c335de85c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!4 &4002669891404536
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618682377417806}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4313026266067498}
+  - {fileID: 4632457200066912}
+  m_Father: {fileID: 4705390221481576}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114470112387431263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618682377417806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c73f6104834143e48d2d08b9792af530, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  CloudTemplate: {fileID: 212621510681728303}
+  DiffusionSpeed: 5
+  DisappearMat: {fileID: 2100000, guid: b342b4a9e19c0a64eb17d893b9a98605, type: 2}
+  CloudMat: {fileID: 2100000, guid: 10805fb1dd07e9e45956e0b036b8ea20, type: 2}
+  Cloud: {fileID: 23302127217294661}
+  CloudMaskMat: {fileID: 2100000, guid: 8642dcec9995f064c96900487dca585e, type: 2}
+--- !u!4 &4313026266067498
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703437598541787}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4002669891404536}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!212 &212621510681728303
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703437598541787}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -922319373
+  m_SortingLayer: 21
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: df63201a54a3de144be7fa1a64ed04aa, type: 2}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!4 &4632457200066912
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884547391421755}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 70, y: 70, z: 70}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4002669891404536}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!33 &33634108722742392
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884547391421755}
+  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &23302127217294661
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884547391421755}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 0
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 10805fb1dd07e9e45956e0b036b8ea20, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -922319373
+  m_SortingLayer: 21
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}

@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53a99a415498f190baa7f97972606dfa, type: 3}
+  m_Name: Dialog
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: dce9ddf05b47af849bc1d569aa32ea51, type: 2}
+  position: {x: 760, y: -120}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    - DialogItems
+    - DialogId
+    - Immediately
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 7f8f2364688ecb642b7d1e98f7b78b85, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: dde648fbbf7cfac458dfc4daa8da2862, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 2cbf809d5bcf5744f946bc700c1b8912, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: DialogItems
+      _node: {fileID: 11400000}
+      _typeQualifiedName: DialogItem[], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: DialogId
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Immediately
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 47
+  Entry: {}
+  Exit: {}
+  DialogId: 3
+  DialogItems: []
+  AutoCloseDialog: 1
+  AutoPlayConfig:
+    IsAutoPlay: 0
+    AutoPlayWaitTime: 0
+    AutoPlayDura: 0
+  IsHideOtherUI: 1
+  IsNeedMoveCamera: 1
+  DialogVariantType: 0
+  Immediately: 0

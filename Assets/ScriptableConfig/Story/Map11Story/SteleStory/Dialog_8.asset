@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53a99a415498f190baa7f97972606dfa, type: 3}
+  m_Name: Dialog
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: a1bdad122ea29c34fb60ce8eda2c73e1, type: 2}
+  position: {x: 1160, y: -24}
+  ports:
+    keys:
+    - DialogId
+    - DialogItems
+    - Immediately
+    - Entry
+    - Exit
+    values:
+    - _fieldName: DialogId
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: DialogItems
+      _node: {fileID: 11400000}
+      _typeQualifiedName: DialogItem[], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Immediately
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Options 1
+        node: {fileID: 11400000, guid: bc37802822f61ee48a3a161281ecede1, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: e6cda8dbdb5235843997c22a3988ccac, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 33
+  Entry: {}
+  Exit: {}
+  DialogId: 2
+  DialogItems: []
+  AutoCloseDialog: 1
+  AutoPlayConfig:
+    IsAutoPlay: 0
+    AutoPlayWaitTime: 0
+    AutoPlayDura: 0
+  IsHideOtherUI: 1
+  IsNeedMoveCamera: 1
+  DialogVariantType: 0
+  Immediately: 0

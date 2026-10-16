@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: MusicTianYiStop
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 9a647ad0c9f00c048b0743321a6fc21c, type: 2}
+  - {fileID: 11400000, guid: 20ea54e8ca74ba4408d8202744f10ba6, type: 2}
+  - {fileID: 11400000, guid: 4a421c5d8964c8e49a9317f2450388dd, type: 2}
+  - {fileID: 11400000, guid: 144e049a7e5d5104092e55a08f0bae2a, type: 2}
+  - {fileID: 11400000, guid: 3006feb9e2ce6ba4cba1ca4ea40f1515, type: 2}
+  NodeIdRecoder: 53

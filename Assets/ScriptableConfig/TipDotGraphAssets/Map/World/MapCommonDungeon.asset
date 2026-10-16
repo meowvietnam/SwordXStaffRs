@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: MapCommonDungeon
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 1ff048d59f4c53b489800d64ba6bb414, type: 2}
+  - {fileID: 11400000, guid: 9f828ba7d15c97c45aeabefa2f3756a9, type: 2}
+  - {fileID: 11400000, guid: 74db96781466c09459f5fcb713a1d3bc, type: 2}
+  - {fileID: 11400000, guid: b8c2520fcf9c92d4bae1050ef73fc21a, type: 2}
+  - {fileID: 11400000, guid: 421199f033eb79d41a6e4bda0315371b, type: 2}
+  - {fileID: 11400000, guid: 5dff591910d1e644dad91024af78073e, type: 2}
+  - {fileID: 11400000, guid: 3fcf72202cfe1da4e8f5bbae6ee790d1, type: 2}
+  Type: 1
+  Scope: 2

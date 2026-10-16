@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: ChallengeRegionLeave
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: d51a71c596c2fe846829cd48ac42ba1b, type: 2}
+  - {fileID: 11400000, guid: 0576ad90c8659f64d8edfc615006e135, type: 2}
+  - {fileID: 11400000, guid: f73950bbf619dd3438cfacde5159aa3e, type: 2}
+  - {fileID: 11400000, guid: 47241739ed0096145ad09976e94f02a9, type: 2}
+  - {fileID: 11400000, guid: 5bf7290bff57830408b065f17b8a7a52, type: 2}
+  - {fileID: 11400000, guid: 9f5bfc1bf01bf6449b5df87cc535ea03, type: 2}
+  - {fileID: 11400000, guid: d3062129be07e0e4089f56695e1b8d87, type: 2}
+  - {fileID: 11400000, guid: b91a353b2c290d84ba3be297895492ff, type: 2}
+  - {fileID: 11400000, guid: 8584d9ae09ed0a3409c896f20ea07db8, type: 2}
+  NodeIdRecoder: 10

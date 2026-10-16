@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: TongTianTowerLeave
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: ba1f2df47544148479327dcd529b74a2, type: 2}
+  - {fileID: 11400000, guid: b1531a3fd4973ae4c908b984b5bbcb10, type: 2}
+  - {fileID: 11400000, guid: db447bfc1adde42429fb435ff298499e, type: 2}
+  - {fileID: 11400000, guid: f6827410c4e4f8c4598dd6f12911e862, type: 2}
+  - {fileID: 11400000, guid: 30f5edbd62d8d5042b658743b625e4ce, type: 2}
+  - {fileID: 11400000, guid: 048fef1432091574aa7e322a1e9d22ef, type: 2}
+  - {fileID: 11400000, guid: f906bdfa2bc433f49834511b15a6dbc3, type: 2}
+  - {fileID: 11400000, guid: e4b18b7c814cbe5488ab6286435ed9f9, type: 2}
+  - {fileID: 11400000, guid: 13a23786816c68f4092119cda5d51c4f, type: 2}
+  - {fileID: 11400000, guid: 793da1aef8b5d734abfdbff5e13026af, type: 2}
+  NodeIdRecoder: 13

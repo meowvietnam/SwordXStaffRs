@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: AfterSmashParu
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 094aa6f095fe11c4c951ed80adfef398, type: 2}
+  - {fileID: 11400000, guid: 3ed8fd2ca4774f547aad07db6961dfac, type: 2}
+  - {fileID: 11400000, guid: f8bb98152e75d7746b12543df9309da7, type: 2}
+  - {fileID: 11400000, guid: 45c2978094c693b4c97951209f388858, type: 2}
+  - {fileID: 11400000, guid: d7c3003c47ff6f646bcc4672c47cb00e, type: 2}
+  - {fileID: 11400000, guid: a781e5a98379182479023e5ca5f841cd, type: 2}
+  - {fileID: 11400000, guid: b96826fa0d45f7542af4deceda878a06, type: 2}
+  - {fileID: 11400000, guid: 0d8f564b5321d8a4caa09daccf5156bc, type: 2}
+  - {fileID: 11400000, guid: e2a98946469780240a5156b23f389790, type: 2}
+  - {fileID: 11400000, guid: 900d4aba5f2ba314684363fc0749e8cd, type: 2}
+  - {fileID: 11400000, guid: b4e91e4f48649c248828badca311882d, type: 2}
+  - {fileID: 11400000, guid: 32b8d7d92332c2b4d90cf04afcc39b94, type: 2}
+  - {fileID: 11400000, guid: 383680346e97c6d40a67a9f94bb945f2, type: 2}
+  NodeIdRecoder: 60

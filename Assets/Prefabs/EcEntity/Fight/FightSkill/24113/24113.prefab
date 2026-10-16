@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  m_Layer: 0
+  m_Name: 24113
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a09bba1a531cae571bfe36ac392c6a3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  myContainer: {fileID: 0}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7440839627eec2e87b98ac9a08762b29, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    ActionType: 50
+  myEffect: {fileID: 0}
+  myEffectStopOnDestroy: 0
+  myEndEffect: {fileID: 0}
+  myEndEffectStopOnDestroy: 0
+  PlayOnStart: 1
+  Duration: -1
+  LoopEffectPlayable: {fileID: 0}
+  LoopEffectPlayableIsMutext: 0
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2aa14ffa73df35770037e005ed366597, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    RoundTarget: 2
+    DurationRound: 2
+    RoundUpdateTiming: 1
+    RemoveAtRoundTargetDestroy: 0
+    ElementType: 0
+    ActionBehOfSameStatus: 1
+    StatusType: 2
+    CanDispersed: 1
+    IsOpenStack: 0
+    InitStackCount: 1
+    AddStackedCount: 1
+    MaxStackedCount: 0
+    IsAddDurationRound: 0
+    MaxAddDurationRound: 100
+    ScalePropWhenChangeStacked: 0
+    StatusSourceType: 1
+    ApplyIgnoreResilience: 0
+    CheckTriggerLimitActions: 1
+    AI:
+      MoreHit: 0
+    ForbiddenOnApplicatorDie: 0
+    StackRoundCondition: 0
+    StackCountCondition: 0
+    IsResetDurationWhenStack: 0
+  myPlayablePrefab: {fileID: 1709254077376921, guid: fd00502d38a02db40ae179cbebd7f463, type: 2}
+  StackedPlayablePrefab: {fileID: 0}
+  StackPlayableMap: []
+  ShowSpriteAbovePlayer: 1
+  InvokePlayable: {fileID: 0}
+  StackPlayable: {fileID: 0}
+  MasterCastPlayable: {fileID: 0}
+  IsIconShowStatusRoundReplaceStack: 0
+  IsIconShowCustomCount: 0
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 832a9d74f516130217ca770cc41d13e8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    StatusReplacePropertyValues: []
+    TransitionPropCfgs: []
+    MutexByBetter: 0

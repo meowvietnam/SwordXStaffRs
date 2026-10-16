@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc6c6051918a7063bde205bbde8b3b4, type: 3}
+  m_Name: Dialog Item
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: e69141edf152a9a4e8ba00701010a35f, type: 2}
+  position: {x: 1224, y: 8}
+  ports:
+    keys:
+    - Params
+    - Output
+    - Params 0
+    values:
+    - _fieldName: Params
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Output
+      _node: {fileID: 11400000}
+      _typeQualifiedName: DialogItem, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: DialogItems
+        node: {fileID: 11400000, guid: ede51682e40d66e45b5609d9469c1187, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Params 0
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections:
+      - fieldName: Count
+        node: {fileID: 11400000, guid: 1c64d2316c67c454f8cfe0e85c89ba86, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 1
+  NodeId: 46
+  DialogId: 2
+  Order: 0
+  Params:
+  - 
+  Output:
+    Order: 0
+    Content:

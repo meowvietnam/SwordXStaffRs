@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6f2c5629756afce1bc179c97f4bf8a5, type: 3}
+  m_Name: Query Story Count
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: a4c1e6821c16a91449c3b036fa33cb42, type: 2}
+  position: {x: -472, y: 184}
+  ports:
+    keys:
+    - Count
+    values:
+    - _fieldName: Count
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections:
+      - fieldName: Origin
+        node: {fileID: 11400000, guid: a11ab975762202848bb5f8c2be608741, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 14
+  StoryName: NPCGiveTask
+  Count: 0

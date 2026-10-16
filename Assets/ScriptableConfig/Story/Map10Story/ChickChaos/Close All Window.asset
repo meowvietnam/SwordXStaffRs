@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf896d26fdb9110ba4b64c4f22a7cc6d, type: 3}
+  m_Name: Close All Window
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 0bf3a4a15bb5cd54a8a9d8987d7b913f, type: 2}
+  position: {x: -456, y: 744}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 87142c6c3ac78ac4d9aeefbf5bfe27c8, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 0f1768a7c9a2ddb41ad055a04dc5cadc, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 38
+  Entry: {}
+  Exit: {}
+  ExcludeWindowPrefab:
+    mWindowPath: ConfirmDialog/WorldCharacterDyingConfirmDialog
+    mPrefabGUID: f637275e4700002448f16469b38bb021
+  Instant: 0

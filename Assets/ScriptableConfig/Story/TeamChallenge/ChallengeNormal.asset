@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: ChallengeNormal
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 7257efee236068c40a52995bfc820935, type: 2}
+  - {fileID: 11400000, guid: 347d0080d395f57498de2cc4b600b44d, type: 2}
+  - {fileID: 11400000, guid: 6221b9f2767745743bc876cb23eb24b2, type: 2}
+  - {fileID: 11400000, guid: 137baa25ab2573144811291956072407, type: 2}
+  - {fileID: 11400000, guid: bbc2fdfbbcfa6ff428259a7250c1c5f6, type: 2}
+  - {fileID: 11400000, guid: e893eace58878e142aaf5424cec45538, type: 2}
+  - {fileID: 11400000, guid: 39df28277d4178d46b4e5ec253196420, type: 2}
+  - {fileID: 11400000, guid: 92fbc8a0d965a8d47810593e6c18131c, type: 2}
+  - {fileID: 11400000, guid: b646898ae8656ad4ca6c6df3b272a80e, type: 2}
+  NodeIdRecoder: 84

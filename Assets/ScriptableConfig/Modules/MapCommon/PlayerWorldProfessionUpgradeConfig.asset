@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6886b52cf1e5736f877cf5f7271cd7d1, type: 3}
+  m_Name: PlayerWorldProfessionUpgradeConfig
+  m_EditorClassIdentifier:
+  Playable: {fileID: 1709254077376921, guid: 92173dc49f6a59f47af82b9aa5be0e27, type: 2}
+  SwitchClothesTime: 3.5
+  AllTime: 5
+  UseStoryProfession: 00000000
+  StoryName: ProfessionUpgrade

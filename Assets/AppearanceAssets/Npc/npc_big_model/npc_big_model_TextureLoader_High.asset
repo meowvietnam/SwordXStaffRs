@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c4d867ed77ca8b9e9b0677ee741a0be, type: 3}
+  m_Name: npc_big_model_TextureLoader_High
+  m_EditorClassIdentifier:
+  atlasAsset: {fileID: 11400000, guid: 7f19249a61f727e4fa2731c6184d743c, type: 2}
+  skeletonDataAsset: {fileID: 0}
+  maxPlaceholderSize: 128
+  unloadAfterSecondsUnused: 60
+  placeholderMap:
+  - placeholderTexture: {fileID: 2800000, guid: 9f413255f80ff1e40aa6ee01145a3bb4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: de0cdacd5fa602a48bfa1a1a823c7600
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 36e9f622ef7d204458a8b8193cea8fb8, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: b395eac636b9444529a3a0e3b7c3efa6
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 5ee7e1eea7ebcc24b8475eb6e12e0676, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5dc94ffd5af5f4e46ab20fcff0730451
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d292eeada329a8241a68f19c0ea48da3, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 2fc5e9cfa1d50f64ab64621bc9a1d15b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: c88a2f48c8a58194bb752cacc2e0ce6d, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 94575226c504e3441af21e38f78ac02f
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: ea32bd260e21a3f4ea2c829db73e043b, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 5e2ca5d1889c1f748aa1e26b3c1a348d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: f0b8ef81fd35d974cb8239776c06ceed, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 19a5298d717e24ce4b219fe476e5a778
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 2cbdd8fa5f040f041bad7abd77748575, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: e9c221cc5e0aa884fa2c13f0b63701e2
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 8cc8ba358b531fe4dae0a9eb6fe62377, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 76192e1438582b64a8d30a4192fe741b
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: d2afb507bad26044987a06a05c9e86c4, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9e186e3693dcf1e489e4abc52691530d
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 66bb3a6e6ac2f7040903a47cfd5309e9, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 9a9126de7401f4e48b9b5783acae83df
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 6a6676773a6ed3d4ea26f662646cb4f6, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 31938cb8b68574ee18bebde84cf24987
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 7a76ead6455a57549b94496228c4cf94, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: dd3b7bbb49ecc9a4d8822d1c52039a49
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: a6bf8149126445f49bd706b9a8df7809, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 75636fe7f0969bc43bf2d188d11fd082
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  - placeholderTexture: {fileID: 2800000, guid: 96d7edea478d4e143ab07d767db3e1eb, type: 3}
+    targetTextureReference:
+      AssetReference:
+        mAssetGuid: 356df28ff5f23234683c2a043ad7cf42
+    dyeTextureReference:
+      AssetReference:
+        mAssetGuid:
+  LevelOfResolution: 2
+  PlaceholderPath: Atlas/Placeholder
+  TargetTexturePath: Atlas/High
+  DyeTexturePath:

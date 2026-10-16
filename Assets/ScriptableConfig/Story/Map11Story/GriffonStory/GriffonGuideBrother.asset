@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: GriffonGuideBrother
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 5741e6be2a3bb5a4a967039de684a675, type: 2}
+  - {fileID: 11400000, guid: 9f452e6daeaed0443a45e4954c151c2b, type: 2}
+  - {fileID: 11400000, guid: f9f970e3a82cdd34f9aa9a3be3d53078, type: 2}
+  - {fileID: 11400000, guid: 070d1d625aeb8dc42ab4fa4220d708bd, type: 2}
+  - {fileID: 11400000, guid: faa42637de32f6b4b814fc56058dd885, type: 2}
+  NodeIdRecoder: 27

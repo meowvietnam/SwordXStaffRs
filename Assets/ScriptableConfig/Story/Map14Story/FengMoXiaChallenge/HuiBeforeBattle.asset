@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: HuiBeforeBattle
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 5359ab15090774b4984434cb39583f4c, type: 2}
+  - {fileID: 11400000, guid: a00475fdb88e66a41a9b08c50f0cd73d, type: 2}
+  - {fileID: 11400000, guid: f4dcf2f71c361914e9df27c6ef013baa, type: 2}
+  - {fileID: 11400000, guid: 1c80ed7d67513fb4a8861cb9932049f4, type: 2}
+  - {fileID: 11400000, guid: c4b5e730a971ebc49a8482f45b1586f6, type: 2}
+  - {fileID: 11400000, guid: 5d3707ceb2962dd4687c692c83331ac8, type: 2}
+  - {fileID: 11400000, guid: daf9cb50bf6611c49844379e38a29a92, type: 2}
+  - {fileID: 11400000, guid: d91ce8f45f213494586abb1d61c31a11, type: 2}
+  - {fileID: 11400000, guid: c4a8a5cfbc1071f4ba6aaef8c42945ce, type: 2}
+  - {fileID: 11400000, guid: 531b0a22782a8444b931a69b575f5b34, type: 2}
+  - {fileID: 11400000, guid: 57a753d042ab3f04ab6a7b085af3b9aa, type: 2}
+  - {fileID: 11400000, guid: ac445f73fbd8e8544bcb16be4fd32169, type: 2}
+  - {fileID: 11400000, guid: 1d2e594475da4b648857758a4963aedf, type: 2}
+  - {fileID: 11400000, guid: cdb3203587dfead45871d5e6b004806f, type: 2}
+  - {fileID: 11400000, guid: 4fca4fdf11c4c7c439630faf1f53111a, type: 2}
+  - {fileID: 11400000, guid: 2ccc1f1f354e1184b886c8fce0875016, type: 2}
+  - {fileID: 11400000, guid: f1dae99e2af833a46af91234f2defe7c, type: 2}
+  - {fileID: 11400000, guid: b732d2dbfb7874e4c8b2158eeda92295, type: 2}
+  - {fileID: 11400000, guid: 66224e5b7aefa7b4498539f243399948, type: 2}
+  NodeIdRecoder: 23

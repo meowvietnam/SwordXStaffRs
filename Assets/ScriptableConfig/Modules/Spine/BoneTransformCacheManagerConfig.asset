@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ff46c01b98ccaddd2ac8157aa1dad49, type: 3}
+  m_Name: BoneTransformCacheManagerConfig
+  m_EditorClassIdentifier:
+  MaleSkeletonDataAsset: {fileID: 11400000, guid: cab28d9758888f042a3c1bf17477b297, type: 2}
+  FemaleSkeletonDataAsset: {fileID: 11400000, guid: a172700553eade84ab65d3a41f9f1927, type: 2}
+  MaleAnimClipList:
+  - {fileID: 7400000, guid: c4be4f8feb0e9e6458c42dabf90c1aa7, type: 2}
+  - {fileID: 7400000, guid: 0753abe6bf95f8e43bf74263c67ec08a, type: 2}
+  FemaleAnimClipList:
+  - {fileID: 7400000, guid: 38cb2a38693eec84fb951616c6f636ac, type: 2}
+  - {fileID: 7400000, guid: cc971f4de2cae994ca13de51e738add8, type: 2}

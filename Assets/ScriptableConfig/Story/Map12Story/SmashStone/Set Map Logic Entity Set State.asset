@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6855b49eb12fe6b5de1872ed5395c877, type: 3}
+  m_Name: Set Map Logic Entity Set State
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 56a476b38c9d0a149a39c01d36c7e025, type: 2}
+  position: {x: -920, y: 248}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: ae1ca1b4629df274cbbc2d741ef73bf7, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: acb44a35ae9ed074c93959a2e4f5e0e4, type: 2}
+        reroutePoints: []
+      - fieldName: True
+        node: {fileID: 11400000, guid: acb44a35ae9ed074c93959a2e4f5e0e4, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 0e43e5ddc95af0f408efa7e235fa8b07, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 26
+  Entry: {}
+  Exit: {}
+  MapLoEntTagDatas:
+  - LoEntTag: 米特_告别
+    State: -1
+  - LoEntTag: 卡尔_告别
+    State: -1
+  - LoEntTag: 妮娜_告别
+    State: -1
+  - LoEntTag: 梅克娜_告别
+    State: -1
+  - LoEntTag: 帕鲁_告别
+    State: -1
+  EndAsStoryFinish: 1

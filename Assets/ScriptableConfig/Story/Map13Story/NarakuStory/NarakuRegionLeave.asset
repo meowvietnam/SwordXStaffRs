@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: NarakuRegionLeave
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 023826d75aa1f8047b21495e6563fd03, type: 2}
+  - {fileID: 11400000, guid: ce8d1017ce59bcd418fca6f594d753d6, type: 2}
+  - {fileID: 11400000, guid: 2138a8f5bf470d048a823e55871b93ef, type: 2}
+  - {fileID: 11400000, guid: 836bb89f67efcf2429093b375e99b5f4, type: 2}
+  - {fileID: 11400000, guid: 346107bb2f8dfc64397d5e25ecf5c360, type: 2}
+  - {fileID: 11400000, guid: e7455cb887090a54a864a2aef8b9ce89, type: 2}
+  - {fileID: 11400000, guid: 3d3481b47b6da5a45b65274276deb3e7, type: 2}
+  - {fileID: 11400000, guid: 1334a19af911a694cafa5c5acac57c4a, type: 2}
+  - {fileID: 11400000, guid: 7be90098e1b76d34baad3cbcbd6a8ba1, type: 2}
+  NodeIdRecoder: 23

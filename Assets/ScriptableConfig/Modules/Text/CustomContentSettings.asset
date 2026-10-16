@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1345776439, guid: aaa4cabc8380761bc11240a16447975f, type: 3}
+  m_Name: CustomContentSettings
+  m_EditorClassIdentifier:
+  mLanguageCharactersAssetList:
+  - LanguageType: 0
+    CharactersAsset:
+      mAssetGuid: 366b7fb6f251a70459f751d0fc324b65
+  - LanguageType: 1
+    CharactersAsset:
+      mAssetGuid: 366b7fb6f251a70459f751d0fc324b65
+  - LanguageType: 2
+    CharactersAsset:
+      mAssetGuid: 13eb4b205bab6b34295e5ec2f06e4dc5
+  - LanguageType: 3
+    CharactersAsset:
+      mAssetGuid: b6207dd3b87953c4b83f35d1fafd40d5
+  - LanguageType: 4
+    CharactersAsset:
+      mAssetGuid: 329eecdf65d958949a319da691e3e99a
+  - LanguageType: 5
+    CharactersAsset:
+      mAssetGuid: 13eb4b205bab6b34295e5ec2f06e4dc5
+  - LanguageType: 6
+    CharactersAsset:
+      mAssetGuid: 13eb4b205bab6b34295e5ec2f06e4dc5
+  - LanguageType: 7
+    CharactersAsset:
+      mAssetGuid: 13eb4b205bab6b34295e5ec2f06e4dc5
+  - LanguageType: 8
+    CharactersAsset:
+      mAssetGuid: 13eb4b205bab6b34295e5ec2f06e4dc5
+  - LanguageType: 9
+    CharactersAsset:
+      mAssetGuid: 13eb4b205bab6b34295e5ec2f06e4dc5
+  mDefaultCharactersAsset:
+    mAssetGuid: 366b7fb6f251a70459f751d0fc324b65

@@ -1,0 +1,216 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdb8402c2c6376ea2066aee8fd1429d3, type: 3}
+  m_Name: GameDropAllocationHandlerConfig
+  m_EditorClassIdentifier:
+  DefaultIgnoreItemsConfig:
+    IgnoreItemsIds: 32000000d8a40000
+    IgnoreItemsTypes: 6f00000070000000
+  AllIgnoreItemsConfig:
+    IgnoreItemsIds: 32000000d8a40000
+    IgnoreItemsTypes:
+  StageIgnoreItemsConfigs: []
+  MonsterDropWeightConfigs:
+  - MonsterType: 4
+    Weight: 2000
+  - MonsterType: 3
+    Weight: 1000
+  - MonsterType: 2
+    Weight: 500
+  - MonsterType: 1
+    Weight: 100
+  DropItemEffectInfoConfigs:
+  - Quality: 1
+    Go: {fileID: 1709254077376921, guid: cec10baba8bd9d845979dcd769867f6a, type: 2}
+  - Quality: 2
+    Go: {fileID: 1709254077376921, guid: b75a730c70db508498533c5e45139bce, type: 2}
+  - Quality: 3
+    Go: {fileID: 1709254077376921, guid: 6530dc4c92acb9943a33fe61c7d16917, type: 2}
+  - Quality: 4
+    Go: {fileID: 1709254077376921, guid: 61ad11ae65b0ad643b9561908bf88dff, type: 2}
+  - Quality: 5
+    Go: {fileID: 1709254077376921, guid: ccbbb6a727e94b349b04dae372b498a6, type: 2}
+  NotMergeItemIds:
+  NotMergeTypes: 010000002c01000091010000
+  ItemIdSplitDropConfigs:
+  - ClassId: 1
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 800
+        StartRankNeedRate: 1.5
+        UseRate: 0.5
+        OverrideSprite: {fileID: 21300000, guid: a3e6da3f8dfac674181daece3ba741ab, type: 2}
+        OverrideQuality: 2
+      - RankNeedCount: 200
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 21300000, guid: 0cc7f3563b522b24aa0fc835b71e3d83, type: 2}
+        OverrideQuality: 1
+      IsSort: 0
+  - ClassId: 2
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 800
+        StartRankNeedRate: 2.5
+        UseRate: 0.35
+        OverrideSprite: {fileID: 21300000, guid: f97ac52a3f48a6b478b97a3209cbd156, type: 2}
+        OverrideQuality: 5
+      - RankNeedCount: 200
+        StartRankNeedRate: 1.5
+        UseRate: 0.5
+        OverrideSprite: {fileID: 21300000, guid: 300972b3d2990104bbbe70f79b452179, type: 2}
+        OverrideQuality: 4
+      - RankNeedCount: 50
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 21300000, guid: 5984a78df77e3914ebe047fe7e6c9a8b, type: 2}
+        OverrideQuality: 3
+      IsSort: 0
+  - ClassId: 41020
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 10
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 0}
+        OverrideQuality: 0
+      IsSort: 0
+  - ClassId: 41021
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 10
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 0}
+        OverrideQuality: 0
+      IsSort: 0
+  - ClassId: 41300
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 640
+        StartRankNeedRate: 2.5
+        UseRate: 0.35
+        OverrideSprite: {fileID: 21300000, guid: 49faa9d88eca1124abd92e9865ba89cc, type: 2}
+        OverrideQuality: 3
+      - RankNeedCount: 160
+        StartRankNeedRate: 1.5
+        UseRate: 0.5
+        OverrideSprite: {fileID: 21300000, guid: 8378c18954d552a42b48c80df27efffe, type: 2}
+        OverrideQuality: 2
+      - RankNeedCount: 40
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 21300000, guid: e0fdca7d65ef2d244ae210e511335487, type: 2}
+        OverrideQuality: 1
+      IsSort: 0
+  - ClassId: 41301
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 640
+        StartRankNeedRate: 2.5
+        UseRate: 0.35
+        OverrideSprite: {fileID: 21300000, guid: 6da5dd0cd17d06a448c28d3618825f43, type: 2}
+        OverrideQuality: 4
+      - RankNeedCount: 160
+        StartRankNeedRate: 1.5
+        UseRate: 0.5
+        OverrideSprite: {fileID: 21300000, guid: 5097cf9bf692d2c4f8b7cd542e630ce3, type: 2}
+        OverrideQuality: 3
+      - RankNeedCount: 40
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 21300000, guid: 6510a9e1d734b2d4ca436b365a963266, type: 2}
+        OverrideQuality: 2
+      IsSort: 0
+  - ClassId: 41400
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 560
+        StartRankNeedRate: 2.5
+        UseRate: 0.35
+        OverrideSprite: {fileID: 21300000, guid: a1a99ef991fdb0141bf7fcfe721df687, type: 2}
+        OverrideQuality: 3
+      - RankNeedCount: 140
+        StartRankNeedRate: 1.5
+        UseRate: 0.5
+        OverrideSprite: {fileID: 21300000, guid: 9faae9f104cd42f4a8a74e2fa8fc60ff, type: 2}
+        OverrideQuality: 2
+      - RankNeedCount: 35
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 21300000, guid: 3cffe52c364f9c74fbf7ac25eddacb15, type: 2}
+        OverrideQuality: 1
+      IsSort: 0
+  ItemTypeSplitDropConfigs:
+  - ItemType: 1
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 40
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 0}
+        OverrideQuality: 0
+      IsSort: 0
+  - ItemType: 410
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 1
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 0}
+        OverrideQuality: 0
+      IsSort: 0
+  - ItemType: 316
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 10
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 0}
+        OverrideQuality: 0
+      IsSort: 0
+  - ItemType: 401
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 5
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 0}
+        OverrideQuality: 0
+      IsSort: 0
+  - ItemType: 105
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 3
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 0}
+        OverrideQuality: 0
+      IsSort: 0
+  - ItemType: 324
+    SplitDropConfig:
+      DropRankConfig:
+      - RankNeedCount: 3
+        StartRankNeedRate: 0
+        UseRate: 1
+        OverrideSprite: {fileID: 0}
+        OverrideQuality: 0
+      IsSort: 0
+  DefaultSplitDropConfig:
+    DropRankConfig:
+    - RankNeedCount: 1
+      StartRankNeedRate: 0
+      UseRate: 1
+      OverrideSprite: {fileID: 0}
+      OverrideQuality: 0
+    IsSort: 0
+  MonsterDropItemUseStage: 0b0000000c0000000d0000000e000000

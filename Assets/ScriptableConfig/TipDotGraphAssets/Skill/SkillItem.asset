@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: SkillItem
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: dfbd8e90d8c14ce4e8ac45b096885a84, type: 2}
+  - {fileID: 11400000, guid: 705eb5ddc866105418b3e9cb64150d26, type: 2}
+  - {fileID: 11400000, guid: 119ccafbc3cad2e41909212f651c5af0, type: 2}
+  - {fileID: 11400000, guid: 452a0cb6332875c4a9040f6c836afac2, type: 2}
+  - {fileID: 11400000, guid: 9059117fe11caaf4f969991f7503a20b, type: 2}
+  Type: 1
+  Scope: 0

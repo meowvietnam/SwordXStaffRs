@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: ChallengeTeamUp
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: d4ee6d5c30b5ea84e8b4251732d20af5, type: 2}
+  - {fileID: 11400000, guid: 9708d3fb00d58db4a90949b37efd492d, type: 2}
+  - {fileID: 11400000, guid: daa02a78103e6454f880e6b4b3b1e8e4, type: 2}
+  - {fileID: 11400000, guid: 688ff4af179f3064eab444f7c41cfae2, type: 2}
+  - {fileID: 11400000, guid: 931bdfc4cbcaacf418cfb4d9977927d6, type: 2}
+  NodeIdRecoder: 33

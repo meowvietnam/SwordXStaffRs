@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: AbyssalFortressForbid
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 6f095c2bad80e1144a80cb9f5ee91ae5, type: 2}
+  - {fileID: 11400000, guid: b96f90c5946bd7f499cb3a24f15e104d, type: 2}
+  - {fileID: 11400000, guid: ffbfe9e0df6cf4b439b7d720b644c5c5, type: 2}
+  - {fileID: 11400000, guid: d636ff51d6f870d49885bfb2aafb99cf, type: 2}
+  - {fileID: 11400000, guid: bb78bacacc4039a41abc4be9ac9d1386, type: 2}
+  - {fileID: 11400000, guid: 75f492a00dd686a48958b6bc228811af, type: 2}
+  - {fileID: 11400000, guid: c93bf883e477b0c4ebae7fdb3c55156a, type: 2}
+  - {fileID: 11400000, guid: 1eebe08f8b5f9604aa48337c32c92316, type: 2}
+  - {fileID: 11400000, guid: deb2dc737e2eae44792895d0ed0d7243, type: 2}
+  NodeIdRecoder: 9

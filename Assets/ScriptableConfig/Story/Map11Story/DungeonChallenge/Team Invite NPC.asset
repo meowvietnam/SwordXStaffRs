@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9609301fd2feb6809871a9325c970302, type: 3}
+  m_Name: Team Invite NPC
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 6fe5c8f4a57abfb4383b8a07907f2f85, type: 2}
+  position: {x: 1240, y: 1416}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: e2fd785d4a3c8b446b558542b0990b2a, type: 2}
+        reroutePoints: []
+      - fieldName: Outs 1
+        node: {fileID: 11400000, guid: 7a09def6ed453bc469a320ec1d682b1f, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 7e6b558b4c1eb544a81ab8fda7f50943, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 28
+  Entry: {}
+  Exit: {}
+  mNpcLevel: 19
+  mNpcSubRank: 3
+  mNpcClassIds: d2200000d8200000d9200000
+  mNpcInviteBtnMaskSet:
+    Offset: {x: 0, y: 0, z: 0}
+    Scale: {x: 1, y: 1, z: 1}
+    ShowMask: 1
+    TipUIKeyId: 0

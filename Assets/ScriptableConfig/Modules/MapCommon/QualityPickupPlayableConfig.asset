@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 393fb312cfb267905266a0e2bc5b4285, type: 3}
+  m_Name: QualityPickupPlayableConfig
+  m_EditorClassIdentifier:
+  QualityPickupPlayableDict:
+    mSerializeBuffer:
+    - Key: 1
+      Value: {fileID: 1709254077376921, guid: c5f37d95dfe414a4dbfe15fcfc663a44, type: 2}
+    - Key: 2
+      Value: {fileID: 1709254077376921, guid: 79ccfef17c53e0a4f892a8c0eb932ed7, type: 2}
+    - Key: 3
+      Value: {fileID: 1709254077376921, guid: bc4179faa885d5941a0ce8946970ab4e, type: 2}
+    - Key: 4
+      Value: {fileID: 1709254077376921, guid: 2df8f00dba15a4e4cabb59259d9ee6ee, type: 2}
+    - Key: 5
+      Value: {fileID: 1709254077376921, guid: 5a16a9891a26a5b4d83dd902bdeb50b9, type: 2}
+    - Key: 6
+      Value: {fileID: 1709254077376921, guid: fafd93ac6b3009e49af8ba1e9bffc6eb, type: 2}
+    - Key: 7
+      Value: {fileID: 1709254077376921, guid: 60a9528de9f5ec54fa642a07c539ff81, type: 2}

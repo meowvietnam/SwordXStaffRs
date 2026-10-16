@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: LuoTianYiMinigame
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 094667d273f15ca47bac53d736a70b34, type: 2}
+  - {fileID: 11400000, guid: 348f938f63b7aa44f85914f1c4ee90b2, type: 2}
+  - {fileID: 11400000, guid: c8d39e95795c3c449982cf08e997ecf7, type: 2}
+  Type: 0
+  Scope: 0

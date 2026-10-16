@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: TreasureMapSwitch
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 0f4e8c625040d9440806ba915fa408d3, type: 2}
+  - {fileID: 11400000, guid: 7d10e5303f74f1c4db33514728e365d1, type: 2}
+  - {fileID: 11400000, guid: 3ce534e789e4258429e7a119398d92ce, type: 2}
+  - {fileID: 11400000, guid: 792331478facafc45b893dbbeb6a702e, type: 2}
+  - {fileID: 11400000, guid: 5fece3577ce4eca488f7a1652ca7322f, type: 2}
+  - {fileID: 11400000, guid: d05e84351be741a468541ffe3fce63df, type: 2}
+  - {fileID: 11400000, guid: b9605a147cc699f4ab7e5fb479ed0fef, type: 2}
+  - {fileID: 11400000, guid: 618ee0f7ed6f7f845a309ab6fdd1342a, type: 2}
+  - {fileID: 11400000, guid: 6d60acc351f6fbc468d65c19ef7f7318, type: 2}
+  - {fileID: 11400000, guid: 05a9e8f924d6f3d4597f84836e2f8585, type: 2}
+  - {fileID: 11400000, guid: a19da1176a442be4693d7fd395244270, type: 2}
+  - {fileID: 11400000, guid: d0e473e26bccaf04aa1b2d260fc2d7b2, type: 2}
+  - {fileID: 11400000, guid: 4b18e17d4d0fc56498c1a29578570919, type: 2}
+  - {fileID: 11400000, guid: 3d9177a1bd2c44148a233bb666c418c4, type: 2}
+  - {fileID: 11400000, guid: 3f72eb1ddd6126d448008616e8c21ffd, type: 2}
+  - {fileID: 11400000, guid: 6e1e3e9827654d04ab20cafab1f9b6f8, type: 2}
+  - {fileID: 11400000, guid: a381b0b2b3f9baf41b314dfb092ef8a1, type: 2}
+  - {fileID: 11400000, guid: 3a55ca96716f277478d78114bf145f9b, type: 2}
+  - {fileID: 11400000, guid: 3c0853db76c78ee499227602a9e50979, type: 2}
+  - {fileID: 11400000, guid: 4bafe04b07346d742ada93caff7ed6b5, type: 2}
+  - {fileID: 11400000, guid: d96ccba996db8584795d5973c315fdf2, type: 2}
+  - {fileID: 11400000, guid: 6b729c4b4f6414d41ba8cfe32a17cfc0, type: 2}
+  NodeIdRecoder: 25

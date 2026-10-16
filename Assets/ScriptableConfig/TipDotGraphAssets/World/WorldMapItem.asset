@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: WorldMapItem
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 1f3ad1186a82ddb47b5e67de8a802590, type: 2}
+  - {fileID: 11400000, guid: a56dcaf6004cab645acaab9a8670cf59, type: 2}
+  - {fileID: 11400000, guid: 870ba79f591a6bc42894dfd5ea20daa3, type: 2}
+  - {fileID: 11400000, guid: 76bc25c6ebf0c244d98db13eae958fb2, type: 2}
+  - {fileID: 11400000, guid: 9dd72cc454467094a9ec50e76a4a091b, type: 2}
+  Type: 0
+  Scope: 0

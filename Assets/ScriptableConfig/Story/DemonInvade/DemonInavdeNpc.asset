@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: DemonInavdeNpc
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 81b43b7be52ddd644a82e6a29c73c3c6, type: 2}
+  - {fileID: 11400000, guid: 9e253b9c62b7493438555f35f5de5313, type: 2}
+  - {fileID: 11400000, guid: cc11e666c1ba58648a393ec72f6edc1e, type: 2}
+  - {fileID: 11400000, guid: 33ab160ae45d7204da0f0fea2964751e, type: 2}
+  - {fileID: 11400000, guid: 1313179d7ffbada4d8515fe88fba4dda, type: 2}
+  NodeIdRecoder: 5

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89f6e3e7c8df6f3c10c079346902c503, type: 3}
+  m_Name: TopBarManagerConfig
+  m_EditorClassIdentifier:
+  ManagerPrefab: {fileID: 1709254077376921, guid: c9a34ed5e2ed16246a74faf864170952, type: 2}
+  TopBarPrefab: {fileID: 1709254077376921, guid: 399546381ef7cba4d8ccdc39d69776e4, type: 2}
+  CurrencyPrefab: {fileID: 1709254077376921, guid: 31bad903a9142e84a8c3c44b3a36da58, type: 2}

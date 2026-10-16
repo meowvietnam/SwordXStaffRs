@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: TongTianTowerEnd
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: bd4cccb689b16b742ba4cf0e4302ef93, type: 2}
+  - {fileID: 11400000, guid: 3edc10c60ee57dd4495f6c012d060509, type: 2}
+  - {fileID: 11400000, guid: ccd53361a1ecf5c4f98e08b29f594a30, type: 2}
+  - {fileID: 11400000, guid: e5c6db2d478d79e4bbee84756e830626, type: 2}
+  - {fileID: 11400000, guid: d2c80f2b79888744eb73e56a6a21112c, type: 2}
+  NodeIdRecoder: 66

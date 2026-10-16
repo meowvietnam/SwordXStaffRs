@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: AfterSmashCarl
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 3de320af188c25c4b900bf03b0eb313e, type: 2}
+  - {fileID: 11400000, guid: 1d0834ae463880e4e882c42573b3234a, type: 2}
+  - {fileID: 11400000, guid: 1d251bebb55642e4f9274aae6a781db3, type: 2}
+  - {fileID: 11400000, guid: 482642dda8ea94a4491e2d704f3be8e6, type: 2}
+  - {fileID: 11400000, guid: 78c68df42bfe24b4b94d62906072480f, type: 2}
+  - {fileID: 11400000, guid: 92c0a22450783b948b0e0809dcdd5c38, type: 2}
+  - {fileID: 11400000, guid: de6b564bda650834196d0f884484fdd6, type: 2}
+  - {fileID: 11400000, guid: f390cbd607ff45b499fee2c834df749d, type: 2}
+  - {fileID: 11400000, guid: e327a33190f632d4ca855b15a481e057, type: 2}
+  NodeIdRecoder: 57

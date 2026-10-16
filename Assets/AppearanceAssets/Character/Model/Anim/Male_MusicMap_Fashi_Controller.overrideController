@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Male_MusicMap_Fashi_Controller
+  m_Controller: {fileID: 9100000, guid: 53671ca3fa789714188bb0a7a8390b88, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 6d53caaa58307bb4f89324fa78c5f328, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1123e377bf89a944a86b31a8cad9a0d2, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 2f50a16ddbb19e74c9ceef906170853a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: fb23356d3c884f54a9a5ab2adef3a8fd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 0e81e2f0dacf79147b8b480b5718cc70, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d559cce08ea5cb04da238b10b88a3390, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f2c2e9a4ad67c0846b07c10926efb9c1, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e6d012d06b45cc04e9ff578ea3ac6e3c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cf55b2e49da48794bb6ab8dfe62b825c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3304d2cb05640304fa6386a4d1b92744, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 0f309eddacdf44346982ae1b5bdb267d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8f1519a09cc13314e81ebf7650c03770, type: 2}

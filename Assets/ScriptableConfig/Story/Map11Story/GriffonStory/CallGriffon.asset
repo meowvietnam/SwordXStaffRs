@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: CallGriffon
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 8d003a60d89e57b47bc7e93e86327f56, type: 2}
+  - {fileID: 11400000, guid: 6b38eb71da93dba4381b06122b7e38fe, type: 2}
+  - {fileID: 11400000, guid: 622e126c5ecdff340a694e9c3710384f, type: 2}
+  - {fileID: 11400000, guid: 59022ef1ebab2274286aa11ec29ae5c8, type: 2}
+  - {fileID: 11400000, guid: 2716182477346fc41b40e8cd19005a04, type: 2}
+  - {fileID: 11400000, guid: 09cb741c434639441be915b8cc0a90c6, type: 2}
+  - {fileID: 11400000, guid: 1a15ed19e91f39346a7618eb49826f5a, type: 2}
+  - {fileID: 11400000, guid: 989a92d396c59f043a02b3c31b9eebf5, type: 2}
+  - {fileID: 11400000, guid: 2803ba95bee06044dacc484d254a0ddc, type: 2}
+  NodeIdRecoder: 32

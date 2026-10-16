@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74eb7b00d6500883f79c4aaab91b19cd, type: 3}
+  m_Name: EnterSleep4
+  m_EditorClassIdentifier:
+  mConditions: []
+  mCanAborting: 0
+  Behaviours:
+  - {fileID: 11400000, guid: adef3f9b4a9c5db4cb7ab430329397c3, type: 2}
+  - {fileID: 11400000, guid: b4f891a8dc186c84b9da5699951abb03, type: 2}
+  - {fileID: 11400000, guid: 96ceb2465f4bbb340ad59e554af1cde4, type: 2}
+  - {fileID: 11400000, guid: adef3f9b4a9c5db4cb7ab430329397c3, type: 2}
+  - {fileID: 11400000, guid: 92f0cce51d33e6945a67018a9fc4274b, type: 2}
+  - {fileID: 11400000, guid: 5a5a49b4623b9e747add85dab3f13f52, type: 2}
+  - {fileID: 11400000, guid: a60fafc6754c7114e8fd1ec87dcb2d3f, type: 2}

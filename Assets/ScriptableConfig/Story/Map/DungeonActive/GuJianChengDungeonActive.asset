@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: GuJianChengDungeonActive
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 671175b2aa36dad4bb4e4feaab9c4d1f, type: 2}
+  - {fileID: 11400000, guid: 2164e9bc4100fb74cb2b0ff29903b76c, type: 2}
+  - {fileID: 11400000, guid: d7a0b40ac6f036b4fb972fdae78f39c3, type: 2}
+  - {fileID: 11400000, guid: b8576ee7e2570af4d9738aeff2603449, type: 2}
+  - {fileID: 11400000, guid: 51a7a5b0d62d72b49bbd9f3adb24777d, type: 2}
+  - {fileID: 11400000, guid: a81041c3f05ebbc4bb8c14cf3d0f8abb, type: 2}
+  - {fileID: 11400000, guid: e57790dfbb9c077429e3f7d347ba3c7c, type: 2}
+  - {fileID: 11400000, guid: 716a662b55212d64985a6c1c408a93c6, type: 2}
+  - {fileID: 11400000, guid: c31228dff7ce81848a04b31708fe557e, type: 2}
+  - {fileID: 11400000, guid: 06c2edf01c786c14f90ac5c79e1d4ddc, type: 2}
+  - {fileID: 11400000, guid: 27d0ddea23e6ec4428f21a84e1c1fb3e, type: 2}
+  NodeIdRecoder: 103

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: OpenBlackBG
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 4af31849a2908574bb1c4ae20a460a07, type: 2}
+  - {fileID: 11400000, guid: 113ca38d47acda8439425aedf76ab055, type: 2}
+  - {fileID: 11400000, guid: ba2ef49736d7dce49995d91364b19563, type: 2}
+  - {fileID: 11400000, guid: 3ace6e0fb46f2464892e4533b6439dbc, type: 2}
+  - {fileID: 11400000, guid: fa854a5c516a0054a88542ef5542c0b6, type: 2}
+  - {fileID: 11400000, guid: ffa860a73561ba543b9ff93672e24dc8, type: 2}
+  NodeIdRecoder: 65

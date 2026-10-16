@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03cd26a36e27fbf495bca5c98e77a299, type: 3}
+  m_Name: Get Pos Around Story Object
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: e6eca2b7fc9b0d6438d9905a65ff433e, type: 2}
+  position: {x: -248, y: -152}
+  ports:
+    keys:
+    - TargetPos
+    values:
+    - _fieldName: TargetPos
+      _node: {fileID: 11400000}
+      _typeQualifiedName: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: MoveToTargetPos
+        node: {fileID: 11400000, guid: b4e41f49d1095b5459dfffd7432be71b, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 77
+  RegisterKey: HuangQuanGe
+  Offset: {x: 0, y: 0}
+  TargetPos: {x: 0, y: 0}

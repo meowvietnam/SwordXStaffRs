@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74eb7b00d6500883f79c4aaab91b19cd, type: 3}
+  m_Name: GoToSecondFloor
+  m_EditorClassIdentifier:
+  mConditions:
+  - {fileID: 11400000, guid: cb0e3d6bf59171f4583fb44342109a4c, type: 2}
+  mCanAborting: 1
+  Behaviours:
+  - {fileID: 11400000, guid: 3b3932fb8b17bca48a876badfe0a4448, type: 2}
+  - {fileID: 11400000, guid: 4bfa30c93015f3844a99662569ef885a, type: 2}
+  - {fileID: 11400000, guid: 44757e7b73387354ea0a6a032e0b509e, type: 2}
+  - {fileID: 11400000, guid: f31ac0de9a8e9e44e9ecbf385efa7ead, type: 2}
+  - {fileID: 11400000, guid: 0f7423c0292e5bb4495be9aa75d217eb, type: 2}
+  - {fileID: 11400000, guid: 7658578b045578d41a13140519a59cbc, type: 2}
+  - {fileID: 11400000, guid: 51d42a4f4053772459d2ef89555a63bf, type: 2}
+  - {fileID: 11400000, guid: 8cb665af9617c354e84bb252a8addc34, type: 2}

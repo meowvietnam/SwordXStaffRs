@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: SubmitBlaze
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 8af05e09159ff2b4a8b5e167f81bea7d, type: 2}
+  - {fileID: 11400000, guid: 7044d67150fd39244a227b94f53c1750, type: 2}
+  - {fileID: 11400000, guid: 7c8ace15cd177a64abe2d2c1d482d6ea, type: 2}
+  - {fileID: 11400000, guid: 30c7262fcae67d1429507ba1938f66ff, type: 2}
+  - {fileID: 11400000, guid: 80759ca8dc12f704a957776ca23e12bb, type: 2}
+  - {fileID: 11400000, guid: 7a8a6e46011f95544a143bd546672837, type: 2}
+  - {fileID: 11400000, guid: 8e99a3c9fb0cf6d4db182b112e82eddd, type: 2}
+  NodeIdRecoder: 19

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 767ed7d1951248d0278da28fd2e3e19c, type: 3}
+  m_Name: Get Entity
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: ab0118151d712934abb1fad9185f2eb1, type: 2}
+  position: {x: 1368, y: 2056}
+  ports:
+    keys:
+    - LoEntityId
+    - Result
+    - Tag
+    values:
+    - _fieldName: LoEntityId
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Result
+      _node: {fileID: 11400000}
+      _typeQualifiedName: MyEntity, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: SourceEntitys 0
+        node: {fileID: 11400000, guid: 22d1f11332b821c4fa9f5c116e80a53c, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Tag
+      _node: {fileID: 11400000}
+      _typeQualifiedName: System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+      connections: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 105
+  SelectGetType: 5
+  EntityClassId: 0
+  SearchRange: 0
+  LoEntityId: 1817
+  Tag: 森森_世界树
+  Result: {fileID: 0}

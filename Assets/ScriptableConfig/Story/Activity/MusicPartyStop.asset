@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: MusicPartyStop
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: cb10a5cd1b0cb354cbf2980438a3e47f, type: 2}
+  - {fileID: 11400000, guid: ee4ecc575db56e547a76a38afe97495c, type: 2}
+  - {fileID: 11400000, guid: 1551e0802db29534e8128635497c3ef3, type: 2}
+  - {fileID: 11400000, guid: d29d9b34bd9ee0a47bb5d06b7395ee96, type: 2}
+  - {fileID: 11400000, guid: eec33f1678729724db3ffaf147943556, type: 2}
+  NodeIdRecoder: 53

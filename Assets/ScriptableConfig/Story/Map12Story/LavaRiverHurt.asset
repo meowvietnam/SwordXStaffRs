@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d65bf3e7fa2007806999e4f9ee4a621, type: 3}
+  m_Name: LavaRiverHurt
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: c398a72e93f0b3f40b057292bff511ac, type: 2}
+  - {fileID: 11400000, guid: 6be9f45f158ac5d439fae32096b47f1d, type: 2}
+  - {fileID: 11400000, guid: 822624a8b7c3f8443884cf3991ca9a1d, type: 2}
+  - {fileID: 11400000, guid: aeab463be30daff41a2ffc77d15cd55e, type: 2}
+  - {fileID: 11400000, guid: 81676813ea56fa64285d8b3c67ff1b38, type: 2}
+  - {fileID: 11400000, guid: 881f6372d915fef438b0c0d21013e356, type: 2}
+  - {fileID: 11400000, guid: 335d064a75672fb48922159826c1e0f3, type: 2}
+  NodeIdRecoder: 45

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf6c012e643d761be5e5453bc63859d2, type: 3}
+  m_Name: Add Npc Follower
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: 2c61fcfcd0870f24795683bd81829ebf, type: 2}
+  position: {x: -8, y: -56}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: 8a09f3debe8fb7b47bfd7f2a35743a52, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: 8202797b4ea70cf4baaa7c8a52a6c653, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 27
+  Entry: {}
+  Exit: {}
+  NpcClassIds: d2200000d8200000d9200000db200000d6200000
+  FightHelpForbid: 0
+  CreateTempIfNotExist: 1
+  GamePlayModeType: 2
+  NpcLevel: 34
+  NpcSubRank: 4
+  NpcBubbleConfig: []

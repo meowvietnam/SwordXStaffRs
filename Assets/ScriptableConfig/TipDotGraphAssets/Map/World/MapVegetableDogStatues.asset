@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cbf22aacbc281098deac55ae5e65098, type: 3}
+  m_Name: MapVegetableDogStatues
+  m_EditorClassIdentifier:
+  nodes:
+  - {fileID: 11400000, guid: 658607f4ea4302849b31d99c769c89bf, type: 2}
+  - {fileID: 11400000, guid: b4685d0a106bc8743a0b134a041863c0, type: 2}
+  - {fileID: 11400000, guid: 25ccf46d20c5baa49be5238cb47abf9a, type: 2}
+  - {fileID: 11400000, guid: e700b42ecf012c745b358a86bf409306, type: 2}
+  - {fileID: 11400000, guid: 792767d8ae3304b4bbaca166a87044b4, type: 2}
+  - {fileID: 11400000, guid: 37e8e978f50a2ef4fb36de62692ab380, type: 2}
+  - {fileID: 11400000, guid: 16ba98047d04bf04c997b2e45e3f5c78, type: 2}
+  Type: 1
+  Scope: 2

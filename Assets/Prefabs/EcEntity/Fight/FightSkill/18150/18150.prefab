@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  m_Layer: 0
+  m_Name: 18150
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a09bba1a531cae571bfe36ac392c6a3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  myContainer: {fileID: 0}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c248b1400dede1609276ace91770610, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    BodyRangeInfos:
+    - Pos:
+        X: 0
+        Y: 0
+      GroundType: 0
+      IgnoreClick: 0
+      OverrideGroundType: 0
+    BodyCrossBlockedInfos: []
+    UnlockWholeRequestCount: 1
+    RealCenter: {x: 0, y: 0}
+    IsRigidBody: 1
+  UpdatePosImmediately: 0
+  mSetZ: 0
+  mOffsetZ: 0
+  mFlipTransform: {fileID: 0}
+  ClientOverrideEntityDimensionBounds: []
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18bcaddf6b6acac9d6383eac6c4f7e92, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  mSetZ: 0
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 399a5a55a72fd9266c39bd8adb4d6c47, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  EditorInfo:
+    SkillType: 0
+    CostType: 0
+    SkillTargetType: 0
+    TargetType: 1
+    HitTargetActionType: 0
+    ElementType: 200
+    RangeType: 0
+    Range:
+    - X: 0
+      Y: 1
+    - X: -1
+      Y: 0
+    - X: 1
+      Y: 0
+    - X: 0
+      Y: -1
+    HitList:
+    - ClassId: 18151
+      Delay: 0.38
+      ActOnSouce: 1
+      IgnoreAICount: 0
+    - ClassId: 18151
+      Delay: 0.58
+      ActOnSouce: 1
+      IgnoreAICount: 0
+    - ClassId: 18151
+      Delay: 0.78
+      ActOnSouce: 1
+      IgnoreAICount: 0
+    SourceMoveList: []
+    ActionDuration: 1.167
+    AllEndedActionDuration: -1
+    AllRelevantEndedActionDuration: -1
+    Duration: 1.167
+    AllEndedDuration: -1
+    AllRelevantEndedDuration: -1
+    LimitedTimes: -1
+    ResetCDAtStart: 0
+    ExtSkill: []
+    Replay:
+      Rate: 0
+      EachRoundMaxCount: 0
+      ReplaceSkillOnReplay: 0
+    ReplayMaxCountEachRound: -1
+    CanTriggerChild: 1
+    CanTriggerStatusEntityIds:
+    Ai:
+      DontKeepDistance: 1
+      AiPriorityTypes:
+      LastAIPriorityTypes:
+      IgnoreStatusArray:
+      AIPriroityCharacterType: 8
+      ReleaseWhileRidicule: 0
+      ReleaseWhileConfusion: 0
+      IsReleaseSkillAfterMove: 0
+    ActionType: 2
+    FlipSource: 1
+    NeedConditionStatusMeetToRelease: 0
+    MustHaveValidCost: 0
+    IsFixedProp: 0
+    ResetReleasedTimeOnNextWave: 0
+  PreferredPosToPlayable: 0
+  myPlayablePrefab: {fileID: 1709254077376921, guid: 337c72a79d5504641bdf9d2e4c1784b2, type: 2}
+  UpPlayablePrefab: {fileID: 0}
+  DownPlayablePrefab: {fileID: 0}
+  LeftPlayablePrefab: {fileID: 0}
+  RightPlayablePrefab: {fileID: 0}
+  ShowSkillReplay: 1

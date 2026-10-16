@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39602c5d12676525d3c5c4481363d795, type: 3}
+  m_Name: Open Window
+  m_EditorClassIdentifier:
+  graph: {fileID: 11400000, guid: f5da3c96270d0b34aa5ded909f75aa6b, type: 2}
+  position: {x: 8, y: -632}
+  ports:
+    keys:
+    - Entry
+    - Exit
+    values:
+    - _fieldName: Entry
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Options 0
+        node: {fileID: 11400000, guid: ec1a1ec4f8e7e4e4b9e63d79f4b8e51d, type: 2}
+        reroutePoints: []
+      - fieldName: False
+        node: {fileID: 11400000, guid: fa56f19c56c52654c89a1befbd75f3d5, type: 2}
+        reroutePoints: []
+      - fieldName: Exit
+        node: {fileID: 11400000, guid: ec1a1ec4f8e7e4e4b9e63d79f4b8e51d, type: 2}
+        reroutePoints: []
+      _direction: 0
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+    - _fieldName: Exit
+      _node: {fileID: 11400000}
+      _typeQualifiedName: EmptyPort, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      connections:
+      - fieldName: Entry
+        node: {fileID: 11400000, guid: edd4d3e54c7de614982b774d70371f40, type: 2}
+        reroutePoints: []
+      _direction: 1
+      _connectionType: 0
+      _typeConstraint: 0
+      _dynamic: 0
+  NodeId: 17
+  Entry: {}
+  Exit: {}
+  WindowPrefab:
+    mWindowPath: TeamChallenge/TeamChallengeSigninDialog
+    mPrefabGUID: 5efd9cdb225497c4783661f002fe80d0
+  Instant: 0
+  LifeType: 0

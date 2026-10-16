@@ -1,0 +1,427 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -693755926, guid: aaa4cabc8380761bc11240a16447975f, type: 3}
+  m_Name: MiniMapSettings
+  m_EditorClassIdentifier:
+  MiniMapFullScreenTextureQuality: 0.6
+  Settings:
+  - MinimapConfigId: 1
+    MinimapConfigDesc: 初始岛级地图
+    MiniMapUICameraOrthographicSize: 12
+    BoundExtendSize: 4
+    MarkZoomThreshold: 0.1
+    ShowMapSwitch: 1
+    CameraControllerSetting:
+      MinCameraOrthographicSize: 20
+      MaxCameraOrthographicSize: 40
+    DescSetting:
+      ZoomThreshold: 0.5
+      DashedLinePrefab: {fileID: 1709254077376921, guid: f4b5af3c60c3ac740b1f1753d3266de9, type: 2}
+  - MinimapConfigId: 2
+    MinimapConfigDesc: 标准国度地图
+    MiniMapUICameraOrthographicSize: 12
+    BoundExtendSize: 4
+    MarkZoomThreshold: 0.1
+    ShowMapSwitch: 1
+    CameraControllerSetting:
+      MinCameraOrthographicSize: 20
+      MaxCameraOrthographicSize: 60
+    DescSetting:
+      ZoomThreshold: 0.3
+      DashedLinePrefab: {fileID: 1709254077376921, guid: f4b5af3c60c3ac740b1f1753d3266de9, type: 2}
+  - MinimapConfigId: 3
+    MinimapConfigDesc: 迷你地图
+    MiniMapUICameraOrthographicSize: 12
+    BoundExtendSize: 4
+    MarkZoomThreshold: 0.1
+    ShowMapSwitch: 1
+    CameraControllerSetting:
+      MinCameraOrthographicSize: 20
+      MaxCameraOrthographicSize: 40
+    DescSetting:
+      ZoomThreshold: 0.5
+      DashedLinePrefab: {fileID: 1709254077376921, guid: f4b5af3c60c3ac740b1f1753d3266de9, type: 2}
+  - MinimapConfigId: 4
+    MinimapConfigDesc: 鲸背岛
+    MiniMapUICameraOrthographicSize: 12
+    BoundExtendSize: 4
+    MarkZoomThreshold: 0.1
+    ShowMapSwitch: 0
+    CameraControllerSetting:
+      MinCameraOrthographicSize: 20
+      MaxCameraOrthographicSize: 100
+    DescSetting:
+      ZoomThreshold: 0.3
+      DashedLinePrefab: {fileID: 1709254077376921, guid: f4b5af3c60c3ac740b1f1753d3266de9, type: 2}
+  - MinimapConfigId: 5
+    MinimapConfigDesc: 羽之国
+    MiniMapUICameraOrthographicSize: 12
+    BoundExtendSize: 4
+    MarkZoomThreshold: 0.1
+    ShowMapSwitch: 1
+    CameraControllerSetting:
+      MinCameraOrthographicSize: 20
+      MaxCameraOrthographicSize: 120
+    DescSetting:
+      ZoomThreshold: 0.3
+      DashedLinePrefab: {fileID: 1709254077376921, guid: f4b5af3c60c3ac740b1f1753d3266de9, type: 2}
+  TileSettings:
+  - MapClassIds: 0a0000000b000000
+    AreaTileDatas:
+    - AreaTag:
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: a202ab2b72a3cd94ca83f0075ef0bc17, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 80a832932e1de7345a4697ea11661b67, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 80a832932e1de7345a4697ea11661b67, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 80a832932e1de7345a4697ea11661b67, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 80a832932e1de7345a4697ea11661b67, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 83292b24f2221b247a3a5b0f30c3926a, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}
+    - AreaTag: Spider
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 3415d709e05ad8e46a184c9c09b0507d, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 08fc2c1ced17cfe4aa81cd7eeaaf3114, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 08fc2c1ced17cfe4aa81cd7eeaaf3114, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 08fc2c1ced17cfe4aa81cd7eeaaf3114, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 08fc2c1ced17cfe4aa81cd7eeaaf3114, type: 2}
+  - MapClassIds: 0c000000
+    AreaTileDatas:
+    - AreaTag:
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: f7eb8ff74bd922a4a97647c48769e4d6, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 0943e691caaf4314092b4832480723fe, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 657b9b984213f674fa02492aa81bf94e, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 0943e691caaf4314092b4832480723fe, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 0943e691caaf4314092b4832480723fe, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 83292b24f2221b247a3a5b0f30c3926a, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}
+    - AreaTag: Lava
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 01a963b612e420741844cb2f4f6a417f, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 4adc9d09806a27d4cb9424dcddfd94b6, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 4adc9d09806a27d4cb9424dcddfd94b6, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 4adc9d09806a27d4cb9424dcddfd94b6, type: 2}
+    - AreaTag: Oasis
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: ee315e288f954944ea36782d24cbd813, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 1774ac5aa4255204882acf5f15d094c1, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 1774ac5aa4255204882acf5f15d094c1, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 1774ac5aa4255204882acf5f15d094c1, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 1774ac5aa4255204882acf5f15d094c1, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: b05e6d1d861dfa34eb9f79a8cdc28ed9, type: 2}
+  - MapClassIds: 0d00000010000000
+    AreaTileDatas:
+    - AreaTag:
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 89ced6938075132459e138030afffb8e, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 329be1607384e5742a6c39d948d186f2, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 329be1607384e5742a6c39d948d186f2, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 329be1607384e5742a6c39d948d186f2, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 329be1607384e5742a6c39d948d186f2, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 80936b8b3724556448bbce2913d2009c, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}
+    - AreaTag: Hell
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: a66ee662b30db454ba6176c1828277f0, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 14a2e984ce5530c4395f7e8e9ba75e51, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 14a2e984ce5530c4395f7e8e9ba75e51, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 14a2e984ce5530c4395f7e8e9ba75e51, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 14a2e984ce5530c4395f7e8e9ba75e51, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 11c040e9c15e53a44b970dcfa7c76c36, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: c4d0fbd7d29effe4fa76d5f34c4c9965, type: 2}
+    - AreaTag: YaoQi
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 3b0eb7d900c969843b0289e84afd40c9, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: d98c3e207648fa34fb4c86f0dcad4f98, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: d98c3e207648fa34fb4c86f0dcad4f98, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: d98c3e207648fa34fb4c86f0dcad4f98, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 03a670a3cdf75294f8d48b1b9066aff5, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: e62fa37896806d6419fe71d7ca6262f0, type: 2}
+    - AreaTag: Village
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 89ced6938075132459e138030afffb8e, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 329be1607384e5742a6c39d948d186f2, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 329be1607384e5742a6c39d948d186f2, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 329be1607384e5742a6c39d948d186f2, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 80936b8b3724556448bbce2913d2009c, type: 2}
+  - MapClassIds: 0e0000004da400004ea400004fa40000
+    AreaTileDatas:
+    - AreaTag:
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 52e282306a2372142886ec9a2a2c20f0, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 63fbc19778c93ef47a4b2ed3df6e8635, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 63fbc19778c93ef47a4b2ed3df6e8635, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 63fbc19778c93ef47a4b2ed3df6e8635, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 63fbc19778c93ef47a4b2ed3df6e8635, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 83292b24f2221b247a3a5b0f30c3926a, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}
+    - AreaTag: Bamboo
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: e05cdc4c7755f9c4286fc4e91556be87, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 6a67862d229fdb94f92c121870a025fa, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 6a67862d229fdb94f92c121870a025fa, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 6a67862d229fdb94f92c121870a025fa, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 6a67862d229fdb94f92c121870a025fa, type: 2}
+    - AreaTag: Bronze
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: c51b15321e4cab54797c9d6cee765110, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 56713d0a22854864e90145c0062ebf38, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 56713d0a22854864e90145c0062ebf38, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 56713d0a22854864e90145c0062ebf38, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 56713d0a22854864e90145c0062ebf38, type: 2}
+    - AreaTag: Lake
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: de9ca521f4480a744a574d60ee5337ba, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: c22e5b0addf4d584ebc8426ccbff7d06, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: c22e5b0addf4d584ebc8426ccbff7d06, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: c22e5b0addf4d584ebc8426ccbff7d06, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: c22e5b0addf4d584ebc8426ccbff7d06, type: 2}
+    - AreaTag: Rotten
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 64b6d9c8254aed445b0998084654565b, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 4cb5bd2c5e9c41f4cbd825c335f3d540, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 4cb5bd2c5e9c41f4cbd825c335f3d540, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 4cb5bd2c5e9c41f4cbd825c335f3d540, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 4cb5bd2c5e9c41f4cbd825c335f3d540, type: 2}
+    - AreaTag: Snow
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 7a07992abd7848540a7a7132a0cd8dc6, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 353666d22b522ed4d9f7860128f27ef0, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 353666d22b522ed4d9f7860128f27ef0, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 353666d22b522ed4d9f7860128f27ef0, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 353666d22b522ed4d9f7860128f27ef0, type: 2}
+  - MapClassIds: 11000000
+    AreaTileDatas:
+    - AreaTag:
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: fc2ede8f62a256a4984707d8fb91aa10, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 1bf6599d479774f4da721eb848a08125, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 1bf6599d479774f4da721eb848a08125, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 1bf6599d479774f4da721eb848a08125, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 1bf6599d479774f4da721eb848a08125, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 83292b24f2221b247a3a5b0f30c3926a, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}
+    - AreaTag: Dirt
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: d7f855a17ed17b348968a38991d60bc5, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: be747f1299af0974cb7c0ffba486067c, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: be747f1299af0974cb7c0ffba486067c, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: be747f1299af0974cb7c0ffba486067c, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: be747f1299af0974cb7c0ffba486067c, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 83292b24f2221b247a3a5b0f30c3926a, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}
+    - AreaTag: Ruins
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 5f7295cce9f2e9b408aa348473a28473, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 3934fccb08520b642acec19d9500a29f, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 3934fccb08520b642acec19d9500a29f, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 3934fccb08520b642acec19d9500a29f, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 3934fccb08520b642acec19d9500a29f, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 83292b24f2221b247a3a5b0f30c3926a, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}
+  - MapClassIds: 75a400008da400008ea400008fa4000076a4000090a4000091a4000092a4000077a4000093a4000094a4000095a4000079a4000096a4000097a4000098a400007aa4000099a400009aa400009ba400007ba400009ca400009da400009ea400007da400009fa40000a0a40000a1a400007ea40000a2a40000a3a40000a4a400007fa40000a5a40000a6a40000a7a4000085a40000a8a40000a9a4000086a40000aaa40000aba400008aa400008ba4000089a40000
+    AreaTileDatas:
+    - AreaTag:
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 52e282306a2372142886ec9a2a2c20f0, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 63fbc19778c93ef47a4b2ed3df6e8635, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 63fbc19778c93ef47a4b2ed3df6e8635, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 63fbc19778c93ef47a4b2ed3df6e8635, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 63fbc19778c93ef47a4b2ed3df6e8635, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 83292b24f2221b247a3a5b0f30c3926a, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}
+    - AreaTag: Mountain
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: f7eb8ff74bd922a4a97647c48769e4d6, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 0943e691caaf4314092b4832480723fe, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 0943e691caaf4314092b4832480723fe, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 0943e691caaf4314092b4832480723fe, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 0943e691caaf4314092b4832480723fe, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 83292b24f2221b247a3a5b0f30c3926a, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}
+    - AreaTag: Lake
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: 3b0eb7d900c969843b0289e84afd40c9, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: d98c3e207648fa34fb4c86f0dcad4f98, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: d98c3e207648fa34fb4c86f0dcad4f98, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: d98c3e207648fa34fb4c86f0dcad4f98, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: d98c3e207648fa34fb4c86f0dcad4f98, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 83292b24f2221b247a3a5b0f30c3926a, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}
+    - AreaTag: Forest
+      GroundTypeTileDatas:
+      - GroundType: 0
+        Tile: {fileID: 11400000, guid: a202ab2b72a3cd94ca83f0075ef0bc17, type: 2}
+      - GroundType: 1
+        Tile: {fileID: 11400000, guid: 80a832932e1de7345a4697ea11661b67, type: 2}
+      - GroundType: 2
+        Tile: {fileID: 11400000, guid: 80a832932e1de7345a4697ea11661b67, type: 2}
+      - GroundType: 4
+        Tile: {fileID: 11400000, guid: 80a832932e1de7345a4697ea11661b67, type: 2}
+      - GroundType: 5
+        Tile: {fileID: 11400000, guid: 80a832932e1de7345a4697ea11661b67, type: 2}
+      - GroundType: 6
+        Tile: {fileID: 11400000, guid: 83292b24f2221b247a3a5b0f30c3926a, type: 2}
+      - GroundType: 3
+        Tile: {fileID: 11400000, guid: 2b8ad3da3fc9ce943857dbd676905898, type: 2}
+      - GroundType: 8
+        Tile: {fileID: 11400000, guid: 75ff0a4bc8f416346a61ab64bf805306, type: 2}

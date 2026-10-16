@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CommonCheckItemController
+  m_Controller: {fileID: 9100000, guid: 040f154cd59da0d4bad9f309180e959d, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 69abe7709edf82c4ab718dfa42d25a02, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c51d6c81865c9084bb66dc37bbd801c7, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c8cadb7715792af4e9084273da76d938, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8fca8373e62b3414e9b8a7e7046b7188, type: 2}

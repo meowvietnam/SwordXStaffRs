@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5448025127b6df86d4d5372d6dbc053e, type: 3}
+  m_Name: MapAutoInteractionHandlerConfig
+  m_EditorClassIdentifier:
+  IntervalTime: 0.1
+  SafeIntervalTime: 0.5
+  AutoInteractionPlayable: {fileID: 1709254077376921, guid: 4e7ca463db4282f4ea5f190bb6ce30d2, type: 2}

@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1186816731, guid: aaa4cabc8380761bc11240a16447975f, type: 3}
+  m_Name: PetSettings
+  m_EditorClassIdentifier:
+  mQualityMeshColor:
+  - Quality: 3
+    Color: {r: 0.972549, g: 0.63529414, b: 1, a: 1}
+  - Quality: 4
+    Color: {r: 0.8980392, g: 0.5686275, b: 0.3529412, a: 1}
+  - Quality: 5
+    Color: {r: 1, g: 0.92941177, b: 0.5647059, a: 1}
+  mPetTypeIconPathConfigs:
+  - PetType: 0
+    Path: UI/Pet/Pet_Atlas/ImgType_1.png
+  - PetType: 1
+    Path: UI/Pet/Pet_Atlas/ImgType_2.png
+  - PetType: 2
+    Path: UI/Pet/Pet_Atlas/ImgType_3.png
+  mDefaultPropTypeColor: {r: 0.39607844, g: 0.8117647, b: 0.92941177, a: 1}
+  mAbilityPropResourcePathConfig:
+  - PropType: Attack
+    Color: {r: 1, g: 0.39215687, b: 0.39215687, a: 1}
+    IconSpriteSuffix: Attack
+    IconSpriteBgSuffix: Attack
+    BigIconPrefabSuffix: Attack
+    AbilityItemPrefabSuffix: Attack
+  - PropType: Pl_AttackPercent
+    Color: {r: 1, g: 0.39215687, b: 0.39215687, a: 1}
+    IconSpriteSuffix: Attack
+    IconSpriteBgSuffix: Attack
+    BigIconPrefabSuffix: Attack
+    AbilityItemPrefabSuffix: Attack
+  - PropType: Pe_AttackPercent
+    Color: {r: 1, g: 0.39215687, b: 0.39215687, a: 1}
+    IconSpriteSuffix: Attack
+    IconSpriteBgSuffix: Attack
+    BigIconPrefabSuffix: Attack
+    AbilityItemPrefabSuffix: Attack
+  - PropType: Defence
+    Color: {r: 1, g: 0.8392157, b: 0.2784314, a: 1}
+    IconSpriteSuffix: Defence
+    IconSpriteBgSuffix: Defence
+    BigIconPrefabSuffix: Defence
+    AbilityItemPrefabSuffix: Defence
+  - PropType: Pl_DefencePercent
+    Color: {r: 1, g: 0.8392157, b: 0.2784314, a: 1}
+    IconSpriteSuffix: Defence
+    IconSpriteBgSuffix: Defence
+    BigIconPrefabSuffix: Defence
+    AbilityItemPrefabSuffix: Defence
+  - PropType: Pe_DefencePercent
+    Color: {r: 1, g: 0.8392157, b: 0.2784314, a: 1}
+    IconSpriteSuffix: Defence
+    IconSpriteBgSuffix: Defence
+    BigIconPrefabSuffix: Defence
+    AbilityItemPrefabSuffix: Defence
+  - PropType: MaxHp
+    Color: {r: 0.76862746, g: 0.89411765, b: 0.43529412, a: 1}
+    IconSpriteSuffix: MaxHp
+    IconSpriteBgSuffix: MaxHp
+    BigIconPrefabSuffix: MaxHp
+    AbilityItemPrefabSuffix: MaxHp
+  - PropType: Pl_MaxHpPercent
+    Color: {r: 0.76862746, g: 0.89411765, b: 0.43529412, a: 1}
+    IconSpriteSuffix: MaxHp
+    IconSpriteBgSuffix: MaxHp
+    BigIconPrefabSuffix: MaxHp
+    AbilityItemPrefabSuffix: MaxHp
+  - PropType: Pe_MaxHpPercent
+    Color: {r: 0.76862746, g: 0.89411765, b: 0.43529412, a: 1}
+    IconSpriteSuffix: MaxHp
+    IconSpriteBgSuffix: MaxHp
+    BigIconPrefabSuffix: MaxHp
+    AbilityItemPrefabSuffix: MaxHp
+  - PropType: Speed
+    Color: {r: 0.8784314, g: 0.50980395, b: 1, a: 1}
+    IconSpriteSuffix: Speed
+    IconSpriteBgSuffix: Speed
+    BigIconPrefabSuffix: Speed
+    AbilityItemPrefabSuffix: Speed
+  - PropType: Pl_SpeedPercent
+    Color: {r: 0.8784314, g: 0.50980395, b: 1, a: 1}
+    IconSpriteSuffix: Speed
+    IconSpriteBgSuffix: Speed
+    BigIconPrefabSuffix: Speed
+    AbilityItemPrefabSuffix: Speed
+  - PropType: Pe_SpeedPercent
+    Color: {r: 0.8784314, g: 0.50980395, b: 1, a: 1}
+    IconSpriteSuffix: Speed
+    IconSpriteBgSuffix: Speed
+    BigIconPrefabSuffix: Speed
+    AbilityItemPrefabSuffix: Speed
+  - PropType: CritRatePercent
+    Color: {r: 0.39607844, g: 0.8117647, b: 0.92941177, a: 1}
+    IconSpriteSuffix: Other
+    IconSpriteBgSuffix: Other
+    BigIconPrefabSuffix: Other
+    AbilityItemPrefabSuffix: Other
+  - PropType: BlockAvoidPercent
+    Color: {r: 0.39607844, g: 0.8117647, b: 0.92941177, a: 1}
+    IconSpriteSuffix: Other
+    IconSpriteBgSuffix: Other
+    BigIconPrefabSuffix: Other
+    AbilityItemPrefabSuffix: Other
+  - PropType: BlockPercent
+    Color: {r: 0.39607844, g: 0.8117647, b: 0.92941177, a: 1}
+    IconSpriteSuffix: Other
+    IconSpriteBgSuffix: Other
+    BigIconPrefabSuffix: Other
+    AbilityItemPrefabSuffix: Other
+  - PropType: CritAvoidPercent
+    Color: {r: 0.39607844, g: 0.8117647, b: 0.92941177, a: 1}
+    IconSpriteSuffix: Other
+    IconSpriteBgSuffix: Other
+    BigIconPrefabSuffix: Other
+    AbilityItemPrefabSuffix: Other
+  - PropType: CureAddPercent
+    Color: {r: 0.39607844, g: 0.8117647, b: 0.92941177, a: 1}
+    IconSpriteSuffix: Other
+    IconSpriteBgSuffix: Other
+    BigIconPrefabSuffix: Other
+    AbilityItemPrefabSuffix: Other
+  - PropType: Body
+    Color: {r: 0.39607844, g: 0.8117647, b: 0.92941177, a: 1}
+    IconSpriteSuffix: Other
+    IconSpriteBgSuffix: Other
+    BigIconPrefabSuffix: RankAdd
+    AbilityItemPrefabSuffix: Other
+  - PropType: Support
+    Color: {r: 0.39607844, g: 0.8117647, b: 0.92941177, a: 1}
+    IconSpriteSuffix: Other
+    IconSpriteBgSuffix: Other
+    BigIconPrefabSuffix: RankAdd
+    AbilityItemPrefabSuffix: Other
+  - PropType: Battle_1
+    Color: {r: 0.39607844, g: 0.8117647, b: 0.92941177, a: 1}
+    IconSpriteSuffix: Other
+    IconSpriteBgSuffix: Other
+    BigIconPrefabSuffix: RankAdd
+    AbilityItemPrefabSuffix: Other
+  - PropType: Battle_2
+    Color: {r: 0.39607844, g: 0.8117647, b: 0.92941177, a: 1}
+    IconSpriteSuffix: Other
+    IconSpriteBgSuffix: Other
+    BigIconPrefabSuffix: RankAdd
+    AbilityItemPrefabSuffix: Other
