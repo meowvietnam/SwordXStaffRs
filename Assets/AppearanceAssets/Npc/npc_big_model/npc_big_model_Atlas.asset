@@ -9,25 +9,25 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1497261852, guid: ebe353a9e51fc6708625f16edcb81e06, type: 3}
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
   m_Name: npc_big_model_Atlas
-  m_EditorClassIdentifier:
+  m_EditorClassIdentifier: 
   textureLoadingMode: 0
   onDemandTextureLoader: {fileID: 0}
   atlasFile: {fileID: 4900000, guid: 4a4704650be9bef41b672e100f82e006, type: 3}
   materials:
-  - {fileID: 2100000, guid: 3b85b0fee786fc8449597469d2e3c368, type: 2}
-  - {fileID: 2100000, guid: 0ba44cf0e8427c04ab6dde9a586d1ce6, type: 2}
-  - {fileID: 2100000, guid: f6a4bfd342c02a64f973231d725b3e40, type: 2}
-  - {fileID: 2100000, guid: 4fc935b00cfc1104e8f145500edb01ef, type: 2}
-  - {fileID: 2100000, guid: b1e718dc1a114244da2cf470cc983043, type: 2}
-  - {fileID: 2100000, guid: 35f0729276d665d4e8cf5ebcae567e48, type: 2}
-  - {fileID: 2100000, guid: d977767fa594a154e96d03a872213498, type: 2}
-  - {fileID: 2100000, guid: b7ee917456f9f4d439d1b39f83cd4d1d, type: 2}
-  - {fileID: 2100000, guid: e9546536d01b56b459fc51959311e59d, type: 2}
-  - {fileID: 2100000, guid: 36b6dc5afd931d7429fd236548496a0a, type: 2}
-  - {fileID: 2100000, guid: e147283a9d2205b449a2f7f0ce0ca0b9, type: 2}
-  - {fileID: 2100000, guid: b9c75207de34d0a448120c649131e8ac, type: 2}
-  - {fileID: 2100000, guid: a474ac2293352a24c8a90f869f2e287e, type: 2}
-  - {fileID: 2100000, guid: c52fea73a9d4a1244a2b972c7922de87, type: 2}
-  - {fileID: 2100000, guid: 0c62d5c35a29ce04098c106a26ada887, type: 2}
+  - {fileID: 2100000, guid: cc3a3dd833bc4f4439e078a483d8b61a, type: 2}
+  - {fileID: 2100000, guid: 8bc9f41fcc7f3224c86ee583f3291b34, type: 2}
+  - {fileID: 2100000, guid: da407ea907c22724e9fd1efcab5cdf5e, type: 2}
+  - {fileID: 2100000, guid: 655c45747cb2ebb4ebd18f18b80a64cf, type: 2}
+  - {fileID: 2100000, guid: 5969cd623a71dd64c986ad32c13a419d, type: 2}
+  - {fileID: 2100000, guid: 69a8d194e01451e43863a4a0c0c9a07a, type: 2}
+  - {fileID: 2100000, guid: 20507f0a1c3b8544fa36a893c0b13537, type: 2}
+  - {fileID: 2100000, guid: eee0a4cfaeb635044a8a98458c325293, type: 2}
+  - {fileID: 2100000, guid: 96c60f5dce17ad64298df96b27e82425, type: 2}
+  - {fileID: 2100000, guid: c4f320a3b1010ae469c6ea9d4a633805, type: 2}
+  - {fileID: 2100000, guid: c2bb53064fbbca440a9dfe4ea2531412, type: 2}
+  - {fileID: 2100000, guid: c2ef5b6a2345da64fbd5dca52d5a0b1b, type: 2}
+  - {fileID: 2100000, guid: a0b1dffb003338244988a86127fc710b, type: 2}
+  - {fileID: 2100000, guid: 97f5e86feb8f96445be5449d794ed7cb, type: 2}
+  - {fileID: 2100000, guid: a61dd3e9fe1e7d940b2e34b4dae8be9e, type: 2}
